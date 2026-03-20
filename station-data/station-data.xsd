@@ -1,0 +1,1030 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://www.netex.org.uk/netex" xmlns:netex="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <xs:import namespace="http://www.w3.org/2001/XMLSchema-instance" schemaLocation="xsi.xsd"/>
+  <xs:element name="PublicationDelivery">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:PublicationTimestamp"/>
+        <xs:element ref="netex:ParticipantRef"/>
+        <xs:element ref="netex:dataObjects"/>
+      </xs:sequence>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PublicationTimestamp" type="xs:NMTOKEN"/>
+  <xs:element name="ParticipantRef" type="xs:NCName"/>
+  <xs:element name="dataObjects">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:CompositeFrame"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CompositeFrame">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:TypeOfFrameRef"/>
+        <xs:element ref="netex:codespaces"/>
+        <xs:element ref="netex:frames"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="codespaces">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:Codespace"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Codespace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Xmlns"/>
+        <xs:element ref="netex:XmlnsUrl"/>
+        <xs:element ref="netex:Description"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Xmlns" type="xs:NCName"/>
+  <xs:element name="XmlnsUrl" type="xs:anyURI"/>
+  <xs:element name="frames">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:SiteFrame"/>
+        <xs:element ref="netex:ResourceFrame"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SiteFrame">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:TypeOfFrameRef"/>
+        <xs:element ref="netex:stopPlaces"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="stopPlaces">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:StopPlace"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="StopPlace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:placeTypes"/>
+        <xs:element ref="netex:Url"/>
+        <xs:element ref="netex:PostalAddress"/>
+        <xs:element ref="netex:AccessibilityAssessment"/>
+        <xs:element ref="netex:PublicUse"/>
+        <xs:element ref="netex:Gated"/>
+        <xs:element ref="netex:Lighting"/>
+        <xs:element minOccurs="0" ref="netex:TopographicPlaceRef"/>
+        <xs:element ref="netex:SiteType"/>
+        <xs:element ref="netex:Locale"/>
+        <xs:element ref="netex:ParentSiteRef"/>
+        <xs:element minOccurs="0" ref="netex:levels"/>
+        <xs:element minOccurs="0" ref="netex:entrances"/>
+        <xs:element minOccurs="0" ref="netex:placeEquipments"/>
+        <xs:element minOccurs="0" ref="netex:localServices"/>
+        <xs:element ref="netex:TransportMode"/>
+        <xs:element ref="netex:StopPlaceType"/>
+        <xs:element minOccurs="0" ref="netex:unlocalisedEquipments"/>
+        <xs:element ref="netex:quays"/>
+        <xs:element minOccurs="0" ref="netex:accessSpaces"/>
+        <xs:element minOccurs="0" ref="netex:pathLinks"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="responsibilitySetRef" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Url" type="xs:anyURI"/>
+  <xs:element name="PostalAddress">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Street"/>
+        <xs:element ref="netex:Town"/>
+        <xs:element ref="netex:PostCode"/>
+        <xs:element ref="netex:Province"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Street">
+    <xs:complexType mixed="true">
+      <xs:attribute name="lang" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Town">
+    <xs:complexType mixed="true">
+      <xs:attribute name="lang" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PostCode" type="xs:integer"/>
+  <xs:element name="Province">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:NCName">
+          <xs:attribute name="lang" use="required" type="xs:NCName"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TopographicPlaceRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="versionRef" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SiteType" type="xs:NCName"/>
+  <xs:element name="Locale">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:TimeZone"/>
+        <xs:element ref="netex:DefaultLanguage"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TimeZone" type="xs:string"/>
+  <xs:element name="DefaultLanguage" type="xs:NCName"/>
+  <xs:element name="ParentSiteRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="versionRef" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="levels">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Level"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Level">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:ShortName"/>
+        <xs:element ref="netex:PublicUse"/>
+        <xs:element ref="netex:RelativeLevelOrder"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RelativeLevelOrder" type="xs:integer"/>
+  <xs:element name="entrances">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:Entrance"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Entrance">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element minOccurs="0" ref="netex:Name"/>
+        <xs:element ref="netex:PublicUse"/>
+        <xs:element ref="netex:Gated"/>
+        <xs:element ref="netex:SiteRef"/>
+        <xs:element minOccurs="0" ref="netex:equipmentPlaces"/>
+        <xs:element ref="netex:IsExternal"/>
+        <xs:element ref="netex:IsEntry"/>
+        <xs:element ref="netex:IsExit"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="IsExternal" type="xs:boolean"/>
+  <xs:element name="IsEntry" type="xs:boolean"/>
+  <xs:element name="IsExit" type="xs:boolean"/>
+  <xs:element name="localServices">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:AssistanceService"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AssistanceService">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:validityConditions"/>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:infoLinks"/>
+        <xs:element ref="netex:AssistanceFacilityList"/>
+        <xs:element ref="netex:AssistanceAvailability"/>
+        <xs:element ref="netex:Staffing"/>
+        <xs:element ref="netex:Languages"/>
+        <xs:element ref="netex:AccessibilityTrainedStaff"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="validityConditions">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:AvailabilityCondition"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AvailabilityCondition">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:dayTypes"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="dayTypes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:DayType"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DayType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:properties"/>
+        <xs:element ref="netex:timebands"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="properties">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:PropertyOfDay"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PropertyOfDay">
+    <xs:complexType>
+      <xs:choice>
+        <xs:element ref="netex:DaysOfWeek"/>
+        <xs:element ref="netex:HolidayTypes"/>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DaysOfWeek" type="xs:string"/>
+  <xs:element name="HolidayTypes" type="xs:string"/>
+  <xs:element name="timebands">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Timeband"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Timeband">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:StartTime"/>
+        <xs:element ref="netex:EndTime"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="StartTime" type="xs:NMTOKEN"/>
+  <xs:element name="EndTime" type="xs:NMTOKEN"/>
+  <xs:element name="AssistanceFacilityList" type="xs:string"/>
+  <xs:element name="AssistanceAvailability" type="xs:NCName"/>
+  <xs:element name="Staffing" type="xs:NCName"/>
+  <xs:element name="Languages" type="xs:NCName"/>
+  <xs:element name="AccessibilityTrainedStaff" type="xs:boolean"/>
+  <xs:element name="StopPlaceType" type="xs:NCName"/>
+  <xs:element name="unlocalisedEquipments">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:SanitaryEquipment"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SanitaryEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element minOccurs="0" ref="netex:Description"/>
+        <xs:element ref="netex:SanitaryFacilityList"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SanitaryFacilityList" type="xs:NCName"/>
+  <xs:element name="quays">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:Quay"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Quay">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element minOccurs="0" ref="netex:placeTypes"/>
+        <xs:element minOccurs="0" ref="netex:Name"/>
+        <xs:sequence minOccurs="0">
+          <xs:element ref="netex:PrivateCode"/>
+          <xs:element ref="netex:AccessibilityAssessment"/>
+          <xs:element ref="netex:PublicUse"/>
+          <xs:element ref="netex:Covered"/>
+          <xs:element ref="netex:Gated"/>
+          <xs:element ref="netex:Lighting"/>
+          <xs:element ref="netex:SiteRef"/>
+        </xs:sequence>
+        <xs:element minOccurs="0" ref="netex:LevelRef"/>
+        <xs:element minOccurs="0" ref="netex:equipmentPlaces"/>
+        <xs:sequence minOccurs="0">
+          <xs:element ref="netex:TransportMode"/>
+          <xs:element ref="netex:BoardingUse"/>
+          <xs:element ref="netex:AlightingUse"/>
+        </xs:sequence>
+        <xs:element minOccurs="0" ref="netex:Length"/>
+        <xs:choice minOccurs="0">
+          <xs:element ref="netex:Width"/>
+          <xs:element ref="netex:PlateCode"/>
+        </xs:choice>
+        <xs:element ref="netex:QuayType"/>
+        <xs:element minOccurs="0" ref="netex:PlatformHeight"/>
+        <xs:element minOccurs="0" ref="netex:ParentQuayRef"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LevelRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BoardingUse" type="xs:boolean"/>
+  <xs:element name="AlightingUse" type="xs:boolean"/>
+  <xs:element name="PlateCode" type="xs:string"/>
+  <xs:element name="QuayType" type="xs:NCName"/>
+  <xs:element name="PlatformHeight" type="xs:decimal"/>
+  <xs:element name="ParentQuayRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="accessSpaces">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:AccessSpace"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AccessSpace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element minOccurs="0" ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:AccessibilityAssessment"/>
+        <xs:element ref="netex:PublicUse"/>
+        <xs:element minOccurs="0" ref="netex:Covered"/>
+        <xs:element ref="netex:Gated"/>
+        <xs:element ref="netex:Lighting"/>
+        <xs:element ref="netex:SiteRef"/>
+        <xs:element minOccurs="0" ref="netex:equipmentPlaces"/>
+        <xs:element ref="netex:AccessSpaceType"/>
+        <xs:element minOccurs="0" ref="netex:PassageType"/>
+        <xs:element minOccurs="0" ref="netex:ParentAccessSpaceRef"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AccessSpaceType" type="xs:NCName"/>
+  <xs:element name="PassageType" type="xs:NCName"/>
+  <xs:element name="ParentAccessSpaceRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="pathLinks">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:SitePathLink"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SitePathLink">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:From"/>
+        <xs:element ref="netex:To"/>
+        <xs:element ref="netex:PublicUse"/>
+        <xs:element ref="netex:AllowedUse"/>
+        <xs:element ref="netex:SiteRef"/>
+        <xs:element minOccurs="0" ref="netex:placeEquipments"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="From" type="netex:PlaceRef"/>
+  <xs:element name="To" type="netex:PlaceRef"/>
+  <xs:element name="AllowedUse" type="xs:NCName"/>
+  <xs:element name="ResourceFrame">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:TypeOfFrameRef"/>
+        <xs:element ref="netex:responsibilitySets"/>
+        <xs:element ref="netex:typesOfValue"/>
+        <xs:element ref="netex:organisations"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="responsibilitySets">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:ResponsibilitySet"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ResponsibilitySet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:roles"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="roles">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:ResponsibilityRoleAssignment"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ResponsibilityRoleAssignment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:ResponsibilitySetRef"/>
+        <xs:element ref="netex:Description"/>
+        <xs:element ref="netex:DataRoleType"/>
+        <xs:element ref="netex:StakeholderRoleType"/>
+        <xs:choice>
+          <xs:element ref="netex:ResponsibleOrganisationRef"/>
+          <xs:element ref="netex:ResponsiblePartRef"/>
+        </xs:choice>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="status" type="xs:NCName"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ResponsibilitySetRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DataRoleType" type="xs:NCName"/>
+  <xs:element name="StakeholderRoleType" type="xs:string"/>
+  <xs:element name="ResponsibleOrganisationRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ResponsiblePartRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+      <xs:attribute ref="xsi:type" use="required"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="typesOfValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:ValueSet"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ValueSet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:values"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="values">
+    <xs:complexType>
+      <xs:choice>
+        <xs:element maxOccurs="unbounded" ref="netex:TypeOfPlace"/>
+        <xs:element maxOccurs="unbounded" ref="netex:TypeOfPassengerInformationEquipment"/>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TypeOfPlace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Name"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TypeOfPassengerInformationEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Name"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="organisations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Operator"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Operator">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:VATNumber"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:ShortName"/>
+        <xs:element ref="netex:ContactDetails"/>
+        <xs:element ref="netex:OrganisationType"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VATNumber" type="xs:NCName"/>
+  <xs:element name="ContactDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Email"/>
+        <xs:element ref="netex:FurtherDetails"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Email" type="xs:string"/>
+  <xs:element name="FurtherDetails">
+    <xs:complexType mixed="true">
+      <xs:attribute name="lang" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="OrganisationType" type="xs:NCName"/>
+  <xs:element name="keyList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:KeyValue"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="KeyValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Key"/>
+        <xs:element ref="netex:Value"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Key" type="xs:NCName"/>
+  <xs:element name="Value" type="xs:anyURI"/>
+  <xs:element name="TypeOfFrameRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="versionRef" use="required" type="xs:decimal"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Description">
+    <xs:complexType mixed="true">
+      <xs:attribute name="lang" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Name">
+    <xs:complexType mixed="true">
+      <xs:attribute name="lang" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PrivateCode" type="xs:NMTOKEN"/>
+  <xs:element name="placeTypes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:TypeOfPlaceRef"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TypeOfPlaceRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:NMTOKEN"/>
+      <xs:attribute name="versionRef" type="xs:decimal"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AccessibilityAssessment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:MobilityImpairedAccess"/>
+        <xs:element ref="netex:limitations"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MobilityImpairedAccess" type="xs:NCName"/>
+  <xs:element name="limitations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:AccessibilityLimitation"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AccessibilityLimitation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:WheelchairAccess"/>
+        <xs:element ref="netex:StepFreeAccess"/>
+        <xs:element ref="netex:StairFreeAccess"/>
+        <xs:element ref="netex:EscalatorFreeAccess"/>
+        <xs:element ref="netex:LiftFreeAccess"/>
+        <xs:element ref="netex:RampFreeAccess"/>
+        <xs:element ref="netex:LevelAccessIntoVehicle"/>
+        <xs:element ref="netex:AudibleSignalsAvailable"/>
+        <xs:element ref="netex:VisualSignsAvailable"/>
+        <xs:element ref="netex:TactileGuidanceAvailable"/>
+        <xs:element ref="netex:GuideDogAccess"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WheelchairAccess" type="xs:NCName"/>
+  <xs:element name="StepFreeAccess" type="xs:NCName"/>
+  <xs:element name="StairFreeAccess" type="xs:NCName"/>
+  <xs:element name="EscalatorFreeAccess" type="xs:NCName"/>
+  <xs:element name="LiftFreeAccess" type="xs:NCName"/>
+  <xs:element name="RampFreeAccess" type="xs:NCName"/>
+  <xs:element name="LevelAccessIntoVehicle" type="xs:NCName"/>
+  <xs:element name="AudibleSignalsAvailable" type="xs:NCName"/>
+  <xs:element name="VisualSignsAvailable" type="xs:NCName"/>
+  <xs:element name="TactileGuidanceAvailable" type="xs:NCName"/>
+  <xs:element name="GuideDogAccess" type="xs:boolean"/>
+  <xs:element name="PublicUse" type="xs:NCName"/>
+  <xs:element name="Gated" type="xs:NCName"/>
+  <xs:element name="Lighting" type="xs:NCName"/>
+  <xs:element name="ShortName">
+    <xs:complexType mixed="true">
+      <xs:attribute name="lang" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SiteRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:NMTOKEN"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="equipmentPlaces">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" ref="netex:EquipmentPlace"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentPlace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element minOccurs="0" ref="netex:Centroid"/>
+        <xs:element ref="netex:PublicUse"/>
+        <xs:element ref="netex:placeEquipments"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Centroid">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Location"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Location">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:Longitude"/>
+        <xs:element ref="netex:Latitude"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Longitude" type="xs:decimal"/>
+  <xs:element name="Latitude" type="xs:decimal"/>
+  <xs:element name="placeEquipments">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:choice minOccurs="0">
+          <xs:element ref="netex:AccessVehicleEquipmentRef"/>
+          <xs:element ref="netex:StaircaseEquipmentRef"/>
+        </xs:choice>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:AccessVehicleEquipment"/>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:LiftEquipment"/>
+        <xs:choice minOccurs="0">
+          <xs:element ref="netex:LiftEquipmentRef"/>
+          <xs:element ref="netex:RampEquipmentRef"/>
+        </xs:choice>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:StaircaseEquipment"/>
+        <xs:choice minOccurs="0">
+          <xs:element ref="netex:EntranceEquipmentRef"/>
+          <xs:element ref="netex:SanitaryEquipmentRef"/>
+        </xs:choice>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:EscalatorEquipment"/>
+        <xs:choice minOccurs="0">
+          <xs:element ref="netex:PassengerInformationEquipmentRef"/>
+          <xs:element ref="netex:TravelatorEquipmentRef"/>
+        </xs:choice>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:RampEquipment"/>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:PassengerInformationEquipment"/>
+        <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:EntranceEquipment"/>
+        <xs:choice>
+          <xs:element ref="netex:EscalatorEquipmentRef"/>
+          <xs:element minOccurs="0" maxOccurs="unbounded" ref="netex:TravelatorEquipment"/>
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AccessVehicleEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="StaircaseEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AccessVehicleEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:Fixed"/>
+        <xs:element ref="netex:Hoist"/>
+        <xs:element ref="netex:Ramp"/>
+        <xs:element minOccurs="0" ref="netex:BearingCapacity"/>
+        <xs:element ref="netex:SuitableFor"/>
+        <xs:element ref="netex:AssistedBoardingLocation"/>
+        <xs:element ref="netex:GuideDogsAllowed"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Hoist" type="xs:boolean"/>
+  <xs:element name="Ramp" type="xs:boolean"/>
+  <xs:element name="BearingCapacity" type="xs:decimal"/>
+  <xs:element name="SuitableFor" type="xs:string"/>
+  <xs:element name="AssistedBoardingLocation" type="xs:NCName"/>
+  <xs:element name="GuideDogsAllowed" type="xs:boolean"/>
+  <xs:element name="LiftEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element minOccurs="0" ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:infoLinks"/>
+        <xs:element minOccurs="0" ref="netex:Width"/>
+        <xs:element minOccurs="0" ref="netex:Height"/>
+        <xs:element ref="netex:DirectionOfUse"/>
+        <xs:element ref="netex:SafeForGuideDog"/>
+        <xs:element minOccurs="0" ref="netex:Depth"/>
+        <xs:element minOccurs="0" ref="netex:MaximumLoad"/>
+        <xs:element ref="netex:WheelchairPassable"/>
+        <xs:element minOccurs="0" ref="netex:WheelchairTurningCircle"/>
+        <xs:element minOccurs="0" ref="netex:InternalWidth"/>
+        <xs:element minOccurs="0" ref="netex:InternalHeight"/>
+        <xs:element minOccurs="0" ref="netex:ThroughLoader"/>
+        <xs:element ref="netex:Attendant"/>
+        <xs:element ref="netex:AlarmButton"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DirectionOfUse" type="xs:NCName"/>
+  <xs:element name="Depth" type="xs:decimal"/>
+  <xs:element name="MaximumLoad" type="xs:decimal"/>
+  <xs:element name="WheelchairPassable" type="xs:boolean"/>
+  <xs:element name="WheelchairTurningCircle" type="xs:decimal"/>
+  <xs:element name="InternalWidth" type="xs:decimal"/>
+  <xs:element name="InternalHeight" type="xs:decimal"/>
+  <xs:element name="ThroughLoader" type="xs:boolean"/>
+  <xs:element name="Attendant" type="xs:boolean"/>
+  <xs:element name="AlarmButton" type="xs:boolean"/>
+  <xs:element name="LiftEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RampEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="StaircaseEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:SafeForGuideDog"/>
+        <xs:element minOccurs="0" ref="netex:NumberOfSteps"/>
+        <xs:element minOccurs="0" ref="netex:StepColourContrast"/>
+        <xs:element ref="netex:StepCondition"/>
+        <xs:element minOccurs="0" ref="netex:TactileWriting"/>
+        <xs:element ref="netex:TopEnd"/>
+        <xs:element ref="netex:BottomEnd"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NumberOfSteps" type="xs:integer"/>
+  <xs:element name="StepColourContrast" type="xs:boolean"/>
+  <xs:element name="StepCondition" type="xs:NCName"/>
+  <xs:element name="EntranceEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SanitaryEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EscalatorEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element minOccurs="0" ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element minOccurs="0" ref="netex:Height"/>
+        <xs:element ref="netex:SafeForGuideDog"/>
+        <xs:element ref="netex:HandrailType"/>
+        <xs:element ref="netex:TactileWriting"/>
+        <xs:element ref="netex:TopEnd"/>
+        <xs:element ref="netex:BottomEnd"/>
+        <xs:element ref="netex:DogsMustBeCarried"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="HandrailType" type="xs:NCName"/>
+  <xs:element name="DogsMustBeCarried" type="xs:boolean"/>
+  <xs:element name="PassengerInformationEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TravelatorEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RampEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element minOccurs="0" ref="netex:Width"/>
+        <xs:element minOccurs="0" ref="netex:Height"/>
+        <xs:element ref="netex:SafeForGuideDog"/>
+        <xs:element minOccurs="0" ref="netex:Length"/>
+        <xs:element minOccurs="0" ref="netex:TactileWriting"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PassengerInformationEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element minOccurs="0" ref="netex:PrivateCode"/>
+        <xs:element ref="netex:Fixed"/>
+        <xs:element ref="netex:PassengerInformationEquipmentList"/>
+        <xs:element ref="netex:TypeOfPassengerInformationEquipmentRef"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PassengerInformationEquipmentList" type="xs:string"/>
+  <xs:element name="TypeOfPassengerInformationEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:NCName"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EntranceEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:Door"/>
+        <xs:element ref="netex:RevolvingDoor"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Door" type="xs:boolean"/>
+  <xs:element name="RevolvingDoor" type="xs:boolean"/>
+  <xs:element name="EscalatorEquipmentRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TravelatorEquipment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:keyList"/>
+        <xs:element ref="netex:Name"/>
+        <xs:element ref="netex:PrivateCode"/>
+        <xs:element ref="netex:OutOfService"/>
+        <xs:element ref="netex:SafeForGuideDog"/>
+        <xs:element minOccurs="0" ref="netex:Length"/>
+        <xs:element ref="netex:IntegratesAnEscalatorPart"/>
+      </xs:sequence>
+      <xs:attribute name="id" use="required" type="xs:anyURI"/>
+      <xs:attribute name="version" use="required" type="xs:integer"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="OutOfService" type="xs:boolean"/>
+  <xs:element name="IntegratesAnEscalatorPart" type="xs:boolean"/>
+  <xs:element name="infoLinks">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="netex:InfoLink"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InfoLink" type="xs:anyURI"/>
+  <xs:element name="TransportMode" type="xs:NCName"/>
+  <xs:element name="Covered" type="xs:NCName"/>
+  <xs:element name="Length" type="xs:decimal"/>
+  <xs:element name="Width" type="xs:decimal"/>
+  <xs:complexType name="PlaceRef">
+    <xs:sequence>
+      <xs:element ref="netex:PlaceRef"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PlaceRef">
+    <xs:complexType>
+      <xs:attribute name="ref" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Fixed" type="xs:boolean"/>
+  <xs:element name="Height" type="xs:decimal"/>
+  <xs:element name="SafeForGuideDog" type="xs:boolean"/>
+  <xs:element name="TactileWriting" type="xs:boolean"/>
+  <xs:element name="TopEnd">
+    <xs:complexType/>
+  </xs:element>
+  <xs:element name="BottomEnd">
+    <xs:complexType/>
+  </xs:element>
+</xs:schema>

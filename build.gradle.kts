@@ -31,6 +31,7 @@ dependencies {
 
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.21.0")
     implementation("com.squareup.okhttp3:okhttp:5.3.2")
+    implementation("org.jdom:jdom2:2.0.6.1")
 
     // implementation("org.apache.commons:commons-csv:1.14.1")
     // implementation("net.java.dev.jna:jna-platform:5.18.1")
