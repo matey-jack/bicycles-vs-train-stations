@@ -1,3 +1,7 @@
 .idea
 .gradle
 build
+
+
+station-data/*.xml
+bewegunsdaten-berlin/*.json

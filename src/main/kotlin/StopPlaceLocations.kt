@@ -48,16 +48,28 @@ fun main() {
         }
     }
 
-    val csvFile = File("station-data/stop-place-locations.csv")
-    csvFile.bufferedWriter(Charsets.UTF_8).use { writer ->
-        writer.write("stop_place_name,longitude,latitude")
-        writer.newLine()
-        for (loc in locations) {
-            val escapedName = loc.stopPlaceName.replace("\"", "\"\"")
-            writer.write("\"$escapedName\",${loc.longitude},${loc.latitude}")
+    fun writeCsv(file: File, rows: List<Location>) {
+        file.bufferedWriter(Charsets.UTF_8).use { writer ->
+            writer.write("stop_place_name,longitude,latitude")
             writer.newLine()
+            for (loc in rows) {
+                val escapedName = loc.stopPlaceName.replace("\"", "\"\"")
+                writer.write("\"$escapedName\",${loc.longitude},${loc.latitude}")
+                writer.newLine()
+            }
         }
     }
 
+    val csvFile = File("station-data/stop-place-locations.csv")
+    writeCsv(csvFile, locations)
     println("Wrote ${locations.size} locations to ${csvFile.path}")
+
+    val berlinFirst = locations
+        .filter { "Berlin" in it.stopPlaceName }
+        .groupBy { it.stopPlaceName }
+        .values
+        .mapNotNull { it.firstOrNull() }
+    val berlinCsvFile = File("station-data/stop-place-locations-berlin.csv")
+    writeCsv(berlinCsvFile, berlinFirst)
+    println("Wrote ${berlinFirst.size} Berlin locations to ${berlinCsvFile.path}")
 }
