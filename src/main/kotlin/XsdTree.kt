@@ -6,8 +6,9 @@ import org.jdom2.input.SAXBuilder
 import java.io.File
 
 /**
- * Parses station-data/station-data.xsd and prints a recursive element tree
- * starting from the top-level element PublicationDelivery.
+ * Parses station-data/station-data.xsd and writes a recursive element tree
+ * to station-data/xsd-tree.tst, starting from the top-level element PublicationDelivery.
+ * Elements that have already appeared earlier in the tree are marked with ** and not expanded.
  */
 fun main() {
     val doc = SAXBuilder().build(File("station-data/station-data.xsd"))
@@ -23,7 +24,13 @@ fun main() {
         childrenOf[name] = refs
     }
 
-    printTree("PublicationDelivery", childrenOf, "", mutableListOf())
+    val lines = mutableListOf<String>()
+    val seen = mutableSetOf<String>()
+    buildTree("PublicationDelivery", childrenOf, "", seen, lines)
+
+    val output = File("station-data/xsd-tree.tst")
+    output.writeText(lines.joinToString("\n") + "\n")
+    println("Written to ${output.path}")
 }
 
 /** Recursively collects all ref= attribute values from descendant xs:element nodes. */
@@ -31,35 +38,32 @@ private fun collectRefs(node: Element, xs: Namespace, result: MutableList<String
     for (child in node.children) {
         val ref = child.getAttributeValue("ref")
         if (ref != null) {
-            // refs look like "netex:ElementName" — strip namespace prefix
-            val localName = ref.substringAfter(':')
-            result += localName
+            result += ref.substringAfter(':')
         }
         collectRefs(child, xs, result)
     }
 }
 
 /**
- * Prints the element tree recursively.
- * [ancestors] tracks the current path to detect cycles and avoid infinite recursion.
+ * Builds the tree lines recursively.
+ * [seen] is a global set of elements already printed; a repeat gets ** and is not expanded further.
  */
-private fun printTree(
+private fun buildTree(
     name: String,
     childrenOf: Map<String, List<String>>,
     indent: String,
-    ancestors: MutableList<String>,
+    seen: MutableSet<String>,
+    lines: MutableList<String>,
 ) {
-    val children = childrenOf[name]
-    val marker = if (children.isNullOrEmpty()) "" else ""
-    println("$indent$name$marker")
-
-    if (name in ancestors) return // cycle guard (shouldn't happen in this XSD)
-
-    if (children.isNullOrEmpty()) return
-
-    ancestors += name
-    for (child in children) {
-        printTree(child, childrenOf, "$indent  ", ancestors)
+    if (name in seen) {
+        lines += "$indent$name **"
+        return
     }
-    ancestors.removeLast()
+    seen += name
+    lines += "$indent$name"
+
+    val children = childrenOf[name] ?: return
+    for (child in children) {
+        buildTree(child, childrenOf, "$indent  ", seen, lines)
+    }
 }

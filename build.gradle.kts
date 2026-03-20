@@ -50,6 +50,11 @@ kotlin {
     jvmToolchain(24)
 }
 
+tasks.register<JavaExec>("runClass") {
+    classpath = sourceSets["main"].runtimeClasspath
+    mainClass = (project.findProperty("mainClass") as String?) ?: "MainKt"
+}
+
 detekt {
     config.setFrom("detekt.yml")
     buildUponDefaultConfig = false

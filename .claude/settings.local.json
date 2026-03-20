@@ -13,7 +13,10 @@
       "Bash(INPUT=\"C:/Users/Robert/s/hackathon-bike-station/station-data/2026-03-20T02_28_09.xml\")",
       "Bash(OUTPUT=\"C:/Users/Robert/s/hackathon-bike-station/station-data/station-data.xsd\")",
       "Bash(\"$JAVA\" -Xmx2g -jar /tmp/trang.jar \"$INPUT\" \"$OUTPUT\")",
-      "Bash(JAVA_HOME=\"/c/Users/Robert/.jdks/corretto-24.0.2\" ./gradlew run)"
+      "Bash(JAVA_HOME=\"/c/Users/Robert/.jdks/corretto-24.0.2\" ./gradlew run)",
+      "Bash(JAVA_HOME=\"/c/Users/Robert/.jdks/corretto-24.0.2\" ./gradlew runClass -PmainClass=ebuparser.XsdTreeKt)",
+      "Bash(JAVA_HOME=\"C:\\\\Users\\\\Robert\\\\.jdks\\\\corretto-24.0.2\" gradle runClass -PmainClass=StopPlaceLocationsKt)",
+      "Bash(JAVA_HOME=\"C:\\\\Users\\\\Robert\\\\.jdks\\\\corretto-24.0.2\" ./gradlew runClass -PmainClass=StopPlaceLocationsKt)"
     ]
   }
 }

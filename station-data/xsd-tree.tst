@@ -15,17 +15,11 @@ PublicationDelivery
           Description
       frames
         SiteFrame
-          keyList
-            KeyValue
-              Key
-              Value
-          TypeOfFrameRef
+          keyList **
+          TypeOfFrameRef **
           stopPlaces
             StopPlace
-              keyList
-                KeyValue
-                  Key
-                  Value
+              keyList **
               Name
               PrivateCode
               placeTypes
@@ -62,45 +56,33 @@ PublicationDelivery
               ParentSiteRef
               levels
                 Level
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
+                  keyList **
+                  Name **
                   ShortName
-                  PublicUse
+                  PublicUse **
                   RelativeLevelOrder
               entrances
                 Entrance
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PublicUse
-                  Gated
+                  keyList **
+                  Name **
+                  PublicUse **
+                  Gated **
                   SiteRef
                   equipmentPlaces
                     EquipmentPlace
-                      keyList
-                        KeyValue
-                          Key
-                          Value
+                      keyList **
                       Centroid
                         Location
                           Longitude
                           Latitude
-                      PublicUse
+                      PublicUse **
                       placeEquipments
                         AccessVehicleEquipmentRef
                         StaircaseEquipmentRef
                         AccessVehicleEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
+                          keyList **
+                          Name **
+                          PrivateCode **
                           Fixed
                           Hoist
                           Ramp
@@ -109,12 +91,9 @@ PublicationDelivery
                           AssistedBoardingLocation
                           GuideDogsAllowed
                         LiftEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
+                          keyList **
+                          Name **
+                          PrivateCode **
                           infoLinks
                             InfoLink
                           Width
@@ -133,13 +112,10 @@ PublicationDelivery
                         LiftEquipmentRef
                         RampEquipmentRef
                         StaircaseEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          SafeForGuideDog
+                          keyList **
+                          Name **
+                          PrivateCode **
+                          SafeForGuideDog **
                           NumberOfSteps
                           StepColourContrast
                           StepCondition
@@ -149,190 +125,60 @@ PublicationDelivery
                         EntranceEquipmentRef
                         SanitaryEquipmentRef
                         EscalatorEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Height
-                          SafeForGuideDog
+                          keyList **
+                          Name **
+                          PrivateCode **
+                          Height **
+                          SafeForGuideDog **
                           HandrailType
-                          TactileWriting
-                          TopEnd
-                          BottomEnd
+                          TactileWriting **
+                          TopEnd **
+                          BottomEnd **
                           DogsMustBeCarried
                         PassengerInformationEquipmentRef
                         TravelatorEquipmentRef
                         RampEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Width
-                          Height
-                          SafeForGuideDog
+                          keyList **
+                          Name **
+                          PrivateCode **
+                          Width **
+                          Height **
+                          SafeForGuideDog **
                           Length
-                          TactileWriting
+                          TactileWriting **
                         PassengerInformationEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Fixed
+                          keyList **
+                          Name **
+                          PrivateCode **
+                          Fixed **
                           PassengerInformationEquipmentList
                           TypeOfPassengerInformationEquipmentRef
                         EntranceEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
+                          keyList **
+                          Name **
+                          PrivateCode **
                           Door
                           RevolvingDoor
                         EscalatorEquipmentRef
                         TravelatorEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
+                          keyList **
+                          Name **
+                          PrivateCode **
                           OutOfService
-                          SafeForGuideDog
-                          Length
+                          SafeForGuideDog **
+                          Length **
                           IntegratesAnEscalatorPart
                   IsExternal
                   IsEntry
                   IsExit
-              placeEquipments
-                AccessVehicleEquipmentRef
-                StaircaseEquipmentRef
-                AccessVehicleEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  Fixed
-                  Hoist
-                  Ramp
-                  BearingCapacity
-                  SuitableFor
-                  AssistedBoardingLocation
-                  GuideDogsAllowed
-                LiftEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  infoLinks
-                    InfoLink
-                  Width
-                  Height
-                  DirectionOfUse
-                  SafeForGuideDog
-                  Depth
-                  MaximumLoad
-                  WheelchairPassable
-                  WheelchairTurningCircle
-                  InternalWidth
-                  InternalHeight
-                  ThroughLoader
-                  Attendant
-                  AlarmButton
-                LiftEquipmentRef
-                RampEquipmentRef
-                StaircaseEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  SafeForGuideDog
-                  NumberOfSteps
-                  StepColourContrast
-                  StepCondition
-                  TactileWriting
-                  TopEnd
-                  BottomEnd
-                EntranceEquipmentRef
-                SanitaryEquipmentRef
-                EscalatorEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  Height
-                  SafeForGuideDog
-                  HandrailType
-                  TactileWriting
-                  TopEnd
-                  BottomEnd
-                  DogsMustBeCarried
-                PassengerInformationEquipmentRef
-                TravelatorEquipmentRef
-                RampEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  Width
-                  Height
-                  SafeForGuideDog
-                  Length
-                  TactileWriting
-                PassengerInformationEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  Fixed
-                  PassengerInformationEquipmentList
-                  TypeOfPassengerInformationEquipmentRef
-                EntranceEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  Door
-                  RevolvingDoor
-                EscalatorEquipmentRef
-                TravelatorEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  OutOfService
-                  SafeForGuideDog
-                  Length
-                  IntegratesAnEscalatorPart
+              placeEquipments **
               localServices
                 AssistanceService
                   validityConditions
                     AvailabilityCondition
                       dayTypes
                         DayType
-                          Name
+                          Name **
                           properties
                             PropertyOfDay
                               DaysOfWeek
@@ -341,13 +187,9 @@ PublicationDelivery
                             Timeband
                               StartTime
                               EndTime
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  infoLinks
-                    InfoLink
+                  keyList **
+                  Name **
+                  infoLinks **
                   AssistanceFacilityList
                   AssistanceAvailability
                   Staffing
@@ -357,483 +199,69 @@ PublicationDelivery
               StopPlaceType
               unlocalisedEquipments
                 SanitaryEquipment
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  Description
+                  keyList **
+                  Name **
+                  Description **
                   SanitaryFacilityList
               quays
                 Quay
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  placeTypes
-                    TypeOfPlaceRef
-                  Name
-                  PrivateCode
-                  AccessibilityAssessment
-                    MobilityImpairedAccess
-                    limitations
-                      AccessibilityLimitation
-                        WheelchairAccess
-                        StepFreeAccess
-                        StairFreeAccess
-                        EscalatorFreeAccess
-                        LiftFreeAccess
-                        RampFreeAccess
-                        LevelAccessIntoVehicle
-                        AudibleSignalsAvailable
-                        VisualSignsAvailable
-                        TactileGuidanceAvailable
-                        GuideDogAccess
-                  PublicUse
+                  keyList **
+                  placeTypes **
+                  Name **
+                  PrivateCode **
+                  AccessibilityAssessment **
+                  PublicUse **
                   Covered
-                  Gated
-                  Lighting
-                  SiteRef
+                  Gated **
+                  Lighting **
+                  SiteRef **
                   LevelRef
-                  equipmentPlaces
-                    EquipmentPlace
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Centroid
-                        Location
-                          Longitude
-                          Latitude
-                      PublicUse
-                      placeEquipments
-                        AccessVehicleEquipmentRef
-                        StaircaseEquipmentRef
-                        AccessVehicleEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Fixed
-                          Hoist
-                          Ramp
-                          BearingCapacity
-                          SuitableFor
-                          AssistedBoardingLocation
-                          GuideDogsAllowed
-                        LiftEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          infoLinks
-                            InfoLink
-                          Width
-                          Height
-                          DirectionOfUse
-                          SafeForGuideDog
-                          Depth
-                          MaximumLoad
-                          WheelchairPassable
-                          WheelchairTurningCircle
-                          InternalWidth
-                          InternalHeight
-                          ThroughLoader
-                          Attendant
-                          AlarmButton
-                        LiftEquipmentRef
-                        RampEquipmentRef
-                        StaircaseEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          SafeForGuideDog
-                          NumberOfSteps
-                          StepColourContrast
-                          StepCondition
-                          TactileWriting
-                          TopEnd
-                          BottomEnd
-                        EntranceEquipmentRef
-                        SanitaryEquipmentRef
-                        EscalatorEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Height
-                          SafeForGuideDog
-                          HandrailType
-                          TactileWriting
-                          TopEnd
-                          BottomEnd
-                          DogsMustBeCarried
-                        PassengerInformationEquipmentRef
-                        TravelatorEquipmentRef
-                        RampEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Width
-                          Height
-                          SafeForGuideDog
-                          Length
-                          TactileWriting
-                        PassengerInformationEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Fixed
-                          PassengerInformationEquipmentList
-                          TypeOfPassengerInformationEquipmentRef
-                        EntranceEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Door
-                          RevolvingDoor
-                        EscalatorEquipmentRef
-                        TravelatorEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          OutOfService
-                          SafeForGuideDog
-                          Length
-                          IntegratesAnEscalatorPart
-                  TransportMode
+                  equipmentPlaces **
+                  TransportMode **
                   BoardingUse
                   AlightingUse
-                  Length
-                  Width
+                  Length **
+                  Width **
                   PlateCode
                   QuayType
                   PlatformHeight
                   ParentQuayRef
               accessSpaces
                 AccessSpace
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
-                  PrivateCode
-                  AccessibilityAssessment
-                    MobilityImpairedAccess
-                    limitations
-                      AccessibilityLimitation
-                        WheelchairAccess
-                        StepFreeAccess
-                        StairFreeAccess
-                        EscalatorFreeAccess
-                        LiftFreeAccess
-                        RampFreeAccess
-                        LevelAccessIntoVehicle
-                        AudibleSignalsAvailable
-                        VisualSignsAvailable
-                        TactileGuidanceAvailable
-                        GuideDogAccess
-                  PublicUse
-                  Covered
-                  Gated
-                  Lighting
-                  SiteRef
-                  equipmentPlaces
-                    EquipmentPlace
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Centroid
-                        Location
-                          Longitude
-                          Latitude
-                      PublicUse
-                      placeEquipments
-                        AccessVehicleEquipmentRef
-                        StaircaseEquipmentRef
-                        AccessVehicleEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Fixed
-                          Hoist
-                          Ramp
-                          BearingCapacity
-                          SuitableFor
-                          AssistedBoardingLocation
-                          GuideDogsAllowed
-                        LiftEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          infoLinks
-                            InfoLink
-                          Width
-                          Height
-                          DirectionOfUse
-                          SafeForGuideDog
-                          Depth
-                          MaximumLoad
-                          WheelchairPassable
-                          WheelchairTurningCircle
-                          InternalWidth
-                          InternalHeight
-                          ThroughLoader
-                          Attendant
-                          AlarmButton
-                        LiftEquipmentRef
-                        RampEquipmentRef
-                        StaircaseEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          SafeForGuideDog
-                          NumberOfSteps
-                          StepColourContrast
-                          StepCondition
-                          TactileWriting
-                          TopEnd
-                          BottomEnd
-                        EntranceEquipmentRef
-                        SanitaryEquipmentRef
-                        EscalatorEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Height
-                          SafeForGuideDog
-                          HandrailType
-                          TactileWriting
-                          TopEnd
-                          BottomEnd
-                          DogsMustBeCarried
-                        PassengerInformationEquipmentRef
-                        TravelatorEquipmentRef
-                        RampEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Width
-                          Height
-                          SafeForGuideDog
-                          Length
-                          TactileWriting
-                        PassengerInformationEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Fixed
-                          PassengerInformationEquipmentList
-                          TypeOfPassengerInformationEquipmentRef
-                        EntranceEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          Door
-                          RevolvingDoor
-                        EscalatorEquipmentRef
-                        TravelatorEquipment
-                          keyList
-                            KeyValue
-                              Key
-                              Value
-                          Name
-                          PrivateCode
-                          OutOfService
-                          SafeForGuideDog
-                          Length
-                          IntegratesAnEscalatorPart
+                  keyList **
+                  Name **
+                  PrivateCode **
+                  AccessibilityAssessment **
+                  PublicUse **
+                  Covered **
+                  Gated **
+                  Lighting **
+                  SiteRef **
+                  equipmentPlaces **
                   AccessSpaceType
                   PassageType
                   ParentAccessSpaceRef
               pathLinks
                 SitePathLink
-                  keyList
-                    KeyValue
-                      Key
-                      Value
-                  Name
+                  keyList **
+                  Name **
                   From
                   To
-                  PublicUse
+                  PublicUse **
                   AllowedUse
-                  SiteRef
-                  placeEquipments
-                    AccessVehicleEquipmentRef
-                    StaircaseEquipmentRef
-                    AccessVehicleEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      Fixed
-                      Hoist
-                      Ramp
-                      BearingCapacity
-                      SuitableFor
-                      AssistedBoardingLocation
-                      GuideDogsAllowed
-                    LiftEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      infoLinks
-                        InfoLink
-                      Width
-                      Height
-                      DirectionOfUse
-                      SafeForGuideDog
-                      Depth
-                      MaximumLoad
-                      WheelchairPassable
-                      WheelchairTurningCircle
-                      InternalWidth
-                      InternalHeight
-                      ThroughLoader
-                      Attendant
-                      AlarmButton
-                    LiftEquipmentRef
-                    RampEquipmentRef
-                    StaircaseEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      SafeForGuideDog
-                      NumberOfSteps
-                      StepColourContrast
-                      StepCondition
-                      TactileWriting
-                      TopEnd
-                      BottomEnd
-                    EntranceEquipmentRef
-                    SanitaryEquipmentRef
-                    EscalatorEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      Height
-                      SafeForGuideDog
-                      HandrailType
-                      TactileWriting
-                      TopEnd
-                      BottomEnd
-                      DogsMustBeCarried
-                    PassengerInformationEquipmentRef
-                    TravelatorEquipmentRef
-                    RampEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      Width
-                      Height
-                      SafeForGuideDog
-                      Length
-                      TactileWriting
-                    PassengerInformationEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      Fixed
-                      PassengerInformationEquipmentList
-                      TypeOfPassengerInformationEquipmentRef
-                    EntranceEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      Door
-                      RevolvingDoor
-                    EscalatorEquipmentRef
-                    TravelatorEquipment
-                      keyList
-                        KeyValue
-                          Key
-                          Value
-                      Name
-                      PrivateCode
-                      OutOfService
-                      SafeForGuideDog
-                      Length
-                      IntegratesAnEscalatorPart
+                  SiteRef **
+                  placeEquipments **
         ResourceFrame
-          keyList
-            KeyValue
-              Key
-              Value
-          TypeOfFrameRef
+          keyList **
+          TypeOfFrameRef **
           responsibilitySets
             ResponsibilitySet
-              keyList
-                KeyValue
-                  Key
-                  Value
-              Name
+              keyList **
+              Name **
               roles
                 ResponsibilityRoleAssignment
                   ResponsibilitySetRef
-                  Description
+                  Description **
                   DataRoleType
                   StakeholderRoleType
                   ResponsibleOrganisationRef
@@ -841,21 +269,18 @@ PublicationDelivery
                     type
           typesOfValue
             ValueSet
-              Name
+              Name **
               values
                 TypeOfPlace
-                  Name
+                  Name **
                 TypeOfPassengerInformationEquipment
-                  Name
+                  Name **
           organisations
             Operator
-              keyList
-                KeyValue
-                  Key
-                  Value
+              keyList **
               VATNumber
-              Name
-              ShortName
+              Name **
+              ShortName **
               ContactDetails
                 Email
                 FurtherDetails
