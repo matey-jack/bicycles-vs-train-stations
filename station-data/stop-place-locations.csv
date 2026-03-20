@@ -1,0 +1,2446 @@
+stop_place_name,longitude,latitude
+"Berlin Ostbahnhof",13.4356788,52.5099225
+"Berlin Ostbahnhof",13.4361946,52.5103927
+"Berlin Ostbahnhof",13.4344051,52.5101319
+"Berlin Ostbahnhof",13.4359158,52.5101324
+"Berlin Ostbahnhof",13.43606,52.5102679
+"Bonn-Bad Godesberg",7.1595619,50.6837783
+"Bonn-Bad Godesberg",7.159708,50.6838665
+"Bonn-Bad Godesberg",7.15954,50.6837
+"Gevelsberg Hbf",7.3395864,51.3244353
+"Gevelsberg Hbf",7.339819,51.324313
+"Lochham",11.4314304,48.1293156
+"Lengerich (Westf)",7.52424,52.10328
+"Coburg",10.9577358,50.2628138
+"Coburg",10.9575085,50.2627855
+"Coburg",10.957253,50.2627537
+"Leverkusen Mitte",6.9914426,51.0314045
+"Leverkusen Mitte",6.9916612,51.0314248
+"Leverkusen Mitte",6.9912212,51.0314607
+"Heddesheim/Hirschberg",8.63372,49.50926
+"Heddesheim/Hirschberg",8.63346,49.50925
+"Abensberg",11.84611,48.81932
+"Abensberg",11.846255,48.81951
+"Leutkirch",10.01611,47.82622
+"Leutkirch",10.01589,47.82636
+"Linz (Rhein)",7.275878,50.569624
+"Linz (Rhein)",7.275696,50.56956
+"Berlin Attilastraße",13.3612496,52.4471296
+"Furth im Wald",12.8386676,49.3097181
+"Furth im Wald",12.8386429,49.3098508
+"Au (Sieg)",7.656456155,50.77366611
+"Au (Sieg)",7.656399081,50.77380406
+"Mittlerer Landweg",10.1321198,53.4976364
+"Saalfeld (Saale)",11.37456312,50.65041736
+"Saalfeld (Saale)",11.37481414,50.65041291
+"Saalfeld (Saale)",11.37431635,50.65042575
+"Guntersblum",8.3511715,49.7914779
+"Guntersblum",8.3509779,49.7915075
+"Augsburg Haunstetterstraße",10.901814,48.354912
+"Augsburg Haunstetterstraße",10.9018073,48.3550802
+"Augsburg-Hochzoll",10.9445712,48.3523527
+"Bacharach",7.7696073,50.0556184
+"Bacharach",7.7698319,50.055725
+"Berlin-Lichtenrade",13.396408,52.387203
+"Berlin-Lichtenrade",13.396518,52.387023
+"Lichtentanne (Sachs)",12.41931083,50.69930766
+"Lichtentanne (Sachs)",12.41935855,50.69913576
+"Lindau-Reutin",9.7022023,47.5525406
+"Lindau-Reutin",9.7022143,47.5523405
+"Aumühle",10.3147041,53.529963
+"Hückelhoven-Baal",6.2736838,51.0333205
+"Castrop-Rauxel Hbf",7.304525,51.5737335
+"Castrop-Rauxel Hbf",7.3046271,51.5736002
+"Limburg (Lahn)",8.063169377,50.38440942
+"Limburgerhof",8.390043173,49.42354158
+"Löhne (Westf)",8.713338,52.196752
+"Löhne (Westf)",8.713511,52.196305
+"Löhne (Westf)",8.713389,52.19661
+"Wilhelmshorst",13.067333,52.331383
+"Wilhelmshorst",13.067231,52.33154
+"Babelsberg",13.091279,52.39128276
+"Letter",9.6390187,52.3940446
+"Celle Pbf",10.0629019,52.620995
+"Celle Pbf",10.0624164,52.6210504
+"Celle Pbf",10.0626725,52.6210203
+"Babenhausen (Hess)",8.95718,49.9578
+"Babenhausen (Hess)",8.95731,49.9577
+"Bad Ems",7.728815954,50.3276154
+"Friedrichshafen Stadt",9.473812,47.653169
+"Friedrichshafen Stadt",9.4739274,47.6532817
+"Friedrichshafen Stadt",9.473819,47.652996
+"Leipzig-Thekla",12.4282863,51.3721568
+"Grünstadt",8.167896324,49.56446461
+"Grünstadt",8.167696433,49.56441421
+"Chemnitz Mitte",12.913,50.827
+"Friedrichsdorf (Taunus)",8.644968,50.252058
+"Friedrichsdorf (Taunus)",8.644764,50.252047
+"Lichtenfels",11.058974,50.146496
+"Lichtenfels",11.059124,50.146364
+"Lichtenfels",11.0592875,50.14624
+"Berlin Hauptbahnhof",13.3691925,52.5251729
+"Berlin Hauptbahnhof",13.3694339,52.52481
+"Berlin Hauptbahnhof",13.3693077,52.5250088
+"Berlin Hauptbahnhof",13.3696107,52.525028
+"Berlin Hauptbahnhof",13.3697392,52.5248491
+"Berlin Hauptbahnhof",13.3694928,52.525195
+"Grünberg (Oberhess)",8.9598408,50.5966018
+"Grünberg (Oberhess)",8.9597623,50.5967065
+"Sagehorn",9.01144,53.0825
+"Sagehorn",9.01147,53.08273
+"Mönchengladbach Hbf",6.4456338,51.1968148
+"Mönchengladbach Hbf",6.4461979,51.1966324
+"Mönchengladbach Hbf",6.4459652,51.1967326
+"Mönchengladbach Hbf",6.4465193,51.1963783
+"Mönchengladbach Hbf",6.4464349,51.1965302
+"Porz (Rhein)",7.0647733,50.8828485
+"Porz (Rhein)",7.0646,50.8830363
+"Winden (Pfalz)",8.122137456,49.09497613
+"Winden (Pfalz)",8.122385667,49.09494265
+"Groß Gerau-Dornberg",8.4946438,49.9118805
+"Groß Gerau-Dornberg",8.4948966,49.9119747
+"Groß Gerau-Dornberg",8.4943315,49.9119319
+"Solingen Mitte",7.0893933,51.1659372
+"Saarbrücken-Burbach",6.9565507,49.2421823
+"Berlin-Friedenau",13.34053244,52.46995554
+"Berlin-Friedenau",13.3405235,52.46995067
+"Leipzig Coppiplatz",12.3667999,51.3668175
+"Leipzig Coppiplatz",12.3668426,51.3669408
+"Moosburg",11.930251,48.469785
+"Moosburg",11.930498,48.469738
+"Baunatal-Guntershausen",9.46667,51.23031
+"Baunatal-Guntershausen",9.46692,51.23035
+"Wildau",13.633745,52.3192108
+"Wicklesgreuth",10.7111823,49.3105338
+"Buttenheim",11.0132286,49.7999875
+"Friedrichsberg",10.0574187,53.576088
+"Iserlohn-Letmathe",7.61794,51.36286
+"Iserlohn-Letmathe",7.618,51.36274
+"Rottweil",8.63912,48.16506
+"Rottweil",8.63911,48.16522
+"Rottweil",8.6391,48.16538
+"Cottbus Hbf",14.3249,51.7508
+"Cottbus Hbf",14.3248975,51.7516443
+"Cottbus Hbf",14.32472593,51.75118426
+"Cottbus Hbf",14.3249106,51.7515159
+"Cottbus Hbf",14.32476447,51.75053847
+"Cottbus Hbf",14.3249089,51.7510009
+"Cottbus Hbf",14.3248433,51.7523311
+"Coswig (b Dresden)",13.5790899,51.1230578
+"Coswig (b Dresden)",13.5789745,51.1229498
+"Dachau Bahnhof",11.4441154,48.2548718
+"Dachau Bahnhof",11.44434,48.2548953
+"Fürth (Bay) Hbf",10.9900662,49.46994
+"Gütersloh Hbf",8.3851385,51.9068958
+"Gütersloh Hbf",8.3849136,51.9070098
+"Achim",9.0304963,53.0158206
+"Achim",9.0307463,53.0160056
+"Achim",9.0306605,53.0161278
+"Bad Breisig",7.304552,50.504346
+"Bad Breisig",7.304404,50.504256
+"Lohhof",11.581022,48.288108
+"Lohhof",11.58122,48.28805
+"Mindelheim",10.5015527,48.0446576
+"Mindelheim",10.5013357,48.0447513
+"Aachen Hbf",6.0914006,50.7675157
+"Aachen Hbf",6.0912217,50.767839
+"Aachen Hbf",6.0911305,50.7680045
+"Aachen Hbf",6.09134,50.767629
+"Limburg Süd",8.096013637,50.38229824
+"Limburg Süd",8.096380955,50.38246484
+"Lippstadt",8.3488571,51.6706285
+"Bad Homburg",8.62138,50.2201
+"Bad Homburg",8.62133,50.2199
+"Bad Kösen",11.7183315,51.1315713
+"Fröndenberg",7.7621711,51.471033
+"Fröndenberg",7.7622378,51.4714759
+"Fröndenberg",7.7621868,51.4712546
+"Fröttstädt",10.574032,50.930169
+"Fröttstädt",10.574109,50.930296
+"Winterbach (b Schorndorf)",9.482,48.7983956
+"Winterbach (b Schorndorf)",9.4819676,48.7985441
+"Lörrach Hbf",7.6656525,47.6142586
+"Lörrach Hbf",7.6654208,47.6143341
+"Bad Friedrichshall Hbf",9.199707,49.2317228
+"Bad Friedrichshall Hbf",9.1995569,49.2316053
+"Bad Friedrichshall Hbf",9.1993461,49.2314404
+"Bad Friedrichshall Hbf",9.1998994,49.2318836
+"Poppenbüttel",10.0938365,53.6518199
+"Dallgow-Döberitz",13.057728,52.5436755
+"Groß Rohrheim",8.476438,49.713849
+"Groß Rohrheim",8.476623,49.713739
+"Calbe (Saale) Ost",11.8105891,51.9201981
+"Calbe (Saale) Ost",11.810308,51.9202022
+"Bad Bentheim",7.159224,52.309928
+"Bad Bentheim",7.15925,52.310076
+"Aachen-Rothe Erde",6.116671,50.7703266
+"Günzburg",10.27941762,48.46062298
+"Günzburg",10.27933543,48.46074819
+"Günzburg",10.27949751,48.46049807
+"Lengenfeld (Vogtl)",12.3731798,50.57317847
+"Buxtehude",9.6880936,53.4705832
+"Buxtehude",9.688127,53.4704393
+"Leonberg",9.0035218,48.7995987
+"Leonberg",9.0036278,48.7994846
+"Sachsen (b Ansbach)",10.6613622,49.2929883
+"Sachsen (b Ansbach)",10.6615417,49.2928972
+"Augustfehn",7.75944,53.220945
+"Augustfehn",7.75944,53.220832
+"Lingen (Ems)",7.322403607,52.5206628
+"Bad Kreuznach",7.86687,49.8425
+"Bad Kreuznach",7.86632,49.8428
+"Bad Kreuznach",7.86662,49.8426
+"Bad Kreuznach",7.86687,49.8425
+"Leipzig-Möckern",12.3536605,51.3650111
+"Mörfelden",8.5660032,49.979993
+"Freinsheim",8.2050927,49.5016499
+"Freinsheim",8.2049773,49.5016277
+"Wiesloch-Walldorf",8.6643717,49.2916147
+"Wiesloch-Walldorf",8.6645721,49.2915517
+"Mittenwald",11.26564203,47.44019193
+"Mittenwald",11.26585148,47.44023022
+"Rübenkamp",10.0328931,53.6066193
+"Mössingen",9.046232226,48.40409301
+"Ruhland",13.8703224,51.4555258
+"Ruhland",13.8704906,51.4554354
+"Leipzig-Paunsdorf",12.44489304,51.34422429
+"Freilassing",12.9770019,47.8371127
+"Freilassing",12.9768978,47.8367963
+"Freilassing",12.9769419,47.8369293
+"Freilassing",12.9768573,47.8366723
+"Bad Kleinen",11.4666913,53.7670031
+"Bad Kleinen",11.4669114,53.7667123
+"Lindern",6.2074888,50.9967284
+"Lindern",6.2073186,50.996884
+"Möckmühl",9.358133,49.320818
+"Möckmühl",9.357924,49.320825
+"Berlin Hackescher Markt",13.4021597,52.5226233
+"Leipzig Hbf",12.3789908,51.3440833
+"Leipzig Hbf",12.3789697,51.3444291
+"Leverkusen-Küppersteg",6.9878299,51.0464997
+"Darmstadt-Eberstadt",8.625854,49.814246
+"Darmstadt-Eberstadt",8.626066,49.814179
+"Mühlacker",8.84532,48.953123
+"Mühlacker",8.84539,48.952877
+"Mühlacker",8.84536,48.952997
+"Winsen (Luhe)",10.2086659,53.3533419
+"Freital-Potschappel",13.6616429,51.0132846
+"Leverkusen-Rheindorf",6.96349,51.06423
+"Haar",11.7310649,48.1114233
+"Winnenden",9.392473,48.8796308
+"Winnenden",9.3922968,48.8797019
+"Aachen Schanz",6.0738418,50.7693513
+"Aachen Schanz",6.0740669,50.7693944
+"Berlin-Wilhelmshagen",13.72156,52.43924
+"Berlin-Wilhelmshagen",13.72133,52.43907
+"Sandersleben (Anh)",11.56019197,51.67898948
+"Sandersleben (Anh)",11.55989147,51.6790014
+"Fürth-Klinikum",10.967504,49.482557
+"Löbau (Sachs)",14.6713589,51.0993991
+"Löbau (Sachs)",14.6713245,51.0995518
+"Leipzig Völkerschlachtdenkmal",12.4068235,51.319193
+"Chemnitz Hbf",12.9308241,50.8391133
+"Chemnitz Hbf",12.9310391,50.8390855
+"Wesel",6.6269856,51.6557698
+"Wesel",6.6272226,51.6557496
+"Freital-Hainsberg",13.6376388,50.9884515
+"Saarlouis Hbf",6.7500602,49.3277256
+"Saarlouis Hbf",6.7501505,49.3278557
+"Rudolstadt (Thür)",11.3383662,50.7179608
+"Rudolstadt (Thür)",11.3384128,50.717821
+"Rüsselsheim",8.4131741,49.9914569
+"Rüsselsheim",8.4131388,49.9917086
+"Hagen-Oberhagen",7.479131,51.350958
+"Darmstadt Süd",8.636718,49.854989
+"Grunbach",9.4205554,48.8104151
+"Grunbach",9.4205167,48.8102619
+"Freising",11.7445365,48.3950247
+"Freising",11.7443796,48.3951179
+"Freising",11.7442023,48.3951218
+"Fürstenfeldbruck",11.2618501,48.1717509
+"Fürstenfeldbruck",11.261861,48.171917
+"Hamburg Airport (Flughafen)",10.0067125,53.6323657
+"Hamburg Airport (Flughafen)",10.0066382,53.6329646
+"Hamburg Airport (Flughafen)",10.006633,53.63298
+"Hamburg Airport (Flughafen)",10.00671,53.63241
+"Darmstadt Hbf",8.6290451,49.8725147
+"Darmstadt Hbf",8.6293117,49.8725263
+"Darmstadt Hbf",8.6300911,49.8725678
+"Darmstadt Hbf",8.6298163,49.8725555
+"Darmstadt Hbf",8.6295535,49.87254
+"Darmstadt Hbf",8.6303864,49.8725612
+"Hagen Hbf",7.4610323,51.3626409
+"Hagen Hbf",7.4597695,51.3627891
+"Hagen Hbf",7.4607235,51.3627962
+"Hagen Hbf",7.4603511,51.3628126
+"Hagen Hbf",7.4614525,51.3627097
+"Plettenberg",7.869193705,51.23178967
+"Plettenberg",7.8693707,51.2319191
+"Aalen Hbf",10.0962998,48.8404066
+"Aalen Hbf",10.0965287,48.840427
+"Aalen Hbf",10.0967487,48.840446
+"Bützow",11.998315,53.837215
+"Bützow",11.998096,53.837322
+"Berlin Westkreuz",13.2838186,52.5008704
+"Berlin Westkreuz",13.2835706,52.5012026
+"Berlin Westkreuz",13.2840041,52.5006372
+"Augsburg Hbf",10.88599,48.36538
+"Augsburg Hbf",10.88544,48.36517
+"Augsburg Hbf",10.88562,48.36525
+"Augsburg Hbf",10.8852,48.36517
+"Augsburg Hbf",10.88532,48.36503
+"Augsburg Hbf",10.88581,48.36532
+"Augsburg Hbf",10.88613,48.36551
+"Augsburg Hbf",10.88626,48.36538
+"Minden (Westf)",8.934979,52.2906174
+"Saarbrücken Hbf",6.9911738,49.2419534
+"Saarbrücken Hbf",6.9909672,49.2410677
+"Saarbrücken Hbf",6.9910233,49.2413138
+"Saarbrücken Hbf",6.9910671,49.241505
+"Fürstenwalde (Spree)",14.0597869,52.3668678
+"Fürstenwalde (Spree)",14.0595488,52.3666664
+"Fürstenwalde (Spree)",14.0598719,52.3669841
+"Coesfeld (Westf)",7.1641789,51.9393288
+"Coesfeld (Westf)",7.1639409,51.9392784
+"Coesfeld (Westf)",7.1636978,51.9392174
+"Cochem (Mosel)",7.166562596,50.15321389
+"Cochem (Mosel)",7.167036272,50.15311935
+"Leipzig-Plagwitz",12.3221404,51.3286666
+"Wickede (Ruhr)",7.8705354,51.4934238
+"Wickede (Ruhr)",7.8705554,51.4932879
+"Rottendorf",10.028841,49.79111
+"Rottendorf",10.029078,49.791835
+"Rottendorf",10.029337,49.791847
+"Wetzlar",8.5039906,50.5655992
+"Wetzlar",8.5039906,50.5657382
+"Chemnitz Süd",12.926,50.824
+"Porta Westfalica",8.92077734,52.24406503
+"Berlin-Westend",13.2841667,52.5188262
+"Leipzig-Stötteritz",12.4115732,51.3247751
+"Frechen-Königsdorf",6.77829126,50.93652433
+"Leipzig-Connewitz",12.3868102,51.3012028
+"Leipzig-Connewitz",12.3865983,51.3012833
+"Plochingen",9.4117977,48.7130432
+"Plochingen",9.410957,48.7126977
+"Leipzig-Gohlis",12.373008,51.3630942
+"Leipzig-Gohlis",12.3739945,51.3630634
+"Nürnberg-Steinbühl",11.0685343,49.4428782
+"Lövenich",6.834541,50.9428834
+"Löwenberg (Mark)",13.1899,52.89665
+"Löwenberg (Mark)",13.19011,52.89671
+"Witten Hbf",7.3296228,51.4354859
+"Witten Hbf",7.3294025,51.4354071
+"Wittenberge",11.7626628,53.0030127
+"Wittenberge",11.7630456,53.0033015
+"Wittenberge",11.7628592,53.0031606
+"Berlin-Wittenau (Wilhelmsruher Damm)",13.3358087,52.5961894
+"Berlin Messe Nord/ZOB",13.2826146,52.5061989
+"Berlin Messe Nord/ZOB",13.2828215,52.5067928
+"Güstrow",12.172517,53.800788
+"Güstrow",12.172185,53.800721
+"Güstrow",12.172685,53.800894
+"Deisenhofen",11.583466,48.0199928
+"Deisenhofen",11.5832964,48.0199554
+"Deggendorf Hbf",12.9498145,48.8391212
+"Deggendorf Hbf",12.9496284,48.8391668
+"Dedensen / Gümmer",9.51975,52.4073
+"Wittlich Hbf",6.9434629,49.9731784
+"Wittlich Hbf",6.9435199,49.9730564
+"Wittlich Hbf",6.9437239,49.9729346
+"Sangerhausen",11.294619,51.4797414
+"Sangerhausen",11.2944891,51.4800162
+"Sangerhausen",11.2945616,51.4798689
+"Witzenhausen Nord",9.8627452,51.3515225
+"Witzenhausen Nord",9.8627081,51.3517064
+"Moers",6.6415534,51.4507272
+"Moers",6.6417812,51.4507568
+"Halberstadt Hbf",11.07307938,51.89960517
+"Halberstadt Hbf",11.0729165,51.89933638
+"Halberstadt Hbf",11.07299908,51.89947809
+"Delmenhorst",8.6297194,53.0527241
+"Delmenhorst",8.6299778,53.0528773
+"Berlin-Friedrichsfelde Ost",13.5187139,52.5141394
+"Delitzsch unt Bf",12.3452505,51.5250055
+"Delitzsch unt Bf",12.345535,51.5249925
+"Wohltorf",10.2779104,53.5205516
+"Wolfen (Bitterfeld)",12.2794528,51.6610551
+"Dessau Hbf",12.2344547,51.8400852
+"Dessau Hbf",12.2352251,51.8399059
+"Halle (Saale) Hbf",11.9866251,51.477296
+"Halle (Saale) Hbf",11.9863767,51.4772092
+"Halle (Saale) Hbf",11.9861049,51.4770443
+"Halle (Saale) Hbf",11.9876742,51.4776664
+"Berlin Savignyplatz",13.3198177,52.505119
+"Wolfsburg Hbf",10.787768,52.4296041
+"Wolfsburg Hbf",10.7877966,52.4294428
+"Wolfsburg Hbf",10.7879152,52.4292183
+"Berlin Wollankstraße",13.3927,52.5649428
+"Wolmirstedt",11.63543,52.25082
+"Wolmirstedt",11.63611,52.25107
+"Detmold",8.8732492,51.9406765
+"Mühlhausen (Thür)",10.4745411,51.20896697
+"Mühlhausen (Thür)",10.47434848,51.20887066
+"Mülheim (Ruhr)-Styrum",6.8526474,51.4492699
+"Diebsteich",9.934241,53.568822
+"Salzwedel",11.1612578,52.8583467
+"Salzwedel",11.1612032,52.8581995
+"Salzwedel",11.1611189,52.8581158
+"Mülheim (Ruhr) Hbf",6.886385,51.4312735
+"Mülheim (Ruhr) Hbf",6.8865299,51.4314028
+"Wörth (Isar)",12.3330533,48.6243271
+"München Donnersbergerbrücke",11.536033,48.1425745
+"München Donnersbergerbrücke",11.5360226,48.1427628
+"München Donnersbergerbrücke",11.5350792,48.142914
+"München-Hackerbrücke",11.5486828,48.1419606
+"Berlin Schichauweg",13.3896652,52.3983767
+"Berlin Schichauweg",13.3891448,52.3986614
+"Wörth (Rhein)",8.2728292,49.0456767
+"Wörth (Rhein)",8.2730541,49.0459638
+"Wörth (Rhein)",8.2729399,49.0457828
+"Worms Hbf",8.356718,49.6349067
+"Worms Hbf",8.35647706,49.63492424
+"Worms Hbf",8.3562823,49.6349374
+"Wörrstadt",8.1140217,49.845964
+"Wörrstadt",8.1139028,49.8461796
+"München Ost",11.6069327,48.1277588
+"München Ost",11.6064328,48.1274026
+"München Ost",11.6060289,48.1276904
+"München Ost",11.6062876,48.1275233
+"München Ost",11.605851,48.1278064
+"München Ost",11.6054912,48.1280412
+"München Ost",11.6056694,48.1279239
+"München Rosenheimer Platz",11.5936987,48.1287413
+"München St Martin Straße",11.59573,48.118528
+"Schkeuditz",12.22159339,51.40250889
+"Schkeuditz",12.22171129,51.40235652
+"München Siemenswerke",11.5334729,48.0955725
+"München Siemenswerke",11.5330696,48.0955121
+"Schkopau",11.99201,51.38926
+"Schkopau",11.99182,51.38924
+"München Heimeranplatz",11.5321003,48.1327356
+"Schifferstadt",8.365199391,49.39301066
+"Wrist",9.7477308,53.9320314
+"Merzenich",6.5179617,50.8399525
+"Berlin Wuhlheide",13.5531722,52.4690661
+"München-Freiham",11.4097435,48.1398721
+"München-Freiham",11.4096939,48.1400403
+"Bad Nauheim",8.7492144,50.3679344
+"Bad Nauheim",8.7489498,50.3678904
+"Bad Oeynhausen",8.796528,52.20546
+"Bad Oeynhausen",8.796605,52.205275
+"München-Allach",11.467999,48.1900078
+"Bad Oldesloe",10.382723,53.8052881
+"Bad Oldesloe",10.3823121,53.8054481
+"Bad Oldesloe",10.3820421,53.8055296
+"München-Berg am Laim",11.633373,48.1339871
+"Bad Pyrmont",9.27271248,51.97423993
+"München-Mittersendling",11.5363925,48.107422
+"München-Obermenzing",11.4779594,48.1643736
+"München-Obermenzing",11.4780749,48.1640797
+"München-Pasing",11.4615702,48.1500997
+"München-Pasing",11.461665,48.1502375
+"München-Pasing",11.4613819,48.1498202
+"München-Pasing",11.4614771,48.1499589
+"München-Pasing",11.4611382,48.1493237
+"München-Perlach",11.6299785,48.0935306
+"Bad Rappenau",9.101691407,49.23770767
+"München-Karlsfeld",11.4597613,48.2106435
+"München-Langwied",11.4326886,48.1629166
+"Bad Salzungen",10.2306987,50.8151746
+"Bad Salzungen",10.2307274,50.8149574
+"Bad Schandau",14.138985,50.9188159
+"Bad Schandau",14.1389922,50.9190364
+"München-Riem Pbf",11.67934,48.14424
+"Murnau",11.19264808,47.68244553
+"Murnau",11.1930857,47.6824826
+"Murrhardt",9.577524507,48.98228919
+"Münster (Westf) Hbf",7.6352518,51.9565354
+"Münster (Westf) Hbf",7.6355396,51.9565046
+"Münster (Westf) Hbf",7.6358594,51.95647
+"Münster (Westf) Hbf",7.6362526,51.9564281
+"Bad Hersfeld",9.7164402,50.8696268
+"Bad Hersfeld",9.7162193,50.8696938
+"Bad Schönborn Süd",8.6416881,49.1993877
+"Bad Vilbel Süd",8.733,50.178
+"Ahaus",7.01644,52.082113
+"Ahaus",7.016687,52.082116
+"Stendal Hbf",11.8548722,52.5947531
+"Stendal Hbf",11.8549272,52.59456
+"Stendal Hbf",11.854682,52.5949171
+"Freital-Deuben",13.6463966,50.9992042
+"Ahlen (Westf)",7.89548,51.76107
+"Ahlen (Westf)",7.89527,51.76114
+"Baden-Baden",8.18989893,48.789555
+"Baden-Baden",8.1900415,48.7894813
+"Baden-Baden",8.1896615,48.7896628
+"Baden-Baden",8.1902431,48.7893883
+"Bahrenfeld",9.9116045,53.5600664
+"Baiersdorf",11.0370067,49.6560533
+"Stetten-Beinstein",9.351997,48.811925
+"Stetten-Beinstein",9.352038,48.811807
+"Baldham",11.7868715,48.099259
+"Dieburg",8.840959,49.903427
+"Dieburg",8.8410729,49.9036251
+"Dieburg",8.8411025,49.9037472
+"Albrechtshof",13.1284359,52.549739
+"Albrechtshof",13.1279713,52.5494537
+"Albstadt-Ebingen",9.0267738,48.2101963
+"Stolberg (Rheinl) Hbf",6.21786,50.79473
+"Stolberg (Rheinl) Hbf",6.21817,50.79438
+"Bamberg",10.8998202,49.9006758
+"Bamberg",10.8996457,49.9005949
+"Bamberg",10.8999947,49.9007567
+"München-Laim Pbf",11.5036979,48.1445442
+"Ahrensburg",10.2363308,53.6692582
+"Ahrensburg",10.2364708,53.6691301
+"Ahrensburg",10.236206,53.6693799
+"Ahrensburg",10.2366423,53.6689694
+"Bammental",8.783475,49.3590945
+"Bammental",8.7832989,49.3591482
+"Stockdorf",11.40021,48.09282
+"Berlin Alexanderplatz",13.4121267,52.5210161
+"Berlin Alexanderplatz",13.4119673,52.520918
+"Alfeld (Leine)",9.8187542,51.9812353
+"Alfeld (Leine)",9.8186103,51.9811871
+"Berlin Storkower Straße",13.4647701,52.5237752
+"Stralsund Hbf",13.078,54.308292
+"Stralsund Hbf",13.0777,54.308284
+"Ludwigshafen (Rhein) Mitte",8.453072,49.4793109
+"Ludwigshafen (Rhein) Mitte",8.4528916,49.4793895
+"Bad Vilbel",8.7394137,50.1882969
+"Bad Vilbel",8.73339,50.178699
+"Bad Vilbel",8.7391959,50.1883361
+"Straubing",12.574235,48.876998
+"Straubing",12.574259,48.877139
+"Straubing",12.574217,48.876861
+"Altbach",9.3818236,48.7205663
+"Strullendorf",10.9620858,49.8451196
+"Altena (Westf)",7.6682299,51.3021463
+"Altena (Westf)",7.6682239,51.3020542
+"Altenbeken",8.94332,51.76617
+"Stuttgart Universität",9.1052685,48.7459266
+"Stuttgart Universität",9.1054333,48.7459615
+"Altenburg",12.443823,50.997287
+"Altenburg",12.443808,50.9972694
+"Stuttgart-Feuerbach",9.1689515,48.8140176
+"Stuttgart-Feuerbach",9.168779,48.813942
+"Stuttgart-Bad Cannstatt",9.2177312,48.8015699
+"Stuttgart-Bad Cannstatt",9.2174898,48.80109
+"Stuttgart-Bad Cannstatt",9.2176505,48.8014119
+"Stuttgart-Bad Cannstatt",9.2175775,48.8012716
+"Stuttgart-Bad Cannstatt",9.217427,48.8008686
+"Schandelah",10.685771,52.2673996
+"Schandelah",10.6856204,52.26734
+"Baden (Kr Verden)",9.0814856,53.0077094
+"Baden (Kr Verden)",9.0815532,53.0078726
+"Stuttgart Neckarpark",9.2410721,48.7919899
+"Stuttgart-Vaihingen",9.1128794,48.726288
+"Stuttgart-Vaihingen",9.11302,48.72621
+"Stuttgart-Untertürkheim Pbf",9.2504034,48.7797457
+"Stuttgart-Obertürkheim",9.2679733,48.7617098
+"Stuttgart-Rohr",9.1080387,48.7181252
+"Stuttgart Feuersee",9.1642329,48.7721826
+"Stuttgart Stadtmitte",9.17203,48.7754
+"Lübbenau (Spreewald)",13.96155084,51.86182394
+"Lübbenau (Spreewald)",13.96167007,51.8619366
+"Lübeck Flughafen",10.6973677,53.8041375
+"Lübben (Spreewald)",13.8777628,51.9395187
+"Lübben (Spreewald)",13.8775429,51.9393856
+"Stuttgart-Zuffenhausen",9.1670377,48.8297985
+"Stuttgart-Zuffenhausen",9.1661673,48.829548
+"Müllheim im Markgräflerland",7.59942,47.80932
+"München Isartor",11.5832312,48.1341822
+"Luckenwalde",13.1603624,52.0903684
+"Luckenwalde",13.1599996,52.0905157
+"Halle-Neustadt",11.9208202,51.4786463
+"Halle-Neustadt",11.9210207,51.4786578
+"Ludwigshafen-Mundenheim",8.4209194,49.4612238
+"Ludwigshafen-Mundenheim",8.4210837,49.4611688
+"Ludwigshafen-Oggersheim",8.3809493,49.4933325
+"Ludwigshafen-Oggersheim",8.381048,49.4934418
+"Ludwigsburg",9.1850897,48.8923969
+"Ludwigsburg",9.1848778,48.8923352
+"Ludwigsburg",9.1853279,48.8924643
+"Ludwigsfelde",13.2673725,52.298906
+"Ludwigsfelde",13.2676335,52.2988303
+"Holstenstraße",9.94873,53.56198
+"Hamburg Hbf",10.0069358,53.5533422
+"Hamburg Hbf",10.0073242,53.553147
+"Hamburg Hbf",10.0061578,53.5531808
+"Hamburg Hbf",10.006531,53.553256
+"Hamburg Hbf",10.0058804,53.5531197
+"Hamburg Hbf",10.0077828,53.5532639
+"Hamburg Dammtor",9.9900654,53.5605963
+"Hamburg Dammtor",9.9898759,53.5605071
+"München-Untermenzing",11.4726441,48.1778212
+"Haltern am See",7.1844033,51.737885
+"Haltern am See",7.1845742,51.7377395
+"Haltern am See",7.1848306,51.7375029
+"Ludwigshafen-Rheingönheim",8.4092543,49.4470516
+"Hamburg-Harburg",9.99026,53.45706
+"Hamburg-Harburg",9.9911142,53.4561709
+"Hamburg-Harburg",9.9915723,53.4561648
+"Hamburg-Harburg",9.9920899,53.4562694
+"Hamburg-Harburg",9.989817,53.457074
+"Hamburg-Bergedorf",10.206186,53.4898944
+"Hamburg-Bergedorf",10.2062254,53.4896814
+"Hamburg-Bergedorf",10.2060445,53.4899883
+"Hamburg-Bergedorf",10.2068198,53.4895345
+"Hamburg-Bergedorf",10.2068198,53.4895345
+"Hamburg-Altona",9.9345378,53.5516366
+"Hamburg-Altona",9.9347884,53.5520514
+"Sternschanze",9.965755,53.5637536
+"Hameln",9.375578768,52.10144052
+"Hameln",9.375285044,52.10208175
+"Wilhelmsburg",10.0067234,53.4980208
+"Wilhelmsburg",10.0069427,53.4978177
+"Hamburg-Rahlstedt",10.1536602,53.6043461
+"Lüneburg",10.4199226,53.249625
+"Lüneburg",10.4201246,53.2496284
+"Lüneburg",10.4196923,53.2496204
+"Stuttgart Österfeld",9.117624,48.736826
+"Stuttgart Österfeld",9.1155451,48.738452
+"Hamm (Westf) Hbf",7.8072483,51.6780534
+"Hamm (Westf) Hbf",7.807865,51.6781373
+"Hamm (Westf) Hbf",7.8081199,51.6781716
+"Hamm (Westf) Hbf",7.8083431,51.6782014
+"Hamm (Westf) Hbf",7.8075207,51.6780904
+"Hamm (Westf) Hbf",7.807,51.67801
+"Hanau Hbf",8.92884,50.120626
+"Hanau Hbf",8.9296658,50.1213127
+"Hanau Hbf",8.928853,50.120444
+"Dieskau",12.05192166,51.45047561
+"Dieringhausen",7.54223,50.98542
+"Hammerbrook",10.024191,53.545968
+"Diepholz",8.3806632,52.6051019
+"Bad Lausick",12.6483903,51.144285
+"Bad Lausick",12.6482041,51.1442218
+"München-Lochhausen",11.4074792,48.1767183
+"Lutherstadt Wittenberg Hbf",12.6624214,51.8675193
+"Lutherstadt Wittenberg Hbf",12.6620223,51.8676789
+"Lutherstadt Wittenberg Hbf",12.661577,51.8678584
+"Lutherstadt Wittenberg Hbf",12.661807,51.86776448
+"Magdeburg Hbf",11.6266811,52.1312017
+"Magdeburg Hbf",11.6273168,52.1305902
+"Magdeburg Hbf",11.62660975,52.13187058
+"Magdeburg Hbf",11.6275686,52.1305536
+"Magdeburg Hbf",11.6270645,52.1306165
+"Hannover-Linden/Fischerhof",9.7221106,52.3527905
+"Hannover-Leinhausen",9.96754971,52.3967928
+"Dillingen (Saar)",6.721902186,49.35301756
+"Dillingen (Saar)",6.721568251,49.35279483
+"Dillingen (Donau)",10.4886445,48.5811587
+"Dillingen (Donau)",10.4887015,48.5810349
+"Hannover Hbf",9.7421768,52.3773814
+"Hannover Hbf",9.7419962,52.3772322
+"Hannover Hbf",9.7413504,52.3767027
+"Hannover Hbf",9.7415293,52.3768518
+"Hannover Hbf",9.7423743,52.377501
+"Hannover Hbf",9.7417356,52.3770185
+"Hannover Bismarckstraße",9.7697042,52.3567864
+"Hannover Bismarckstraße",9.7694817,52.3567445
+"Stuttgart Schwabstraße",9.1550797,48.7697367
+"Leipzig-Lützschena",12.29273906,51.39012438
+"Leipzig-Lützschena",12.29282866,51.39022672
+"Hannover-Kleefeld",9.7905695,52.3736817
+"Mühlheim (Main)",8.8377715,50.1194644
+"Mühlheim (Main)",8.8377798,50.1191677
+"Wuppertal-Barmen",7.1949134,51.2668832
+"Dinslaken",6.7378763,51.5675101
+"Dinslaken",6.7381006,51.5676806
+"Magdeburg-Buckau",11.63009122,52.10927311
+"Magdeburg-Buckau",11.62988582,52.10919046
+"Magdeburg-Neustadt",11.6410593,52.14843
+"Magdeburg-Neustadt",11.6409202,52.1485275
+"Wuppertal Zoologischer Garten",7.106939,51.2434327
+"Wuppertal Hbf",7.1496793,51.2545937
+"Wuppertal Hbf",7.1497005,51.2544246
+"Wuppertal Hbf",7.1496922,51.2542621
+"Wuppertal Hbf",7.1506663,51.2550897
+"Wuppertal Hbf",7.1506444,51.2552102
+"Wuppertal Hbf",7.1507074,51.2548781
+"Wuppertal Hbf",7.149842,51.2548191
+"Wuppertal-Oberbarmen",7.2215438,51.2737806
+"Mainz Hbf",8.258448,50.0012316
+"Mainz Hbf",8.2589004,50.0013339
+"Mainz Hbf",8.2588243,50.001422
+"Mainz Hbf",8.2586627,50.0013112
+"Mainz Hbf",8.2582577,50.0011624
+"Hasselbrook",10.0566749,53.5649061
+"Hasbergen (Kr Osnabrück)",7.9539636,52.2418265
+"Hasbergen (Kr Osnabrück)",7.9540178,52.2416417
+"Hartmannshof",11.5547719,49.4990422
+"Schlüchtern",9.509357,50.340967
+"Schlüchtern",9.509225,50.341073
+"Wuppertal-Ronsdorf",7.215716,51.2266753
+"Wuppertal-Sonnborn",7.0967269,51.2405985
+"Wuppertal-Vohwinkel",7.0714895,51.2345719
+"Wuppertal-Vohwinkel",7.07183,51.23384
+"Wuppertal-Vohwinkel",7.07169,51.23397
+"Wuppertal-Vohwinkel",7.0719854,51.2337274
+"Wuppertal-Unterbarmen",7.1710445,51.2587816
+"Wurzen",12.7383141,51.3642336
+"Donaueschingen",8.499412,47.947946
+"Donaueschingen",8.499262,47.947698
+"Donaueschingen",8.499332,47.947816
+"Dombühl",10.2983178,49.2519949
+"Dombühl",10.2981958,49.25214
+"Würzburg Hbf",9.9356371,49.8021284
+"Würzburg Hbf",9.9362106,49.8016143
+"Würzburg Hbf",9.9357814,49.8025679
+"Würzburg Hbf",9.9357263,49.8023963
+"Würzburg Hbf",9.9355918,49.8019923
+"Würzburg Hbf",9.9356836,49.8022669
+"Würzburg-Heidingsfeld Ost",9.95258,49.7613
+"Würzburg-Heidingsfeld Ost",9.952431,49.76119
+"Dormagen",6.8148479,51.0995952
+"Dormagen",6.8147149,51.0994782
+"Donauwörth",10.770974,48.7142565
+"Donauwörth",10.7708805,48.71413
+"Donauwörth",10.7711588,48.7145068
+"Donauwörth",10.7710659,48.7143809
+"Wustermark",12.938047,52.5519324
+"Wustermark",12.9380197,52.5517831
+"Elstal",12.9988178,52.5476117
+"Ditzingen",9.0675944,48.823589
+"Naumburg (Saale) Hbf",11.79585,51.16262
+"Naumburg (Saale) Hbf",11.7959585,51.1625198
+"Naumburg (Saale) Hbf",11.7957287,51.1627442
+"Groß Gerau-Dornheim",8.493570814,49.87760491170711
+"Groß Gerau-Dornheim",8.4937925,49.877606989170204
+"Alte Wöhr (Stadtpark)",10.0355368,53.597362
+"Haßfurt",10.510282,50.033189
+"Haßfurt",10.510354,50.033296
+"Neckarsteinach",8.841562,49.4045341
+"Dortmund Stadthaus",7.4690102,51.507762
+"Dortmund Stadthaus",7.4689019,51.5080061
+"Dortmund Hbf",7.4592831,51.5178935
+"Dortmund Hbf",7.4591399,51.5182224
+"Dortmund Hbf",7.4593,51.51774
+"Dortmund Hbf",7.4590649,51.5184442
+"Dortmund Hbf",7.45918,51.51807
+"Dortmund Hbf",7.46047,51.51774
+"Dortmund Hbf",7.45891,51.51866
+"Zapfendorf",10.92922,50.01767
+"Zapfendorf",10.92941,50.0176
+"Mosbach-Neckarelz",9.11286574,49.34845901
+"Mosbach-Neckarelz",9.113097975,49.34843556
+"Neckargemünd",8.7879127,49.3937123
+"Neckargemünd",8.7879877,49.3935582
+"Neckargemünd",8.7878262,49.3938509
+"Zella-Mehlis",10.674441,50.646749
+"Zella-Mehlis",10.674441,50.646749
+"Iphofen",10.2554104,49.696753
+"Iphofen",10.2552854,49.6966409
+"Dortmund-Aplerbeck Süd",7.54967,51.484598
+"Arnsberg-Neheim-Hüsten",7.9705675,51.4377355
+"Arnsberg-Neheim-Hüsten",7.9707597,51.4378493
+"Wunstorf",9.450605945,52.42256655
+"Wunstorf",9.45036421,52.42215329
+"Berlin Schönhauser Allee",13.4148794,52.5493865
+"Zepernick (b Bernau)",13.5331,52.6592803
+"Neu Isenburg",8.665822086,50.05314482
+"Schorndorf",9.5260327,48.8070748
+"Schorndorf",9.5258688,48.8071943
+"Schorndorf",9.5260475,48.8069013
+"Filderstadt",9.2182974,48.6764913
+"Barmbek",10.0441287,53.5876292
+"Itzehoe",9.510183295,53.92387901
+"Itzehoe",9.510399081,53.92393493
+"Itzehoe",9.510496006,53.92410237
+"Barnstorf (Han)",8.5103037,52.7076573
+"Barnten",9.814859,52.195372
+"Barnten",9.8145048,52.1947258
+"Nettelnburg",10.1812701,53.48794603
+"Schopfheim",7.822123999,47.64776678
+"Netzschkau",12.24444205,50.6109231
+"Beckum-Neubeckum",8.021876,51.802196
+"Beckum-Neubeckum",8.021983,51.802056
+"Beckum-Neubeckum",8.022062,51.801782
+"Neubiberg",11.6603122,48.0757875
+"Neubiberg",11.6604654,48.0758254
+"Neubrandenburg",13.261634,53.561823
+"Neubrandenburg",13.261672,53.561949
+"Neubrandenburg",13.26137,53.561701
+"Neubrandenburg",13.261618,53.562169
+"Neubrücke (Nahe)",7.1724355,49.6060343
+"Neubrücke (Nahe)",7.1725886,49.6059312
+"Schwaan",12.1179222,53.9397556
+"Schwaan",12.1181614,53.939738
+"Suhl",10.6828687,50.6050284
+"Suhl",10.6826558,50.6051172
+"Neckarsulm",9.2201105,49.189078
+"Neckarsulm",9.2199343,49.1891256
+"Schwabach",11.0355118,49.3261643
+"Schwabach",11.0349822,49.326203
+"Schwabach",11.0352147,49.3261649
+"Schwabach-Limbach",11.0449795,49.3386363
+"Berlin Jannowitzbrücke",13.4189335,52.5144251
+"Bassum",8.7395734,52.8473587
+"Bassum",8.739753,52.847243
+"Neu-Ulm",10.0045157,48.3926249
+"Neu-Ulm",10.0043021,48.3927863
+"Neudietendorf",10.9106393,50.9143264
+"Neudietendorf",10.9107679,50.9142005
+"Jena West",11.5779918,50.9234861
+"Jena West",11.577755,50.9234879
+"Jena Paradies",11.587505,50.9247774
+"Jena Paradies",11.5873552,50.9249902
+"Berlin-Baumschulenweg",13.4895769,52.4675646
+"Berlin-Baumschulenweg",13.4897235,52.4676829
+"Bautzen",14.4287539,51.1730862
+"Bautzen",14.4288969,51.1731919
+"Zeitz",12.1308849,51.0566773
+"Zeitz",12.1308729,51.0565125
+"Leverkusen Chempark",6.996595727,51.0113225
+"Schwäbisch Gmünd",9.7875127,48.8010451
+"Schwäbisch Gmünd",9.7878145,48.8008813
+"Bayreuth Hbf",11.5801811,49.9496126
+"Bayreuth Hbf",11.5796953,49.9495801
+"Bayreuth Hbf",11.579976,49.9495599
+"Hallstadt (b Bamberg)",10.88553,49.9303
+"Bebra",9.7977875,50.9696772
+"Bebra",9.7980168,50.9697614
+"Bebra",9.7982727,50.9698587
+"Neuhaus (Pegnitz)",11.5513914,49.6266265
+"Neuhaus (Pegnitz)",11.5516848,49.6265084
+"Berlin Jungfernheide",13.300537,52.5305734
+"Berlin Jungfernheide",13.30063867,52.5303961
+"Halstenbek",9.8379705,53.6309724
+"Neufahrn (b Freising)",11.6603162,48.3211608
+"Jüterbog",13.0546,51.9977473
+"Jüterbog",13.0544427,51.9978362
+"Nauen",12.8854354,52.6126698
+"Nauen",12.8855561,52.6128636
+"Jünkerath",6.58138,50.34453
+"Kaiserslautern Hbf",7.7688406,49.4358623
+"Kaiserslautern Hbf",7.7687595,49.4360113
+"Kaiserslautern Hbf",7.7685791,49.4361634
+"Kaiserslautern Hbf",7.7689118,49.4357248
+"Kahla (Thür)",11.589323,50.808653
+"Kahla (Thür)",11.589378,50.808793
+"Sulzbach (Murr)",9.500320493,48.99939589
+"Sulzbach (Murr)",9.500395115,48.99955831
+"Sulzbach (Saar)",7.0552,49.29963
+"Berlin Bellevue",13.3474821,52.5200227
+"Bad Belzig",12.5945118,52.1360284
+"Bad Belzig",12.5945826,52.1361769
+"Sulz (Neckar)",8.636627,48.366596
+"Sünching",12.356209,48.884328
+"Sünching",12.356373,48.88441
+"Kamen",7.66188,51.58542
+"Kamen",7.6618,51.58551
+"Lübeck Hbf",10.6699413,53.8675129
+"Lübeck Hbf",10.6701326,53.8673328
+"Lübeck Hbf",10.6696041,53.8678298
+"Lübeck Hbf",10.6697661,53.8676746
+"Schönebeck (Elbe)",11.7332252,52.0187374
+"Schönebeck (Elbe)",11.7329896,52.0186832
+"Bensheim",8.616729,49.6805435
+"Bensheim",8.6169504,49.6805221
+"Bensheim-Auerbach",8.613311,49.701907
+"Bensheim-Auerbach",8.613092,49.701955
+"Tamm (Württ)",9.1252196,48.9218836
+"Bergen auf Rügen",13.41805462,54.42052727
+"Bergen auf Rügen",13.41790939,54.42069637
+"Syke",8.8101435,52.9159119
+"Syke",8.8096977,52.9158045
+"Taucha (b Leipzig)",12.4845755,51.3790399
+"Mainz-Gustavsburg",8.31345,49.99434
+"Mainz-Gustavsburg",8.31345,49.9942
+"Maisach",11.2579337,48.2140934
+"Mainz Römisches Theater",8.277823,49.9934104
+"Mainz Römisches Theater",8.2779422,49.9936236
+"Mainz Römisches Theater",8.2777643,49.9933099
+"Thesdorf",9.81347,53.6446186
+"Mannheim Hbf",8.4687787,49.4797554
+"Mannheim Hbf",8.4682094,49.4791894
+"Mannheim Hbf",8.4682799,49.479356
+"Mannheim Hbf",8.4686182,49.4796259
+"Mannheim Hbf",8.4684165,49.479466
+"Neu-Edingen/Friedrichsfeld",8.58005,49.44861
+"Neu-Edingen/Friedrichsfeld",8.58023,49.44855
+"Neu-Edingen/Friedrichsfeld",8.58042,49.44849
+"Mannheim-Friedrichsfeld Süd",8.5720016,49.4382114
+"Mannheim-Friedrichsfeld Süd",8.5721101,49.4383263
+"Mannheim-Käfertal",8.50364,49.50206
+"Mannheim-Käfertal",8.50339,49.50199
+"Mannheim-Rheinau",8.53445,49.42443
+"Marbach (Neckar)",9.2641377,48.943521
+"Marbach (Neckar)",9.2640072,48.9436529
+"Hedemünden",9.76206368591522,51.3921024651847
+"Hedemünden",9.762048730578295,51.39214387565185
+"Süßen",9.7604294,48.6832885
+"Süßen",9.7606522,48.6834261
+"Heide (Holst)",9.1010188,54.1936367
+"Heidelberg-Altstadt",8.720045,49.4149331
+"Heidelberg-Altstadt",8.720427779,49.41493234
+"Heidelberg Hbf",8.675635934,49.40370056
+"Heidelberg Hbf",8.675787367,49.40384584
+"Heidelberg Hbf",8.675483411,49.40355353
+"Heidelberg Hbf",8.675294073,49.40337113
+"Heidelberg Hbf",8.67514071,49.40322436
+"Heidelberg Hbf",8.67500272,49.40308247
+"Dortmund-Brackel",7.5501352,51.5207576
+"Heidelberg-Pfaffengrund/Wieblingen",8.641151,49.4121648
+"Heidelberg-Pfaffengrund/Wieblingen",8.6410557,49.4120415
+"Heidelberg-Kirchheim/Rohrbach",8.67531326,49.37869225
+"Heidelberg-Kirchheim/Rohrbach",8.675117498,49.37868012
+"Heidenheim",10.1565,48.680475
+"Heidenheim",10.1563,48.680377
+"Dortmund-Hörde",7.4990375,51.4878654
+"Dortmund-Hörde",7.4990843,51.4879828
+"Heidenau Süd",13.8743366,50.9719206
+"Dortmund-Kurl",7.5853508,51.5570569
+"Heilbronn Hbf",9.2076373,49.1433103
+"Heilbronn Hbf",9.2078396,49.1430494
+"Heilbronn Hbf",9.207734,49.1431749
+"Heilbronn Hbf",9.2079164,49.142861
+"Dortmund-Scharnhorst",7.5363388,51.5384236
+"Heilbad Heiligenstadt",10.1237847,51.3768757
+"Heilbad Heiligenstadt",10.1236667,51.3769795
+"Dortmund-Oespel",7.3835955,51.4882775
+"Dortmund-Oespel",7.383636,51.4884937
+"Marl-Hamm",7.13185,51.68314
+"Marl-Sinsen",7.1730346,51.6680376
+"Hamm-Heessen",7.8314412,51.7091256
+"Heimfeld",9.9628286,53.4655743
+"Dresden-Neustadt",13.7402429,51.0657885
+"Dresden-Neustadt",13.740602,51.0655717
+"Dresden-Neustadt",13.7404211,51.0656811
+"Dresden-Neustadt",13.740055,51.065902
+"Dresden-Klotzsche",13.7887002,51.114384
+"Dresden-Klotzsche",13.7889324,51.1143216
+"Dresden-Friedrichstadt",13.7085873,51.0559533
+"Schwaikheim",9.3552004,48.8685452
+"Schwaikheim",9.3553008,48.8683423
+"Helmstedt",11.01008062,52.22191209
+"Helmstedt",11.0103876,52.2218567
+"Heidenau",13.8593341,50.9810482
+"Heidenau",13.859123,50.9807944
+"Dresden Mitte",13.7235069,51.0556976
+"Dresden Mitte",13.7237027,51.0555968
+"Dresden Hbf",13.73264813,51.03953199
+"Dresden Hbf",13.7327395,51.0396961
+"Dresden Hbf",13.7333093,51.0403711
+"Dresden Hbf",13.7331579,51.0402032
+"Schwabmünchen",10.7682106,48.1787314
+"Schwabmünchen",10.7683549,48.1786136
+"Dresden-Zschachwitz",13.8454243,50.9894503
+"Hennigsdorf (b Berlin)",13.20592,52.6378
+"Hennigsdorf (b Berlin)",13.205669,52.637756
+"Dresden-Trachau",13.7050196,51.0896729
+"Dresden-Strehlen",13.7612436,51.0309089
+"Hennef (Sieg)",7.2851251,50.7731787
+"Dresden-Reick",13.7905435,51.0212907
+"Dresden-Plauen",13.70353,51.02998
+"Dresden-Pieschen",13.7259231,51.0816274
+"Dresden-Niedersedlitz",13.8282007,50.9998224
+"Duisburg Hbf",6.7763422,51.4296598
+"Duisburg Hbf",6.7766248,51.4296392
+"Duisburg Hbf",6.7754281,51.4297309
+"Duisburg Hbf",6.7757009,51.4297093
+"Duisburg Hbf",6.7769049,51.4296194
+"Duisburg Hbf",6.7759828,51.4296892
+"Duckterath",7.1021074,50.9846544
+"Schwarzenbek",10.48378733,53.5039196
+"Schwarzenbek",10.48392045,53.50413459
+"Schweich (DB)",6.7397516,49.8309775
+"Schweich (DB)",6.7398072,49.8308789
+"Neukieritzsch",12.41288,51.15063
+"Neukieritzsch",12.41311,51.15066
+"Neukieritzsch",12.41271,51.15056
+"Neumünster",9.9798685,54.0764005
+"Neumünster",9.9801067,54.0763556
+"Neumünster",9.9803284,54.0763144
+"Neumünster",9.98067,54.07624
+"Schwenningen (Neckar)",8.5360829,48.0599949
+"Schwenningen (Neckar)",8.5359846,48.0600657
+"Tharandt",13.5915241,50.9828227
+"Tharandt",13.5915867,50.9830238
+"Heimstetten",11.760538,48.158914
+"Heimstetten",11.760452,48.159063
+"Düren",6.4824396,50.8091938
+"Düren",6.48209,50.8094
+"Düren",6.4822802,50.809267
+"Dülmen",7.2953418,51.8274911
+"Dülken",6.33834,51.25707
+"Dülken",6.33824,51.25693
+"Neulußheim",8.53017,49.29193
+"Dresden-Dobritz",13.80867939,51.01162659
+"Neumarkt (Oberpf)",11.4566546,49.2732314
+"Neumarkt (Oberpf)",11.4570443,49.2733995
+"Schwelm",7.289685,51.2906165
+"Schwelm",7.2897197,51.290477
+"Schwelm",7.2897348,51.2904146
+"Schwerin Hbf",11.4076504,53.6342718
+"Schwerin Hbf",11.4074088,53.6342706
+"Schwerin Hbf",11.4070006,53.6343736
+"Neunkirchen (Saar) Hbf",7.1771903,49.3529637
+"Neunkirchen (Saar) Hbf",7.1771252,49.3531033
+"Neunkirchen (Saar) Hbf",7.1764477,49.3535412
+"Neunkirchen (Saar) Hbf",7.1765815,49.3534215
+"Bornheim-Sechtem",6.9579512,50.7953662
+"Seckach",9.3383682,49.4413415
+"Seckach",9.3384961,49.4414588
+"Karlsruhe-Hagsfeld",8.4538821,49.0272445
+"Karlsruhe-Hagsfeld",8.4541519,49.0272458
+"Karlsruhe-Durlach",8.4627475,49.0022006
+"Karlsruhe-Durlach",8.4626205,49.0023405
+"Karlsruhe-Durlach",8.4629476,49.0020318
+"Bergfelde (b Berlin)",13.3215298,52.6698079
+"Schwetzingen",8.57856,49.3838
+"Schwetzingen",8.57835,49.38377
+"Schwerte (Ruhr)",7.5589986,51.4422574
+"Schwerte (Ruhr)",7.5587811,51.4423088
+"Schwerte (Ruhr)",7.5592429,51.4421992
+"Neustadt (Weinstr) Hbf",8.1421583,49.3494282
+"Neustadt (Weinstr) Hbf",8.1421552,49.3495642
+"Neustadt (Weinstr) Hbf",8.1421629,49.349701
+"Neustadt (Dosse)",12.450491,52.852812
+"Neustadt (Dosse)",12.4507284,52.8528444
+"Neustadt (Dosse)",12.4507993,52.852985
+"Düsseldorf-Benrath",6.8789139,51.1623873
+"Düsseldorf-Benrath",6.8787047,51.1623072
+"Neuwied",7.473672142,50.43139238
+"Neuwied",7.473690011,50.43119599
+"Seelze Pbf",9.594353335,52.39176643
+"Seelze Pbf",9.594316182,52.39163291
+"Seelze Pbf",9.594469472,52.39190301
+"Neuwiedenthal",9.875653,53.4730844
+"Berlin Anhalter Bahnhof",13.3812848,52.5034874
+"Berlin Anhalter Bahnhof",13.381518,52.5034309
+"Heidenau-Großsedlitz",13.8940226,50.961088
+"Neustadt a Rübenberge",9.4552573,52.5032575
+"Berlin Frankfurter Allee",13.4747184,52.5147216
+"Berlin Friedrichstraße",13.3861932,52.5203623
+"Berlin Friedrichstraße",13.3864556,52.520204
+"Berlin Friedrichstraße",13.3876536,52.5203215
+"Berlin Friedrichstraße",13.3865544,52.5203528
+"Berlin Gesundbrunnen",13.3891592,52.5487805
+"Berlin Gesundbrunnen",13.3892166,52.5483554
+"Berlin Gesundbrunnen",13.3891877,52.5485649
+"Berlin Gesundbrunnen",13.3891225,52.549049
+"Berlin Gesundbrunnen",13.3890979,52.5492334
+"Berlin Greifswalder Straße",13.4387503,52.5403402
+"Niebüll",8.834652039,54.78952062
+"Niebüll",8.834899751,54.78952482
+"Niebüll",8.834505385,54.78949762
+"Neuss Hbf",6.6842241,51.2044954
+"Neuss Hbf",6.6848938,51.2040429
+"Neuss Hbf",6.6847199,51.2041587
+"Neuss Hbf",6.6840538,51.2046092
+"Berlin Nordbahnhof",13.3881913,52.532138
+"Berlin Nordbahnhof",13.3880175,52.5320384
+"Berlin Zoologischer Garten",13.33275603,52.50748293
+"Berlin Zoologischer Garten",13.3321203,52.507066
+"Berlin Zoologischer Garten",13.33236,52.507
+"Berlin-Adlershof",13.5409386,52.4351731
+"Berlin-Blankenburg",13.442888,52.5909783
+"Berlin-Buch",13.4925069,52.6365121
+"Seesen",10.1738165,51.8876174
+"Seesen",10.1735692,51.8870215
+"Berlin-Charlottenburg",13.3031371,52.5043439
+"Berlin-Charlottenburg",13.3030515,52.5044885
+"Berlin-Charlottenburg",13.3057238,52.5053437
+"Berlin-Charlottenburg",13.3057846,52.5052127
+"Neuwirtshaus (Porscheplatz)",9.1521596,48.8339228
+"Neuwirtshaus (Porscheplatz)",9.1521564,48.8337406
+"Berlin-Friedrichshagen",13.6249337,52.4573692
+"Berlin-Frohnau",13.2895389,52.6329133
+"Velbert-Neviges",7.0905029,51.3131572
+"Niederbiegen",9.621017189,47.8302962
+"Niederbiegen",9.620731501,47.830334
+"Kelsterbach",8.529818,50.062542
+"Keitum",8.370472,54.8883996
+"Berlin-Grünau",13.5734009,52.4131688
+"Berlin-Grünau",13.5732065,52.4130702
+"Berlin-Hohenschönhausen",13.5123563,52.5661846
+"Berlin-Hohenschönhausen",13.5121597,52.5661045
+"Berlin-Karlshorst",13.5257755,52.48117
+"Berlin-Karow",13.4700714,52.6157523
+"Berlin-Kaulsdorf",13.5900601,52.5121215
+"Berlin-Kaulsdorf",13.5901922,52.5122505
+"Berlin-Lichtenberg",13.4995074,52.510862
+"Berlin-Lichtenberg",13.4971783,52.5092922
+"Kettwig",6.953402,51.3630919
+"Kettwig",6.9533432,51.3632387
+"Kersbach",11.06054,49.686438
+"Berlin-Mahlsdorf",13.6117002,52.5121505
+"Berlin-Mahlsdorf",13.611659,52.5123106
+"Berlin-Mahlsdorf",13.61158,52.512
+"Berlin-Marzahn",13.5416038,52.5439346
+"Berlin-Rummelsburg",13.4775297,52.5014638
+"Berlin-Schlachtensee",13.2139398,52.4397582
+"Berlin-Schöneweide",13.508623,52.455802
+"Berlin-Schöneweide",13.50823,52.455541
+"Berlin-Schöneweide",13.508415,52.455689
+"Brühl-Kierberg",6.8878616,50.8377376
+"Brühl-Kierberg",6.8879807,50.8376903
+"Kiel Hbf",10.13251,54.3151
+"Kiel Hbf",10.13148,54.31531
+"Kiel Hbf",10.13212,54.31535
+"Dortmund-Kley",7.3649464,51.4894706
+"Marktoberdorf",10.6140966,47.7791848
+"Berlin-Schönholz",13.3803815,52.5718531
+"Berlin-Spandau",13.1983776,52.5343047
+"Berlin-Spandau",13.1985066,52.5345835
+"Berlin-Spandau",13.1984391,52.5344329
+"Berlin-Staaken",13.14238,52.53762
+"Berlin-Tempelhof",13.3852887,52.4707803
+"Berlin-Wannsee",13.1795426,52.4211627
+"Berlin-Wannsee",13.17934337,52.4212849
+"Berlin-Wannsee",13.1797635,52.4210267
+"Berlin-Wannsee",13.1788473,52.4218402
+"Berlin-Zehlendorf",13.2593074,52.4312785
+"Kirchenlaibach",11.7753027,49.8698841
+"Kirchenlaibach",11.775436,49.8701618
+"Kirchenlaibach",11.7753114,49.8700126
+"Dortmund-Mengede",7.3761049,51.5700572
+"Kirchberg (Murr)",9.3288629,48.9390913
+"Kirchberg (Murr)",9.3289098,48.9392383
+"Bernau (b Berlin)",13.5931556,52.6760432
+"Bernau (b Berlin)",13.5925984,52.6761324
+"Bernburg Hbf",11.7514802,51.7958525
+"Bernburg Hbf",11.7516614,51.7959059
+"Kirchentellinsfurt",9.1386268,48.529436
+"Kirchentellinsfurt",9.1384357,48.5294016
+"Tiefstack",10.06655,53.53079
+"Marburg (Lahn)",8.7747161,50.8191208
+"Marburg (Lahn)",8.775173,50.8192508
+"Marburg (Lahn)",8.774993,50.8191885
+"Marl Mitte",7.0997312,51.6538736
+"Karlsruhe Hbf",8.4006988,48.9936899
+"Karlsruhe Hbf",8.4009104,48.9933335
+"Karlsruhe Hbf",8.4011145,48.9929709
+"Karlsruhe Hbf",8.4011804,48.9927793
+"Karlsruhe Hbf",8.4010115,48.9931486
+"Karlsruhe Hbf",8.4012642,48.9926369
+"Karlsruhe Hbf",8.4008048,48.9935124
+"Berlin-Grunewald",13.26201185,52.48865979
+"Berlin-Grunewald",13.2618334,52.48878479
+"Tostedt",9.7314733,53.2717168
+"Tostedt",9.7313148,53.2718419
+"Berlin-Rummelsburg Betriebsbahnhof",13.4982066,52.4935891
+"Berlin-Johannisthal",13.523837,52.4468223
+"Berlin-Johannisthal",13.5244063,52.4471297
+"Betzdorf (Sieg)",7.869289,50.789524
+"Betzdorf (Sieg)",7.86916,50.7894
+"Traunstein",12.6389481,47.8700369
+"Trebbin",13.22997035,52.216902
+"Trebbin",13.22971668,52.21702725
+"Treuchtlingen",10.9079303,48.9613133
+"Treuchtlingen",10.908582,48.9612548
+"Treuchtlingen",10.9083496,48.9612553
+"Berlin Treptower Park",13.4618988,52.4937547
+"Berlin Treptower Park",13.461658,52.4938342
+"Marktredwitz",12.0824902,50.0042602
+"Marktredwitz",12.0822146,50.0044242
+"Trier Hbf",6.6525,49.7569
+"Trier Hbf",6.65233,49.7571
+"Trier West",6.62373,49.751899
+"Trier West",6.62348,49.7519
+"Troisdorf",7.1505074,50.8140664
+"Troisdorf",7.1503233,50.8138404
+"Troisdorf",7.1507029,50.8141959
+"Tübingen Hbf",9.0553039,48.5158556
+"Tübingen Hbf",9.0553612,48.5156827
+"Türkismühle",7.11467,49.5803
+"Türkismühle",7.11444,49.5804
+"Tuttlingen",8.799024,47.980394
+"Tuttlingen",8.798488,47.980633
+"Tuttlingen",8.798698,47.980555
+"Markt Schwaben",11.8609685,48.1931816
+"Markt Schwaben",11.8615643,48.1928075
+"Tutzing",11.2730914,47.9071947
+"Tutzing",11.2728904,47.9072267
+"Überlingen",9.16293,47.769
+"Leipzig-Engelsdorf",12.4790481,51.3438148
+"Leipzig-Engelsdorf",12.4790481,51.3438148
+"Herford",8.6635256,52.1196994
+"Herford",8.6641639,52.1194797
+"Herford",8.6639579,52.1195519
+"Herford",8.6637379,52.119629
+"Neustadt (Schwarzw)",8.210839,47.910463
+"Neustadt (Schwarzw)",8.21068847,47.910407
+"Niederbobritzsch",13.4405369,50.9013169
+"Niederbobritzsch",13.4404625,50.9012162
+"Nagold Stadtmitte",8.7282539,48.5513835
+"Titisee",8.155424,47.903277
+"Titisee",8.155553,47.903224
+"Herne",7.21803,51.5435194
+"Herne",7.217913,51.543741
+"Hermsdorf-Klosterlausnitz",11.8580525,50.9035975
+"Hermsdorf-Klosterlausnitz",11.85814442,50.90350401
+"Herrenberg",8.8625145,48.5939172
+"Herrenberg",8.8624116,48.5940481
+"Düsseldorf Wehrhahn",6.7978147,51.2293682
+"Düsseldorf-Eller Süd",6.8358566,51.1982195
+"Düsseldorf-Derendorf",6.7945887,51.2474984
+"Düsseldorf-Bilk",6.77663,51.20805
+"Düsseldorf-Bilk",6.7765297,51.2081668
+"HD-Weststadt/Südstadt",8.6891356,49.3983134
+"HD-Weststadt/Südstadt",8.689048648,49.39844262
+"Neckargemünd Altstadt",8.8025543,49.3921891
+"Neckargemünd Altstadt",8.8024658,49.3923217
+"Heidelberg-Orthopädie",8.774793841,49.41034984
+"Mosbach West",9.1343793,49.3470482
+"Düsseldorf-Hellerhof",6.9085037,51.1327018
+"Düsseldorf-Garath",6.89758,51.1437
+"Düsseldorf-Flingern",6.8111819,51.2262528
+"Düsseldorf-Reisholz",6.8617517,51.1801027
+"Düsseldorf-Reisholz",6.8615216,51.1800787
+"Duisburg Schlenk",6.77344,51.40116
+"Kirchhain (Bz Kassel)",8.92127,50.8239
+"Kirchhain (Bz Kassel)",8.92154,50.8239
+"Düsseldorf-Unterrath",6.7888088,51.276744
+"Schweinfurt Hbf",10.213052,50.035682
+"Schweinfurt Hbf",10.213253,50.035359
+"Schweinfurt Hbf",10.213169,50.035485
+"Hergatz",9.8266777,47.6465633
+"Hergatz",9.826795,47.6464412
+"Düsseldorf Zoo",6.7968827,51.236648
+"Münster-Hiltrup",7.6540147,51.9054579
+"Hildesheim Hbf",9.95245,52.15957
+"Hildesheim Hbf",9.9520767,52.1602422
+"Hildesheim Hbf",9.9520043,52.1603547
+"Hildesheim Hbf",9.9524311,52.1600101
+"Eberbach",8.9850093,49.4651425
+"Eberbach",8.985132997,49.46529455
+"Hilden",6.9220507,51.1669036
+"Berlin-Hermsdorf",13.306744,52.6181836
+"Herborn (Dillkr)",8.3078,50.68472
+"Herborn (Dillkr)",8.3078,50.68472
+"Düsseldorf Flughafen",6.78719,51.2916
+"Düsseldorf Flughafen",6.7865,51.29157
+"Düsseldorf Flughafen",6.7867388,51.2915756
+"Düsseldorf-Hamm",6.739607,51.2105692
+"Herzogenrath",6.0945623,50.8706558
+"Herzogenrath",6.0943019,50.8706698
+"Herzberg (Harz)",10.3298787,51.6442239
+"Herzberg (Harz)",10.3296,51.64418
+"Ebensfeld",10.954309,50.068015
+"Kehl",7.806418061,48.57642183
+"Kehl",7.806314085,48.57660964
+"Düsseldorf-Eller",6.8512351,51.2029731
+"Ebersbach (Fils)",9.5264767,48.7159443
+"Echterdingen",9.1686393,48.692264
+"Hinterzarten",8.10592,47.906269
+"Hinterzarten",8.106017,47.906397
+"Berlin-Wilhelmsruh",13.3630728,52.5812404
+"Twistringen",8.6447276,52.7919692
+"Twistringen",8.644912,52.7918848
+"Lörrach Schwarzwaldstraße",7.672134665,47.62401235
+"Ebing",10.91376,50.00125
+"Eberswalde Hbf",13.7970243,52.8338332
+"Eberswalde Hbf",13.796788,52.8339225
+"Eberswalde Hbf",13.7972272,52.8337565
+"Nidda",8.9991541,50.4111467
+"Nidda",8.9990006,50.4112499
+"Sehnde",9.962409405,52.31790342
+"Leipzig Bayerischer Bahnhof",12.3811442,51.3301361
+"Leipzig Bayerischer Bahnhof",12.3817986,51.3289208
+"Hirschhorn (Neckar)",8.8961173,49.4423019
+"Dresden Freiberger Straße",13.7196935,51.0486979
+"Dresden Bischofsplatz",13.7462588,51.0724365
+"Leipzig Markt",12.3747841,51.3411149
+"Schkeuditz West",12.19467717,51.4032529
+"Schkeuditz West",12.19461403,51.4031698
+"Leipzig-Sellerhausen",12.4254546,51.344936
+"Egelsbach",8.653617985,49.96914482
+"Düsseldorf Hbf",6.7941232,51.2202587
+"Düsseldorf Hbf",6.7946775,51.2200853
+"Düsseldorf Hbf",6.7954912,51.2196009
+"Düsseldorf Hbf",6.7952645,51.2197097
+"Düsseldorf Hbf",6.7943761,51.2201368
+"Düsseldorf Hbf",6.7948481,51.2200044
+"Düsseldorf Hbf",6.7938916,51.2203696
+"Düsseldorf Hbf",6.7950265,51.2198242
+"Düsseldorf Hbf",6.7941232,51.2202587
+"Düsseldorf Hbf",6.7952645,51.2197097
+"Düsseldorf Hbf",6.7948481,51.2200044
+"Düsseldorf Hbf",6.7950265,51.2198242
+"Düsseldorf Hbf",6.7954912,51.2196009
+"Düsseldorf Hbf",6.7946775,51.2200853
+"Düsseldorf Hbf",6.7943761,51.2201368
+"Düsseldorf Hbf",6.7938916,51.2203696
+"Efringen-Kirchen",7.56395,47.6555
+"Efringen-Kirchen",7.56402,47.6556
+"Hochdahl-Millrath",6.9666309,51.2164876
+"Hochdahl",6.9439524,51.2188114
+"Stellingen",9.91837,53.58975
+"Senden",10.05035,48.32425
+"Senden",10.05016,48.32418
+"Senden",10.05057,48.3243
+"Senftenberg",14.0037285,51.5269558
+"Senftenberg",14.0035887,51.52707
+"Siegburg/Bonn",7.203026,50.7940012
+"Ehingen (Donau)",9.7240849,48.2856864
+"Eggolsheim",11.03685,49.77481
+"Niederjosbach",8.3507458,50.1499609
+"Niederlahnstein",7.59975119,50.31615998
+"Niederlahnstein",7.599543248,50.31610244
+"Hirschaid",10.9918694,49.8190888
+"Ehningen (b Böblingen)",8.943011282,48.66212238
+"Siegen Hbf",8.0170407,50.8761701
+"Siegen Hbf",8.0168826,50.876264
+"Siegen Hbf",8.0165163,50.8764846
+"Niedernhausen (Taunus)",8.31304,50.15999
+"Niedernhausen (Taunus)",8.312757,50.159733
+"Niedernhausen (Taunus)",8.31292,50.15982
+"Siegen-Weidenau",8.02982784,50.8960023
+"Siegen-Weidenau",8.029504797,50.89597478
+"Flughafen Leipzig/Halle",12.2236229,51.4231807
+"Flughafen Leipzig/Halle",12.2236229,51.4231807
+"Flughafen Leipzig/Halle",12.2237195,51.4234836
+"Flughafen Leipzig/Halle",12.2236229,51.4231807
+"Sinsheim (Elsenz) Hbf",8.8753974,49.2503582
+"Sinsheim (Elsenz) Hbf",8.8750505,49.2503012
+"Berlin Hermannstraße",13.4314627,52.467665
+"Eglharting",11.865291,48.082027
+"Sinzig (Rhein)",7.258305,50.546825
+"Kißlegg",9.88215,47.79347
+"Kißlegg",9.88215,47.79353
+"Kirn",7.463861,49.78562
+"Kirn",7.463995,49.785509
+"Kirchzarten",7.959475,47.967954
+"Kirchzarten",7.959417,47.968065
+"Kirchweyhe",8.8470057,52.9834823
+"Kirchseeon",11.887156,48.070919
+"Bexbach",7.255004,49.3459
+"Nierstein",8.34292,49.871814
+"Nierstein",8.34316,49.871858
+"Solingen Hbf",7.0044099,51.1607607
+"Solingen Hbf",7.0041742,51.1606809
+"Niesky",14.8323,51.29865
+"Niesky",14.83242,51.29873
+"Biberach (Riß)",9.7934293,48.101637
+"Biberach (Riß)",9.7931483,48.10163
+"Biblis",8.450663,49.689159
+"Biblis",8.450789,49.689069
+"Niefern",8.76991,48.92021
+"Niefern",8.76979,48.92035
+"Bad Sobernheim",7.64957,49.78284
+"Bad Sobernheim",7.649644,49.782969
+"Singen (Hohentwiel)",8.841731,47.7591323
+"Singen (Hohentwiel)",8.841837,47.7590268
+"Singen (Hohentwiel)",8.8415905,47.7592723
+"Soest",8.1044114,51.5783059
+"Soest",8.1045596,51.5784516
+"Nienburg (Weser)",9.217397,52.6454579
+"Nienburg (Weser)",9.2175949,52.6455422
+"Nienburg (Weser)",9.2177989,52.645629
+"Biebesheim",8.474244,49.781255
+"Soltau (Han)",9.83146,52.982862
+"Soltau (Han)",9.831511,52.98296
+"Soltau (Han)",9.831592,52.983109
+"Sömmerda",11.12733261,51.16473099
+"Klein Flottbek",9.8602729,53.5581098
+"Bielefeld Hbf",8.5325549,52.029471
+"Bielefeld Hbf",8.531986,52.029644
+"Bielefeld Hbf",8.5331271,52.0292669
+"Bielefeld Hbf",8.5327282,52.0293853
+"Bielefeld Hbf",8.5329397,52.0292957
+"Bienenbüttel",10.48427865,53.14221256
+"Bienenbüttel",10.48446481,53.14238011
+"Berlin-Nikolassee",13.194322,52.4319495
+"Berlin-Nikolassee",13.1932163,52.432298
+"Berlin-Biesdorf",13.5549494,52.5129002
+"Berlin-Biesdorf",13.5549641,52.513201
+"Berlin-Biesdorf",13.5549686,52.5130583
+"Bietigheim-Bissingen",9.13749,48.94828
+"Bietigheim-Bissingen",9.13767,48.94802
+"Bietigheim-Bissingen",9.13776,48.94789
+"Bietigheim-Bissingen",9.1375697,48.948168
+"Sondershausen",10.84924,51.369842
+"Sondershausen",10.849055,51.369882
+"Nördlingen",10.4979807,48.8503962
+"Nördlingen",10.498202,48.8504248
+"Norf",6.7308552,51.1609414
+"Nordhausen",10.788718,51.4928847
+"Nordhausen",10.7887919,51.4930393
+"Nürnberg Hbf",11.0814456,49.444891
+"Nürnberg Hbf",11.0812564,49.4452494
+"Nürnberg Hbf",11.0816985,49.4443967
+"Nürnberg Hbf",11.0815105,49.4447627
+"Nürnberg Hbf",11.0816401,49.4445139
+"Nürnberg Hbf",11.08105,49.4456452
+"Nürnberg Hbf",11.081117,49.4455177
+"Nürnberg Hbf",11.0813369,49.4451011
+"Nürnberg Hbf",11.0815762,49.4446364
+"Nürnberg Hbf",11.0817335,49.4442911
+"Nürnberg Hbf",11.0811906,49.445378
+"Nürnberg Rothenburger Straße",11.0554716,49.4453222
+"Nürnberg-Dürrenhof",11.0973516,49.4479503
+"Northeim (Han)",9.986997635,51.70315337
+"Northeim (Han)",9.986164369,51.70336244
+"Northeim (Han)",9.986701355,51.70335313
+"Klingenberg-Colmnitz",13.5000577,50.9255801
+"Klingenberg-Colmnitz",13.5002136,50.9254664
+"Birkenstein",13.6486085,52.5157341
+"Birkenstein",13.6485856,52.5158634
+"Nürnberg-Dutzendteich",11.1182925,49.4364111
+"Uelzen",10.55387708,52.96998956
+"Uelzen",10.55282553,52.97030437
+"Uelzen",10.55300154,52.97023678
+"Uelzen",10.553643,52.97005786
+"Bischofswerda",14.18572776004053,51.1255214639929
+"Bischofswerda",14.18581069228855,51.12536431386255
+"Ulm Hbf",9.98278,48.39846
+"Ulm Hbf",9.98254,48.39845
+"Ulm Hbf",9.98227,48.39844
+"Ulm Hbf",9.98307,48.39847
+"Koblenz Hbf",7.5880315,50.3510637
+"Koblenz Hbf",7.5890457,50.3510037
+"Koblenz Hbf",7.5884688,50.3510286
+"Koblenz Hbf",7.5888022,50.3510461
+"Bitterfeld",51.623,12.317
+"Bitterfeld",51.623,12.317
+"Bitterfeld",51.623,12.317
+"Blankenese",9.814143,53.564153
+"Blankenese",9.8143344,53.5643081
+"Blankenfelde (Kr Teltow-Fläming)",13.4158045,52.3374681
+"Blankenfelde (Kr Teltow-Fläming)",13.416106,52.3374877
+"Porz-Wahn",7.0791721,50.8580514
+"Porz-Wahn",7.0794541,50.8581158
+"Unna",7.6929175,51.5390323
+"Unna",7.6929052,51.5388209
+"Blankenloch",8.4649948,49.0664645
+"Blankenloch",8.4646073,49.0664952
+"Blaubeuren",9.790765,48.403667
+"Blaubeuren",9.790756,48.403729
+"Berlin Brandenburger Tor",13.3802582,52.5164729
+"Potsdam Charlottenhof",13.0365777,52.3928818
+"Potsdam Charlottenhof",13.036589,52.3927145
+"Potsdam Pirschheide",13.01111,52.37285
+"Potsdam Pirschheide",13.01097,52.37256
+"Potsdam Hbf",13.0667351,52.3917825
+"Potsdam Hbf",13.0667026,52.3914437
+"Potsdam Hbf",13.0667135,52.3915973
+"Nürnberg-Eibach",11.0479752,49.4100221
+"Nürnberg-Eibach",11.0477397,49.4099712
+"Potsdam Park Sanssouci",13.0155707,52.3936352
+"Potsdam Park Sanssouci",13.0156662,52.3937595
+"Possenhofen",11.3072531,47.9625801
+"Schwerin Mitte",11.4055232,53.6268876
+"Schwerin Mitte",11.4053019,53.6269293
+"Berlin Prenzlauer Allee",13.4267267,52.5445399
+"Berlin Potsdamer Platz",13.37677772,52.50943502
+"Berlin Potsdamer Platz",13.3761131,52.5098235
+"Berlin Potsdamer Platz",13.37651595,52.50941757
+"Lünen Preußen",7.53967,51.58815
+"Unterschleißheim",11.5691223,48.2748812
+"Unterschleißheim",11.5694545,48.2748068
+"Untersteinach (b Stadtsteinach)",11.528703,50.13012
+"Untersteinach (b Stadtsteinach)",11.528641,50.129951
+"Wülfrath-Aprath",7.0723762,51.2684732
+"Wülfrath-Aprath",7.0726917,51.2683718
+"Prien am Chiemsee",12.34687908,47.85537978
+"Prien am Chiemsee",12.34668474,47.85523881
+"Berlin Priesterweg",13.356262,52.4590714
+"Berlin Priesterweg",13.3560316,52.4590997
+"Vaterstetten",11.765208,48.1039476
+"Veddel",10.0128011,53.5208173
+"Quedlinburg",11.154365,51.785954
+"Quedlinburg",11.154177,51.786044
+"Varel (Oldb)",8.149717,53.399408
+"Varel (Oldb)",8.149512,53.399296
+"Radebeul-Kötzschenbroda",13.6297608,51.1074354
+"Radebeul-Weintraube",13.6562878,51.103055
+"Maichingen Nord",8.9784962,48.726849
+"Höchstädt (Donau)",10.566332,48.618486
+"Hochspeyer",7.904641836,49.44420907
+"Hochspeyer",7.9046678,49.4440652
+"Hochkamp",9.8423702,53.5612133
+"Hof Hbf",11.9230485,50.3077491
+"Hof Hbf",11.9232228,50.3079349
+"Hof Hbf",11.9228986,50.3075752
+"Hockenheim",8.5373678,49.3174014
+"Hockenheim",8.5373678,49.3174014
+"Köln-Weiden West",6.8150306,50.9408488
+"Hofheim (Taunus)",8.444982,50.084074
+"Hofheim (Taunus)",8.4448821,50.084098
+"Radeberg",13.9129739,51.1116853
+"Radeberg",13.9131047,51.1117746
+"Radebeul Ost",13.6796243,51.0984532
+"Radebeul Ost",13.6797467,51.0987282
+"Radebeul Ost",13.6792675,51.0983642
+"Hohen Neuendorf (b Berlin)",13.2871746,52.6697995
+"Kiel-Hassee CITTI-PARK",10.0978662,54.3114766
+"Kiel-Hassee CITTI-PARK",10.0981205,54.311536
+"Mannheim ARENA / Maimarkt",8.5164492,49.4597506
+"Hoheneichen",10.0683945,53.6356639
+"Eidelstedt",9.906098375,53.59630394
+"Prenzlau",13.8664067,53.3211093
+"Prenzlau",13.8661564,53.3211388
+"Vellmar-Osterberg/EKZ",9.460283905,51.35466249
+"Kassel-Kirchditmold",9.4519747,51.324999
+"Eisenhüttenstadt",14.6584627,52.1485828
+"Hohenstein-Ernstthal",12.7060884,50.798623
+"Eislingen (Fils)",9.705902617,48.69637546
+"Sonneberg (Thür) Hbf",11.1692798,50.355366
+"Sonneberg (Thür) Hbf",11.1692369,50.355202
+"Elbgaustraße",9.8927266,53.6030506
+"Höllriegelskreuth",11.50982,48.04355
+"Höllriegelskreuth",11.50994,48.04351
+"Teltow Stadt",13.2757821,52.3967419
+"Homburg (Saar) Hbf",7.3368243,49.3278268
+"Homburg (Saar) Hbf",7.3365067,49.328015
+"Homburg (Saar) Hbf",7.3366706,49.3279179
+"Homburg (Saar) Hbf",7.3369894,49.327729
+"Flughafen BER",13.5083892,52.3642763
+"Flughafen BER",13.5083892,52.3642763
+"Flughafen BER",13.5110606,52.3647073
+"Flughafen BER",13.5111565,52.3645586
+"Holzwickede",7.62021,51.50482
+"Elmshorn",9.6591134,53.7546695
+"Einbeck-Salzderhelden",9.9229668,51.7981361
+"Einbeck-Salzderhelden",9.922786,51.7979981
+"Holzkirchen",11.6972681,47.8843958
+"Holzkirchen",11.6970775,47.8842946
+"Holzkirchen",11.6974177,47.8844716
+"Sottrum",9.2496315,53.1012235
+"Sottrum",9.2496255,53.1013811
+"Eltersdorf",10.9964003,49.5526425
+"Elsterwerda",13.5164418,51.4599139
+"Elsterwerda",13.5166138,51.4598673
+"Speyer Hbf",8.4279569,49.3243017
+"Speyer Hbf",8.4281813,49.3243061
+"Spich",7.1152906,50.8264662
+"Emden Hbf",7.1950297,53.3690059
+"Emden Hbf",7.1953381,53.3690019
+"Nürnberg-Ostring",11.11963,49.454
+"Nürnberg-Reichelsdorf",11.0386938,49.3816559
+"Elze (Han)",9.746784459,52.12054823
+"Elze (Han)",9.747048829,52.12050124
+"Elze (Han)",9.747261992,52.12035984
+"Nürnberg-Sandreuth",11.0547672,49.4297688
+"Nürnberg-Frankenstadion",11.1298028,49.4309315
+"Nürnberg-Gleißhammer",11.1114619,49.4443431
+"Springe",9.5562992,52.2151666
+"Springe",9.5564603,52.2149704
+"St Egidien",12.622556,50.789568
+"St Egidien",12.622556,50.789568
+"Stade",9.4775677,53.5959986
+"Stade",9.4777809,53.596108
+"Endersbach",9.3698973,48.8132874
+"Endersbach",9.3699373,48.8131606
+"Emsdetten",7.531876374,52.1764769
+"Emsdetten",7.531581516,52.17639021
+"Emmerich",6.25492,51.83437
+"Emmendingen",7.8483087,48.119243
+"Nürnberg-Stein",11.0181759,49.4255219
+"St. Ingbert",7.110528847,49.27442482
+"St. Ingbert",7.110397291,49.27456564
+"Nürtingen",9.34278,48.62801
+"Rödermark-Ober Roden",8.82912,49.97335
+"Rödermark-Ober Roden",8.8288687,49.9732856
+"Stadtallendorf",9.0147383,50.8256533
+"Stadthagen",9.1886554,52.3326321
+"Stadthagen",9.1885838,52.3327719
+"Stadthagen",9.1889321,52.3322094
+"Stadthausbrücke",9.9839864,53.5494215
+"Oberdachstetten",10.424151,49.417705
+"Oberdachstetten",10.424254,49.417912
+"Oberesslingen",9.3269,48.729934
+"Hofgeismar",9.3959078,51.4981385
+"Köln Hbf",6.9585662,50.9434381
+"Köln Hbf",6.9590022,50.9436192
+"Köln Hbf",6.958803,50.9435372
+"Köln Hbf",6.9578014,50.9430751
+"Köln Hbf",6.9583365,50.9433423
+"Köln Hbf",6.9580853,50.9432399
+"Berlin Köllnische Heide",13.4670084,52.4695135
+"Staudernheim",7.6924453,49.7805068
+"Bobenheim",8.3502013,49.5882284
+"Oberhausen Hbf",6.8521317,51.4746665
+"Oberhausen Hbf",6.85166,51.47487
+"Oberhausen Hbf",6.8512351,51.4750628
+"Oberhausen Hbf",6.8518503,51.4747885
+"Oberhausen Hbf",6.85145,51.47496
+"Köln-Geldernstr./Parkgürtel",6.9413185,50.9686878
+"Eisenach Hbf",10.33182815,50.97679999
+"Eisenach Hbf",10.3322333,50.9771748
+"Eisenach Hbf",10.3320617,50.9770163
+"Bad Staffelstein",10.994956,50.108509
+"Bad Staffelstein",10.9947176,50.1086227
+"Köln Hansaring",6.9525984,50.9491201
+"Köln-Ehrenfeld",6.9157222,50.9514596
+"Köln-Ehrenfeld",6.9157619,50.9513455
+"Köln Messe/Deutz",6.973603,50.9416932
+"Köln Messe/Deutz",6.977314,50.9401395
+"Köln Messe/Deutz",6.974174,50.941755
+"Köln Messe/Deutz",6.97696,50.94108
+"Köln-Dellbrück",7.070282404,50.98140586
+"Köln-Dellbrück",7.070120445,50.9815161
+"Köln-Chorweiler",6.897470073,51.02056031
+"Köln-Chorweiler",6.89770581,51.02045723
+"Köln-Buchforst",7.004153388,50.95351504
+"Böblingen",9.0049301,48.6880561
+"Böblingen",9.0047864,48.6881583
+"Böblingen",9.0050867,48.6879515
+"Köln Trimbornstr",6.9976668,50.9355312
+"Friedrichshafen Flughafen",9.5238494,47.6721878
+"Friedrichshafen Flughafen",9.5238103,47.6723561
+"Bochum-Dahlhausen",7.14174,51.42619
+"Bochum-Dahlhausen",7.14165,51.42607
+"Bochum-Dahlhausen",7.14189,51.4263
+"Oberndorf (Neckar)",8.575312,48.295649
+"Oberndorf (Neckar)",8.575528,48.295686
+"Königs Wusterhausen",13.63152,52.2971048
+"Königs Wusterhausen",13.6312832,52.2970944
+"Köln-Worringen",6.8519568,51.052395
+"Köln-Stammheim",7.00191,50.9899727
+"Köln-Nippes",6.941633829,50.95848644
+"Köln-Mülheim",7.0133515,50.9575045
+"Bodenfelde",9.561553,51.63763
+"Bodenfelde",9.561315,51.6375857
+"Steinheim (Westf)",9.0891574,51.8686526
+"Bodenheim",8.3124003,49.9295219
+"Bodenheim",8.3124731,49.9296606
+"Gäufelden",8.850305,48.559891
+"Gäufelden",8.849895,48.559739
+"Königslutter",10.8138357,52.256645
+"Königslutter",10.8142619,52.2568526
+"Garmisch-Partenkirchen",11.0968838,47.4914257
+"Garmisch-Partenkirchen",11.09704269,47.49149408
+"Garmisch-Partenkirchen",11.0972464,47.4915319
+"Berlin-Tegel",13.2893417,52.5886879
+"Berlin-Tegel",13.2891637,52.5885598
+"Berlin-Tegel",13.2895745,52.5887389
+"Berlin-Lichterfelde Ost",13.3282097,52.4291125
+"Berlin-Lichterfelde Ost",13.3278932,52.4292789
+"Berlin-Lichterfelde Ost",13.3275304,52.4294023
+"Konstanz",9.17745,47.65881
+"Konstanz",9.17727,47.65882
+"Könnern",11.77955705,51.67431265
+"Könnern",11.77943983,51.67422255
+"Berlin Alt Reinickendorf",13.3497994,52.5779827
+"Königstein (Sächs Schweiz)",14.07893928,50.91955158
+"Gauting",11.3761117,48.070624
+"Gauting",11.37639961,48.07041381
+"Oberschleißheim",11.5584227,48.2582325
+"Oberschleißheim",11.5586259,48.2581747
+"Oberschleißheim",11.5583078,48.2582392
+"Gau Algesheim",8.0157992,49.9611598
+"Gau Algesheim",8.0155427,49.9612896
+"Markkleeberg-Gaschwitz",12.3794673,51.249875
+"Markkleeberg-Gaschwitz",12.3791247,51.24992
+"Berlin-Lichterfelde Süd",13.3090113,52.4108754
+"Berlin-Lichterfelde Süd",13.3087097,52.4109699
+"Berlin Olympiastadion",13.2411033,52.5109906
+"Geislingen (Steige)",9.84159,48.619363
+"Geislingen (Steige)",9.841786,48.619343
+"Bondorf (b Herrenberg)",8.8277983,48.5232497
+"Bondorf (b Herrenberg)",8.8280497,48.5232705
+"Oberkotzau",11.932526,50.265993
+"Oberkotzau",11.93195,50.265949
+"Geilenkirchen",6.1249586,50.9613337
+"Geilenkirchen",6.1247952,50.9614241
+"Berlin Gehrenseestraße",13.52542,52.55578
+"Bonn Hbf",7.0963239,50.7319243
+"Bonn Hbf",7.0966064,50.7322785
+"Bonn Hbf",7.0964927,50.7321452
+"Bonn Hbf",7.0964342,50.7320678
+"Berlin Beusselstraße",13.3287209,52.5343161
+"Berlin Heerstraße",13.2587955,52.5082973
+"Vienenburg",10.5619879,51.9551111
+"Vienenburg",10.56214,51.95501
+"Seegefeld",13.1157898,52.5526307
+"Seegefeld",13.1159278,52.552844
+"Gelsenkirchen Hbf",7.10242609,51.50459952
+"Gelsenkirchen Hbf",7.1020844,51.5048998
+"Köthen",11.9890278,51.7523926
+"Köthen",11.9886992,51.7523286
+"Köthen",11.9894167,51.7524524
+"Bookholzberg",53.0990583,8.5329662
+"Geithain",12.6966654,51.0586358
+"Geithain",12.6965407,51.0585231
+"Kornwestheim Pbf",9.1797452,48.8620785
+"Kornwestheim Pbf",9.1799819,48.862051
+"Kornwestheim Pbf",9.1794552,48.8622274
+"Kornweg (Klein Borstel)",10.054768,53.632574
+"Korntal",9.1215822,48.8264648
+"Berlin-Schulzendorf",13.24527402,52.6133945
+"Velten (Mark)",13.17201,52.68489
+"Velten (Mark)",13.17221,52.68492
+"Velten (Mark)",13.17191,52.68475
+"Verden (Aller)",9.2373792,52.9211254
+"Verden (Aller)",9.2378981,52.9212805
+"Verden (Aller)",9.2376663,52.9211951
+"Bruchsal Sportzentrum",8.589827434,49.13541984
+"Bruchsal Sportzentrum",8.589996966,49.1355775
+"Vilshofen (Niederbay)",13.1910086,48.6295726
+"Vilshofen (Niederbay)",13.1909629,48.6293244
+"Vilshofen (Niederbay)",13.1909461,48.6296915
+"Genthin",12.15723023,52.40336757
+"Genthin",12.15706197,52.40314726
+"Genthin",12.15703164,52.40290715
+"Oberkochen",10.10715199,48.78216456
+"Geltendorf",11.0374483,48.1060337
+"Geltendorf",11.0374653,48.1061579
+"Geltendorf",11.0374193,48.1059044
+"Steinheim am Main (Hanau)",8.906926705,50.12155588
+"Berlin-Heiligensee",13.2285495,52.6251496
+"Bopfingen",10.352051,48.855025
+"Bopfingen",10.352141,48.85515
+"Viersen",6.4035665,51.2548242
+"Viersen",6.4037738,51.2550932
+"Viersen",6.4036715,51.2549601
+"Villingen (Schwarzw)",8.465411,48.057768
+"Villingen (Schwarzw)",8.465616,48.0577832
+"Berlin-Stresow",13.20955967,52.53192359
+"Berlin Westhafen",13.3434164,52.5361654
+"Berlin-Rahnsdorf",13.69124,52.45143
+"Berlin Eichborndamm",13.3157024,52.5775976
+"Berlin Osdorfer Straße",13.3139335,52.4184452
+"Gera Süd",12.07553496,50.871824
+"Gera Hbf",12.07710864,50.8825014
+"Gera Hbf",12.07653131,50.88263539
+"Gera Hbf",12.07676054,50.88257619
+"Berlin Bornholmer Straße",13.3976331,52.5550454
+"Berlin Bornholmer Straße",13.3979032,52.5550705
+"Borsdorf (Sachs)",12.5412691,51.3456457
+"Borsdorf (Sachs)",12.5410989,51.3458912
+"Börßum",10.5685,52.0604213
+"Berlin-Wedding",13.3661402,52.5424201
+"Hannover - Vinnhorst",9.7077771,52.4241442
+"Berlin Yorckstraße/Großgörschenstraße",13.3672939,52.4916108
+"Vlotho",8.740373,52.081554
+"Berlin Julius-Leber-Brücke",13.3610659,52.4862981
+"Berlin Julius-Leber-Brücke",13.3608731,52.4863855
+"Völklingen",6.84864,49.2488
+"Völklingen",6.84873,49.2489
+"Meckenheim Industriepark",7.0271107,50.6438517
+"Meckenheim Industriepark",7.0273085,50.6438375
+"Köln Steinstraße",7.057897812,50.89482966
+"Köln Steinstraße",7.0577234,50.8951251
+"Rastatt",8.21628,48.86126
+"Rastatt",8.21643,48.86116
+"Rastatt",8.21656,48.86111
+"Rastatt",8.21608,48.86133
+"Gerolstein",6.660775,50.223722
+"Gerolstein",6.660826,50.223932
+"Gernsheim",8.490263,49.753804
+"Gernlinden",11.2991769,48.21279
+"Rangsdorf",13.4307884,52.2935525
+"Rangsdorf",13.431151,52.2939901
+"Wächtersbach",9.2955597,50.253765
+"Rathenow",12.3548831,52.5996977
+"Rathenow",12.3551254,52.5993035
+"Rathenow",12.3545828,52.5999006
+"Waghäusel",8.5081,49.24816
+"Waghäusel",8.50829,49.24811
+"Ratingen Ost",6.8637967,51.2955559
+"Ratingen Ost",6.8639415,51.2955272
+"Ratingen Ost",6.8639415,51.2955272
+"Rastede",8.191268,53.244543
+"Rastede",8.191016,53.244499
+"Wabern (Bz Kassel)",9.35766,51.10292
+"Wabern (Bz Kassel)",9.35809,51.10268
+"Wabern (Bz Kassel)",9.35792,51.10278
+"Berlin Rathaus Steglitz",13.32315977,52.4560329
+"Berlin-Waidmannslust",13.3203639,52.6069667
+"Waiblingen",9.3006597,48.8259261
+"Waiblingen",9.3001954,48.8266456
+"Reichenbach (Vogtl) ob Bf",12.2928955,50.6280159
+"Reichenbach (Vogtl) ob Bf",12.29287384,50.62767166
+"Reichenbach (Vogtl) ob Bf",12.2928127,50.6278611
+"Frankenthal Süd",8.3494863,49.5228964
+"Raunheim",8.454743,50.009855
+"Raunheim",8.454834,50.009785
+"Horb",8.6889624,48.4415525
+"Horb",8.6890252,48.4413281
+"Horrem",6.713280868,50.91646555
+"Horrem",6.713675963,50.91618034
+"Horrem",6.7134521,50.9162363
+"Regensburg Hbf",12.0995409,49.0121216
+"Regensburg Hbf",12.0997639,49.0115481
+"Regensburg Hbf",12.0997596,49.0117982
+"Recklinghausen Hbf",7.2033925,51.6161319
+"Recklinghausen Hbf",7.2031357,51.6161845
+"Hösel",6.89369,51.34164
+"Hösel",6.89353,51.34176
+"Hösbach",9.2293238,49.9997894
+"Hösbach",9.2293533,49.999594
+"Germersheim Mitte/Rhein",8.3793473,49.220099
+"Ludwigsfelde-Struveshof",13.232916,52.3172287
+"Ludwigsfelde-Struveshof",13.2328426,52.3173837
+"Hude",8.460604,53.1096378
+"Hude",8.460313,53.1094991
+"Ennepetal (Gevelsberg)",7.34354,51.30505
+"Koblenz Stadtmitte",7.5899311,50.3576294
+"Berlin Humboldthain",13.3792396,52.5445826
+"Eppstein",8.38804,50.1395
+"Eppstein",8.38816,50.1396
+"Frankfurt am Main Gateway Gardens",8.59436,50.05663
+"Husum",9.0549103,54.4722615
+"Husum",9.0548732,54.472088
+"Erbach (Württ)",9.894369,48.325543
+"Erbach (Württ)",9.8945816,48.3254319
+"Hungen",8.8923336,50.4780761
+"Hungen",8.8924362,50.4781973
+"Meißen Altstadt",13.4734374,51.1595028
+"Leipzig Mockauer Straße",12.44176,51.37392
+"Neckarsulm Nord",9.228752,49.2020596
+"Neckarsulm Nord",9.2285868,49.2020673
+"Neckarsulm Mitte",9.2224001,49.1929717
+"Idstein (Taunus)",8.25740624201059,50.2161270464585
+"Idar-Oberstein",7.321310206,49.69935827
+"Idar-Oberstein",7.321359172,49.69955899
+"Ibbenbüren",7.721381,52.277009
+"Ergenzingen",8.8101782,48.4896646
+"Ergenzingen",8.8100917,48.4897006
+"Ravensburg",9.60591,47.78411
+"Eppelborn",6.967506,49.408773
+"Ilsenburg",10.6832747,51.8688111
+"Erkrath",6.9024506,51.2204076
+"Erkelenz",6.3214327,51.0766062
+"Erkelenz",6.3218987,51.0764613
+"Trier Hafenstraße",6.68401,49.79254
+"Trier Hafenstraße",6.683897,49.792541
+"Plauen (Vogtl) Mitte",12.1476772,50.4931893
+"Weinheim-Sulzbach",8.656137,49.5763028
+"Weinheim-Sulzbach",8.6559233,49.5762615
+"Erfurt Hbf",11.0380401,50.9723388
+"Erfurt Hbf",11.0382615,50.9720578
+"Erfurt Hbf",11.0379147,50.9725055
+"Erlangen-Bruck",10.9972453,49.570368
+"Erlangen",11.0016318,49.5959844
+"Erndtebrück",8.25517,50.99081
+"Erndtebrück",8.25498,50.99085
+"Erzhausen",8.651008,49.9509525
+"Berlin Innsbrucker Platz",13.3427112,52.4781162
+"Ingolstadt Nord",11.4325056,48.7731725
+"Ingolstadt Nord",11.4328436,48.7733189
+"Ingolstadt Nord",11.4326649,48.7732396
+"Ingolstadt Hbf",11.4371473,48.744119
+"Ingolstadt Hbf",11.437573,48.7441904
+"Ingolstadt Hbf",11.4373707,48.7441566
+"Ingolstadt Hbf",11.437777,48.7442243
+"Ingelheim",8.0538643,49.976129
+"Ingelheim",8.0537123,49.9762959
+"Eschweiler Hbf",6.2513193,50.8137964
+"Eschweiler Hbf",6.2512322,50.813598
+"Oberursel (Taunus)",8.588644033,50.19908924
+"Vellmar-Obervellmar",9.4526697,51.3594382
+"Essen Stadtwald",7.023401,51.422629
+"Essen Stadtwald",7.0231785,51.4223705
+"Essen Hbf",7.0156653,51.452017
+"Essen Hbf",7.0137223,51.4510461
+"Essen Hbf",7.013688,51.4512105
+"Essen Hbf",7.0136406,51.4514069
+"Essen Hbf",7.0135943,51.4516201
+"Stettfeld-Weiher",8.63721,49.18392
+"Stettfeld-Weiher",8.63708,49.18394
+"Oederan",13.1753495,50.8572629
+"Oederan",13.1754916,50.8573869
+"Essen-Borbeck",6.94881,51.472717
+"Krefeld-Oppum",6.6115164,51.3297416
+"Krefeld-Oppum",6.6114763,51.3298803
+"Krefeld-Oppum",6.6114612,51.3296029
+"Schwetzingen-Hirschacker",8.55656,49.40673
+"Krefeld Hbf",6.5700892,51.3254755
+"Krefeld Hbf",6.5699185,51.325657
+"Krefeld Hbf",6.5697732,51.3258376
+"Oelde",8.1430708,51.8291849
+"Oelde",8.1430062,51.8293158
+"Berlin Botanischer Garten",13.305945,52.4475248
+"Bottrop Hbf",6.9367071,51.5093484
+"Bottrop Hbf",6.9365598,51.5094384
+"Kreiensen",9.9674404,51.8512157
+"Kreiensen",9.9672587,51.8510713
+"Starnberg-Nord",11.3472098,48.0053442
+"Ohlsdorf",10.031886,53.6210148
+"Kreuztal",7.9923328,50.955722
+"Kreuztal",7.9922076,50.9556579
+"Oftersheim",8.57908,49.3736
+"Bielefeld-Brackwede",8.498433,51.997723
+"Bielefeld-Brackwede",8.498834,51.997603
+"Bielefeld-Brackwede",8.498611,51.997656
+"Offenbach (Main) Ost",8.7840913,50.1026867
+"Offenbach (Main) Ost",8.7840885,50.1025018
+"Offenburg",7.9464148,48.4757036
+"Offenburg",7.9458866,48.4758323
+"Offenburg",7.9465476,48.475671
+"Offenburg",7.9461502,48.475769
+"Offenburg",7.9457385,48.475867
+"Bramsche",7.9746825,52.4112205
+"Bramsche",7.9749883,52.4112563
+"Köln/Bonn Flughafen",7.119981952,50.88010815
+"Köln/Bonn Flughafen",7.118748432,50.87769894
+"Köln/Bonn Flughafen",7.11849873,50.87769842
+"Köln/Bonn Flughafen",7.119779837,50.88020099
+"Kriftel",8.475072,50.0822585
+"Kriftel",8.475171,50.082105
+"Brand Tropical Islands",13.7210611,52.0303113
+"Brand Tropical Islands",13.7213745,52.0303923
+"Brandenburg Hbf",12.5658,52.4003
+"Brandenburg Hbf",12.5657,52.4004
+"Brandenburg Hbf",12.5654,52.4006
+"Oker",10.47819,51.9049944
+"Opladen",7.0085423,51.0668051
+"Opladen",7.0087674,51.0668096
+"Oppenheim",8.3588183,49.856635
+"Oppenheim",8.3585327,49.8565642
+"Olching",11.3340189,48.2102876
+"Braunschweig Hbf",10.5400206,52.2523984
+"Braunschweig Hbf",10.5404825,52.2521343
+"Braunschweig Hbf",10.5406848,52.2520182
+"Braunschweig Hbf",10.540226,52.2522813
+"Oldenburg (Oldb) Hbf",8.2227031,53.1442505
+"Oldenburg (Oldb) Hbf",8.2227807,53.1444324
+"Oldenburg (Oldb) Hbf",8.2225419,53.1438555
+"Oldenburg (Oldb) Hbf",8.2226323,53.1440693
+"Brebach",7.028993525,49.21611062
+"Brebach",7.029311854,49.21614491
+"Olsberg",8.4844497,51.3604279
+"Ortrand",13.7645682,51.3730069
+"Ortrand",13.7643497,51.3730788
+"Oschatz",13.1059952,51.3115734
+"Oschatz",13.1060045,51.311802
+"Gifhorn",10.54572896,52.45609689
+"Gifhorn",10.5456406,52.455806
+"Gifhorn",10.54567947,52.4559694
+"Gießen",8.6630498,50.5807484
+"Gießen",8.6616733,50.5796477
+"Gießen",8.6617977,50.5795351
+"Gießen",8.6631996,50.5806724
+"Gießen",8.6622379,50.5789065
+"Gießen",8.6620998,50.5791204
+"Gießen",8.6623269,50.5787809
+"Giengen (Brenz)",10.2378102,48.61999098
+"Giengen (Brenz)",10.23744586,48.61982023
+"Bredstedt",8.969862,54.6214509
+"Bredstedt",8.969862,54.6214509
+"Krupunder",9.8671503,53.6161408
+"Oranienburg",13.2490743,52.7544697
+"Oranienburg",13.2485574,52.7544705
+"Oranienburg",13.2488812,52.7544165
+"Osterholz-Scharmbeck",8.7975457,53.2229265
+"Gladbeck West",6.9768114,51.575384
+"Breitengüßbach",10.887,49.96622
+"Gilching-Argelsried",11.3009,48.106351
+"Bremen Hbf",8.8139236,53.0834284
+"Bremen Hbf",8.8137283,53.08328
+"Bremen Hbf",8.8133327,53.0829802
+"Bremen Hbf",8.81413,53.0835824
+"Bremen Hbf",8.8134706,53.0830859
+"Bremen Hbf",8.812771034,53.08286562
+"Osnabrück Altstadt",8.0449598,52.2814117
+"Bremen-Burg",8.7049549,53.1599128
+"Bremen-Burg",8.7047047,53.1599001
+"Bremen-Burg",8.705156,53.1599432
+"Osterburg",11.7606863,52.7878005
+"Osterburg",11.7601169,52.7877298
+"Glauchau (Sachs)",12.5476968,50.8284649
+"Glauchau (Sachs)",12.5477535,50.8283143
+"Bremen-St Magnus",8.6690191,53.171629
+"Bremen-Walle",8.786241,53.103792
+"Bremerhaven Hbf",8.599674,53.5350914
+"Bremerhaven Hbf",8.5994036,53.5350639
+"Bremerhaven-Lehe",8.600775923,53.5663142
+"Bremerhaven-Wulsdorf",8.611934,53.508596
+"Walldorf (Hess)",8.580677973,50.00126361031105
+"Lahr (Schwarzw)",7.835502,48.340994
+"Lahr (Schwarzw)",7.835671,48.340917
+"Riedstadt-Goddelau",8.489317,49.833199
+"Riedstadt-Goddelau",8.489123,49.83327
+"Riedstadt-Goddelau",8.4895,49.83304
+"Lage (Lippe)",8.80093,51.99188
+"Lage (Lippe)",8.80115,51.99195
+"Ladenburg",8.6026107,49.4739915
+"Ladenburg",8.6030889,49.4745688
+"Leipzig Messe",12.3894765,51.3960655
+"Leipzig Messe",12.3893408,51.3962687
+"Leipzig Messe",12.3890793,51.3962028
+"Leipzig Messe",12.3893778,51.3962577
+"Bremen-Mahndorf",8.9442766,53.039927
+"Bremen-Mahndorf",8.9441748,53.0398004
+"Wangen (Allgäu)",9.83096,47.6893
+"Wangen (Allgäu)",9.83085,47.68938
+"Reinbek",10.2528721,53.5082694
+"Reinbek",10.2529044,53.5083971
+"Wandsbeker Chaussee",10.0598084,53.5700188
+"Reinfeld (Holst)",10.494062,53.830294
+"Herne-Wanne-Eickel Hbf",7.165862,51.5309805
+"Herne-Wanne-Eickel Hbf",7.1656688,51.5311178
+"Herne-Wanne-Eickel Hbf",7.166027,51.5308634
+"Hamburg-Tonndorf",10.12292604,53.58638352
+"Hamburg-Tonndorf",10.1231381,53.5863209
+"Hennef Im Siegbogen",7.314019,50.7731139
+"Hennef Im Siegbogen",7.3140014,50.7730013
+"Lambrecht (Pfalz)",8.074559,49.3732792
+"Warburg (Westf)",9.1638926,51.4928567
+"Warburg (Westf)",9.1637379,51.4930515
+"Waren (Müritz)",12.68124,53.5203
+"Berlin Warschauer Straße",13.45004,52.50649
+"Berlin Warschauer Straße",13.44995,52.50634
+"Rendsburg",9.67042672,54.30272841
+"Rendsburg",9.670615481,54.30280752
+"Remagen",7.230482,50.5770034
+"Remagen",7.2306,50.5771
+"Remagen",7.2303695,50.5769025
+"Hannover-Messe / Laatzen",9.7927693,52.317301
+"Hannover-Messe / Laatzen",9.7919505,52.3173846
+"Hannover-Messe / Laatzen",9.7923468,52.3172292
+"Hannover-Messe / Laatzen",9.7935978,52.3173433
+"Brilon Wald",8.57647,51.34952
+"Brilon Wald",8.576205,51.349549
+"Hebertshausen",11.4556334,48.2903949
+"Remscheid Hbf",7.2007354,51.1773091
+"Remscheid-Lennep",7.2531761,51.1904799
+"Renningen",8.9309252,48.7749399
+"Reuth (b Erbendorf)",12.1188257,49.8395638
+"Reuth (b Erbendorf)",12.1186216,49.8395122
+"Reutlingen Hbf",9.2093885,48.4964215
+"Reutlingen Hbf",9.209621,48.4963183
+"Rheine",7.4344323,52.2764783
+"Rheine",7.4342108,52.276395
+"Rheine",7.4337514,52.276217
+"Rheda-Wiedenbrück",8.2866356,51.8569862
+"Rheda-Wiedenbrück",8.2864287,51.8573837
+"Rheda-Wiedenbrück",8.2865024,51.8572436
+"Weetzen",9.6351921,52.2982117
+"Ribnitz-Damgarten West",12.43608,54.23906
+"Rheydt Hbf",6.43966,51.16304
+"Rheydt Hbf",6.4393,51.16303
+"Göppingen",9.652739119,48.69981217
+"Göppingen",9.6528826,48.7002306
+"Göppingen",9.652622422,48.69964632
+"Elbbrücken",10.024822,53.535074
+"Elbbrücken",10.025067,53.535021
+"Leipzig Essener Straße",12.3968616,51.3764672
+"Frankfurt (Main) Ginnheim",8.643271,50.143311
+"Ingolstadt Audi",11.406652,48.790983
+"Ingolstadt Audi",11.406652,48.790917
+"Wattenscheid",7.13989,51.47325
+"Rissen",9.758315,53.5830916
+"Zeuthen",13.627124,52.349366
+"Zeuthen",13.62664,52.34924
+"Essen-Kupferdreh",7.0800819,51.3910491
+"Essen-Holthausen",7.0731945,51.4172014
+"Essen-Holthausen",7.0729879,51.4171417
+"Görlitz",14.9793272,51.1466713
+"Görlitz",14.9790628,51.1463479
+"Rheydt-Odenkirchen",6.446565,51.1377703
+"Rheydt-Odenkirchen",6.4462146,51.1378248
+"Erlangen Paul-Gossen-Straße",10.9994552,49.5794808
+"Merklingen - Schwäbische Alb",9.74097,48.52135
+"Merklingen - Schwäbische Alb",9.74076,48.52099
+"Hannover-Nordstadt",9.7181385,52.393735
+"Riesa",13.2878803,51.3097092
+"Riesa",13.2879782,51.3095857
+"Esslingen-Zell",9.3596406,48.7243072
+"Esslingen-Mettingen",9.2756148,48.7471638
+"Esslingen (Neckar)",9.3006344,48.7384833
+"Esslingen (Neckar)",9.3007596,48.7386718
+"Esslingen (Neckar)",9.3005449,48.7383479
+"Essen-Werden",6.9979484,51.3868951
+"Essen-Werden",6.9977376,51.3869551
+"Herten-Westerholt",7.082409,51.60208
+"Herten-Westerholt",7.082409,51.60208
+"Zittau",14.80532,50.90454
+"Zittau",14.80526,50.90438
+"Zirndorf",10.9589879,49.4437994
+"Etelsen",9.1242251,52.9991564
+"Esting",11.317824,48.2121712
+"Euskirchen",6.7916625,50.6576719
+"Euskirchen",6.7915177,50.6577811
+"Euskirchen",6.7917431,50.657539
+"Eutingen im Gäu",8.78231,48.47982
+"Eutingen im Gäu",8.78237,48.47968
+"Essen-Zollverein Nord",7.0468312,51.4936507
+"Rostock Evershagen",12.0682244,54.1239077
+"Zweibrücken Hbf",7.3565882,49.2469253
+"Zweibrücken Hbf",7.3567303,49.2470538
+"Falkenberg (Elster)",13.247645,51.583054
+"Fallersleben",10.7163863,52.4233729
+"Fallersleben",10.7178587,52.4240802
+"Falkenstein (Vogtl)",12.3617634,50.4792203
+"Falkensee",13.09079363,52.55954384
+"Zwingenberg (Bergstr)",8.608785921,49.72592459
+"Zwingenberg (Bergstr)",8.609040731,49.72596873
+"Weidenthal",7.9933988,49.4180154
+"Fellbach",9.2706284,48.8203952
+"Feldkirchen (b München)",11.7308629,48.1515359
+"Osthofen",8.3258404,49.7054151
+"Osthofen",8.3260524,49.7054948
+"Berlin Ostkreuz",13.46978,52.503
+"Berlin Ostkreuz",13.46934,52.50307
+"Berlin Ostkreuz",13.4698599,52.5031696
+"Berlin Ostkreuz",13.4693858,52.5032602
+"Berlin Ostkreuz",13.4692128,52.5028706
+"Berlin Ostkreuz",13.4695935,52.502802
+"Berlin Ostkreuz",13.46949,52.50342
+"Berlin Ostkreuz",13.4699,52.50334
+"Othmarschen",9.8866475,53.5592149
+"Ötigheim",8.2409801,48.8890188
+"Feucht",11.2034326,49.3819637
+"Feucht",11.2035859,49.382194
+"Zwickau (Sachs) Hbf",12.4758272,50.7153667
+"Zwickau (Sachs) Hbf",12.476082,50.7144644
+"Zwickau (Sachs) Hbf",12.4756679,50.7154941
+"Zwickau (Sachs) Hbf",12.4761338,50.7146034
+"Zwickau (Sachs) Hbf",12.4767431,50.7150935
+"Finsterwalde (Niederlausitz)",13.710959,51.6371146
+"Finsterwalde (Niederlausitz)",13.7109819,51.6372398
+"Finnentrop",7.9649188,51.173256
+"Finnentrop",7.9646642,51.173377
+"Ottenhofen (Oberbay)",11.8787313,48.2179164
+"Landau (Pfalz) Hbf",8.1259257,49.1976418
+"Landau (Pfalz) Hbf",8.1261437,49.197673
+"Landau (Pfalz) Hbf",8.1263705,49.1976719
+"Lampertheim",8.478287,49.598696
+"Lampertheim",8.478552,49.598738
+"Bruchköbel",8.919282,50.186059
+"Bruchköbel",8.91913,50.186179
+"Bruchsal",8.5901208,49.1245597
+"Bruchsal",8.5898068,49.1248067
+"Bruchsal",8.5899597,49.1246727
+"Bruchsal",8.589136,49.125073
+"Landstuhl",7.5655283,49.4161786
+"Landstuhl",7.5653478,49.4163263
+"Landshut (Bay) Hbf",12.1359308,48.5475859
+"Landshut (Bay) Hbf",12.1358476,48.5477305
+"Berlin Landsberger Allee",13.4547074,52.5296121
+"Landwehr",10.03802796,53.5612336
+"Paderborn Hbf",8.741049,51.7128827
+"Paderborn Hbf",8.7407468,51.7131368
+"Paderborn Hbf",8.74096,51.71302
+"Brühl",6.9125964,50.8291586
+"Brühl",6.9128144,50.829227
+"Langenau (Württ)",10.1256896,48.4931886
+"Langenau (Württ)",10.1258302,48.4930878
+"Berlin Südkreuz",13.3653546,52.4758855
+"Berlin Südkreuz",13.3656621,52.4753964
+"Berlin Südkreuz",13.3651732,52.4761441
+"Berlin Südkreuz",13.3655011,52.4756467
+"Langen (Hess)",8.6570888,49.9937086
+"Langen (Hess)",8.6565711,49.9936773
+"Langen (Hess)",8.6567937,49.9936643
+"Langelsheim",10.343223,51.930079
+"Langelsheim",10.342677,51.930236
+"Bubenreuth",11.01184,49.6292901
+"Berlin-Pankow-Heinersdorf",13.4291476,52.577708
+"Velbert-Langenberg",7.1224946,51.3547349
+"Velbert-Langenberg",7.1222553,51.3547884
+"Papenburg (Ems)",7.3878429,53.0903846
+"Papenburg (Ems)",7.3877289,53.0904454
+"Büchen",10.6228453,53.4753816
+"Büchen",10.6231809,53.4755724
+"Pasewalk",13.98922861,53.5152548
+"Pasewalk",13.988854,53.5152403
+"Passau Hbf",13.4503284,48.5735529
+"Passau Hbf",13.4503134,48.5737686
+"Passau Hbf",13.4502992,48.573909
+"Gößnitz",12.42924,50.89317
+"Gößnitz",12.429051,50.893206
+"Langenfeld (Rheinl)",6.9382692,51.102531
+"Brück (Mark)",12.7580483,52.1866252
+"Brück (Mark)",12.7582353,52.1865101
+"Goslar",10.4211265,51.9114482
+"Goslar",10.4215301,51.9116257
+"Goslar",10.4214081,51.9115022
+"Jena-Göschwitz",11.5937936,50.8840753
+"Jena-Göschwitz",11.5936172,50.8839898
+"Jena-Göschwitz",11.5932737,50.8840079
+"Jena-Göschwitz",11.592915,50.883896
+"Buchenau (Oberbay)",11.224705,48.160472
+"Buchenau (Oberbay)",11.224931,48.160407
+"Buchenau (Oberbay)",11.224986,48.160345
+"Büchenbach",11.0741902,49.2676462
+"Gotha",10.71264217,50.93920706
+"Gotha",10.7126167,50.938897
+"Gotha",10.7126089,50.9390419
+"Göttingen",9.9264025,51.5367364
+"Göttingen",9.9256776,51.5370039
+"Göttingen",9.9261409,51.5368328
+"Göttingen",9.9258843,51.5369274
+"Gottenheim",7.728133,48.051658
+"Buchholz (Nordheide)",9.8771233,53.3246627
+"Buchholz (Nordheide)",9.8770705,53.3248564
+"Dreieich-Buchschlag",8.6610087,50.0225534
+"Bückeburg",9.047808972,52.26763497
+"Bückeburg",9.047727131,52.26778193
+"Gräfelfing",11.426056,48.1205082
+"Berlin Buckower Chaussee",13.225,52.24369
+"Berlin Buckower Chaussee",13.225,52.2439
+"Berlin Buckower Chaussee",13.382683,52.410864
+"Berlin Buckower Chaussee",13.382969,52.41034
+"Graben-Neudorf",8.4905292,49.1617067
+"Graben-Neudorf",8.4907444,49.1616936
+"Langenhagen Pferdemarkt",9.7358419,52.4510324
+"Buir",6.575310223,50.86282328
+"Langwedel",9.1959541,52.9776829
+"Bullay (DB)",7.1346922,50.0538189
+"Bünde (Westf)",8.57403,52.20209
+"Bünde (Westf)",8.57394,52.20221
+"Lauf (links Pegnitz)",11.2859719,49.5070528
+"Greifswald",13.3698326,54.093129
+"Greifswald",13.3699979,54.0932176
+"Buchloe",10.7164455,48.0340632
+"Buchloe",10.7167762,48.0338552
+"Buchloe",10.7166185,48.0340104
+"Gottmadingen",8.7747249,47.737444
+"Gottmadingen",8.7747266,47.7373097
+"Lauenbrück",9.5631893,53.1969785
+"Lauenbrück",9.5633032,53.1968253
+"Weil der Stadt",8.8723681,48.7550957
+"Weil der Stadt",8.8725535,48.7550346
+"Laudenbach (Bergstr)",8.6445198,49.6121836
+"Laudenbach (Bergstr)",8.6445198,49.6121836
+"Burg (b Magdeburg)",11.84028983,52.27428234
+"Burg (b Magdeburg)",11.84017243,52.27439656
+"Lauda",9.7091601,49.5660284
+"Lauda",9.70898,49.566
+"Weil am Rhein",7.608033,47.593525
+"Weil am Rhein",7.608203,47.593488
+"Weil am Rhein",7.608422,47.593413
+"Grevenbroich",6.5803503,51.093211
+"Grevenbroich",6.5801545,51.0932416
+"Grevenbroich",6.580483038,51.09319548
+"Greven",7.599458415,52.08962373
+"Laupheim West",9.8479805,48.2302884
+"Laupheim West",9.8477427,48.2302432
+"Lauffen (Neckar)",9.14622,49.07649
+"Burgdorf (Han)",10.0028013,52.44866145
+"Grafing Bahnhof",11.9406142,48.0432503
+"Grafing Bahnhof",11.940434,48.043116
+"Grafing Bahnhof",11.94022,48.04307
+"Laufach",9.277916704950037,50.01054331426485
+"Weilburg",8.2680996,50.4867341
+"Weilheim (Oberbay)",11.1428854,47.8451547
+"Weilheim (Oberbay)",11.142698,47.8452258
+"Weilheim (Oberbay)",11.14304,47.84508
+"Weimar",11.32627064,50.99164642
+"Weimar",11.32627956,50.99175373
+"Weimar",11.32625775,50.9914532
+"Rockenhausen",7.817387155,49.62843025
+"Rockenhausen",7.817171162,49.62843206
+"Potsdam Griebnitzsee",13.1285927,52.3945647
+"Potsdam Griebnitzsee",13.1286335,52.394449
+"Potsdam Griebnitzsee",13.1286558,52.3941879
+"Weinheim (Bergstr) Hbf",8.6653261,49.5532849
+"Weinheim (Bergstr) Hbf",8.6651236,49.5533266
+"Weinheim (Bergstr) Hbf",8.66546,49.55324
+"Roding",12.51396,49.21392
+"Roding",12.514,49.21383
+"Gröbers",12.1177785,51.4322873
+"Weißenfels",11.97104,51.20475
+"Weißenfels",11.97115,51.20461
+"Gießen Oswaldsgarten",8.6686068,50.5878059
+"Gießen Oswaldsgarten",8.6688393,50.5877115
+"Gronsdorf",11.69904779,48.11830219
+"Frankfurt am Main Messe",8.6434903,50.1122675
+"Gronau (Westf)",7.022616,52.2150709
+"Allermöhe",10.1584603,53.4904206
+"Rommerskirchen",6.7009953,51.039765
+"Wellingsbüttel",10.082735,53.64125
+"Röntgental",13.5143946,52.6491313
+"Wendlingen (Neckar)",9.3735972,48.6737702
+"Mechernich",6.642638,50.591304
+"Mechernich",6.642646,50.5914602
+"Köln Frankfurter Straße",7.053091927,50.91567601
+"Köln Frankfurter Straße",7.052687889,50.91559846
+"Meckelfeld",10.029715,53.424458
+"Köln-Müngersdorf Technologiepark",6.8880866,50.9483748
+"Maxhütte-Haidhof",12.1076226,49.1984636
+"Maxhütte-Haidhof",12.1078478,49.1984683
+"Mayen Ost",7.2388433,50.3296309
+"Werder (Havel)",12.9256558,52.3932461
+"Werder (Havel)",12.9255432,52.3929948
+"Werdohl",7.75867,51.25963
+"Werdohl",7.7585718,51.2598441
+"Wernau (Neckar)",9.4136323,48.6940634
+"Wernau (Neckar)",9.4134472,48.6941599
+"Maubach",9.4195835,48.9262908
+"Maubach",9.4194885,48.9261309
+"Rommelshausen",9.3190799,48.8155913
+"Rommelshausen",9.3190268,48.8154994
+"Flöha",13.07528,50.85452
+"Flöha",13.07533,50.85469
+"Flöha",13.07515,50.85413
+"Frankfurt (Oder)-Rosengarten",14.4721664,52.3376516
+"Frankfurt-Frankfurter Berg",8.76813,50.70307
+"Frankfurt-Frankfurter Berg",8.76813,50.70307
+"Frankfurt-Eschersheim",8.654818,50.157687
+"Frankfurt-Berkersheim",8.698095,50.176518
+"Frankfurt-Berkersheim",8.697921,50.176634
+"Hannover - Ledeburg",9.6919956,52.4096005
+"Frankfurt-Rödelheim",8.6073324,50.1241453
+"Frankfurt-Rödelheim",8.6071,50.1242
+"Frankfurt-Rödelheim",8.6068688,50.124134
+"Frankfurt (Main) Niederrad",8.6368541,50.0809243
+"Frankfurt (Main) Niederrad",8.6370633,50.080993
+"Werl",7.913283,51.5580509
+"Meckenbeuren",9.558242002,47.69970266
+"Meckenbeuren",9.558595126,47.6996807
+"Werdau",12.3670585,50.7255269
+"Werdau",12.3668312,50.7255575
+"Meckenheim",7.0149774,50.6275581
+"Meckenheim",7.01512,50.6273
+"Meckesheim",8.8130491,49.3203615
+"Rosenheim",12.1197028,47.8499488
+"Rosenheim",12.1196153,47.8499625
+"Rosenheim",12.1198034,47.8500816
+"Rosenheim",12.1195181,47.8498429
+"Rosenheim",12.1189306,47.8489123
+"Wernigerode Hbf",10.7891734,51.84024132
+"Wernigerode Hbf",10.78906113,51.84032024
+"Meinerzhagen",7.63401,51.1081
+"Wernshausen",10.35359,50.721068
+"Wernshausen",10.35359,50.721068
+"Meißen",13.4819876,51.1627505
+"Rostock Holbeinplatz",12.0995689,54.0931846
+"Werne a d Lippe",7.6230395,51.6691652
+"Roßlau (Elbe)",12.2370784,51.8847696
+"Roßlau (Elbe)",12.2373413,51.8847597
+"Rostock-Marienehe",12.0804963,54.1113427
+"Melle",8.3430197,52.2093404
+"Melle",8.3429556,52.2091348
+"Rot-Malsch",8.6522705,49.2431684
+"Lennestadt-Altenhundem",8.071624867,51.10427092
+"Lennestadt-Altenhundem",8.07144221,51.10430222
+"Lennestadt-Altenhundem",8.07176749,51.10414677
+"Memmingen",10.187166,47.9851147
+"Memmingen",10.1869701,47.9851192
+"Memmingen",10.1867555,47.9851206
+"Roth",11.0826172,49.2414363
+"Roth",11.0828001,49.2413185
+"Roth",11.0824748,49.2414538
+"Alzey",8.1101531,49.750566
+"Alzey",8.1102759,49.7505107
+"Alzey",8.11,49.75064
+"Röthenbach (Pegnitz)",11.23027,49.47922
+"Röthenbach (Pegnitz)",11.23033,49.47935
+"Rotenburg (Wümme)",9.3912475,53.1126713
+"Rotenburg (Wümme)",9.391374,53.1123582
+"Berlin-Altglienicke",13.5597,52.4078731
+"Rothenburgsort",10.042796,53.538826
+"Mering",10.9880282,48.2626672
+"Mering",10.9881629,48.2627648
+"Merseburg Hbf",11.9902875,51.3569116
+"Merseburg Hbf",11.9905241,51.3569005
+"Merseburg Hbf",11.9910192,51.3568632
+"Rottenbach",11.17016119,50.6893541
+"Rottenbach",11.17011754,50.68950124
+"Meppen",7.2989429,52.69544
+"Meppen",7.2990775,52.6955296
+"Merzig (Saar)",6.63409,49.43682
+"Merzig (Saar)",6.63427,49.43683
+"Meschede",8.27894,51.34956
+"Meschede",8.2788111,51.349693
+"Metzingen (Württ)",9.290115,48.540128
+"Metzingen (Württ)",9.289858,48.540117
+"Andernach",7.4042739,50.4346823
+"Andernach",7.4043417,50.4347721
+"Anderten-Misburg",9.8617303,52.36922
+"Leipzig Anger-Crottendorf",12.420983,51.332478
+"Angermünde",13.9963261,53.0150261
+"Angermünde",13.9967511,53.0151077
+"Michendorf",13.03086113,52.31641693
+"Michendorf",13.03068185,52.31652653
+"Michendorf",13.03104903,52.31635055
+"Flensburg",9.4374409,54.7740383
+"Flensburg",9.437160544,54.77374829
+"Flörsheim (Main)",8.4314107,50.0176346
+"Flörsheim (Main)",8.4315743,50.0175597
+"Ansbach",10.57785,49.2979
+"Ansbach",10.577669,49.298009
+"Ansbach",10.5776259,49.2981289
+"Anwanden",10.9312238,49.4114595
+"Anwanden",10.9312409,49.4116434
+"Flughafen München",11.7868852,48.3538235
+"Flughafen München",11.7854055,48.3537136
+"Apolda",11.5253523,51.0309249
+"Nottuln-Appelhülsen",7.4260529,51.8921598
+"Nottuln-Appelhülsen",7.426193,51.8920158
+"Stuttgart Flughafen/Messe",9.194104027,48.69037388
+"Stuttgart Flughafen/Messe",9.1932543,48.6907184
+"Stuttgart Flughafen/Messe",9.1940085,48.6908541
+"Flughafen München Besucherpark",11.7641558,48.3521027
+"Arnsberg (Westf)",8.0672284,51.4055573
+"Arnsberg (Westf)",8.0673484,51.405452
+"Forchheim (Oberfr)",11.0699,49.71741
+"Forchheim (Oberfr)",11.0702,49.71745
+"Forchheim (Oberfr)",11.06953,49.71726
+"Langenhagen-Mitte",9.726047,52.440722
+"Langenhagen-Mitte",9.725815445,52.44085092
+"Langenhagen-Mitte",9.726005213,52.44077596
+"Frankfurt (Main) Hbf",8.6628995,50.1072933
+"Frankfurt (Main) Hbf",8.6627516,50.1074549
+"Arnstadt Hbf",10.94825656,50.84207427
+"Arnstadt Hbf",10.94805927,50.84196822
+"Offenbach (Main) Ledermuseum",8.7479218,50.1057245
+"Offenbach (Main) Ledermuseum",8.7485095,50.1058686
+"Offenbach (Main) Marktplatz",8.7651939,50.1055278
+"Hannover Karl-Wiechert-Allee",9.8075451,52.3743917
+"Hannover Karl-Wiechert-Allee",9.8075366,52.374599
+"Hannover-Flughafen",9.698720456,52.45848554
+"Arnstadt Süd",10.9550993,50.8314398
+"Frankfurt (Main) Mühlberg",8.7007623,50.1018578
+"Frankfurt (Oder)",14.5462545,52.3362673
+"Frankfurt (Oder)",14.5468333,52.3365212
+"Frankfurt (Main) Taunusanlage",8.66834,50.113259
+"Frankfurt (Main) Süd",8.6863198,50.0994462
+"Frankfurt (Main) Süd",8.6861576,50.0995355
+"Bürstadt (Ried)",8.459234,49.645383
+"Bürstadt (Ried)",8.459052,49.645355
+"Freiberg (Sachs)",13.3442103,50.9083543
+"Freiberg (Sachs)",13.3442092,50.9087599
+"Freiberg (Sachs)",13.3441809,50.9085538
+"Aschersleben",11.4652598,51.7570317
+"Aschersleben",11.4654534,51.7571613
+"Aschersleben",11.4655832,51.7572625
+"Frankfurt (Main) Stresemannallee",8.6710746,50.0942799
+"Frankfurt (Main) Stadion",8.632774,50.0681167
+"Frankfurt (Main) Stadion",8.6326516,50.0682841
+"Frankfurt (Main) Stadion",8.6329531,50.0678735
+"Frankfurt (Main) Hauptwache",8.67818,50.114046
+"Aschaffenburg Hbf",9.1436725,49.9805947
+"Aschaffenburg Hbf",9.1436613,49.9804583
+"Aschaffenburg Hbf",9.143682,49.980743
+"Frankenthal Hbf",8.3498338,49.5354781
+"Frankenthal Hbf",8.3496301,49.5354792
+"Offenbach (Main) Kaiserlei",8.73984,50.105288
+"Asperg",9.1471509,48.9080932
+"Frankfurt-Louisa",8.6704257,50.0841283
+"Frankfurt-Höchst",8.5424095,50.102975
+"Frankfurt-Höchst",8.5423573,50.1026518
+"Frankfurt-Höchst",8.5423605,50.1031407
+"Frankfurt-Höchst",8.5424368,50.1023856
+"Frankfurt-Höchst",8.5423971,50.1025194
+"Frankfurt-Griesheim",8.605,50.094
+"Frankfurt-Griesheim",8.605,50.094
+"Freiberg (Neckar)",9.1975769,48.9299695
+"Freiburg-Wiehre",7.854543,47.982558
+"Freiburg-Wiehre",7.854661,47.982376
+"Pforzheim Hbf",8.7029818,48.8941369
+"Pforzheim Hbf",8.7029761,48.8939874
+"Pforzheim Hbf",8.7030302,48.8938435
+"Philippsburg (Baden)",8.4548035,49.2310705
+"Leer (Ostfriesl)",7.4653038,53.2309711
+"Leer (Ostfriesl)",7.4650648,53.2309711
+"Ottensen",9.927508,53.559561
+"Pinneberg",9.797677,53.655048
+"Pinneberg",9.797848,53.65514
+"Pinneberg",9.797387,53.654894
+"Planegg (Krailling)",11.4135472,48.1053724
+"Pirna",13.9302088,50.9629752
+"Pleinfeld",10.9774302,49.1062535
+"Pleinfeld",10.9772765,49.106345
+"Leinfelden",9.1424282,48.6973439
+"Leinfelden",9.1425956,48.6973574
+"Leinefelde",10.32904874,51.38881472
+"Leinefelde",10.3289818,51.38868313
+"Lehrte",9.974579956,52.37675699
+"Lehrte",9.973820398,52.37649171
+"Berlin Plänterwald",13.4732315,52.4785438
+"Plattling",12.8634253,48.7794875
+"Plattling",12.8634256,48.7793474
+"Plattling",12.8634206,48.7797675
+"Plattling",12.863422,48.7796274
+"Plauen (Vogtl) ob Bf",12.1301091,50.5058026
+"Plauen (Vogtl) ob Bf",12.1302121,50.5061027
+"Plauen (Vogtl) ob Bf",12.130167,50.5059554
