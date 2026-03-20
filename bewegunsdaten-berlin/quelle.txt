@@ -1,0 +1,5 @@
+https://api.viz.berlin.de/daten/radverkehr
+
+
+https://mdhopendata.blob.core.windows.net/radverkehr/b-quelle-ziel-zellen.zip etc
+
