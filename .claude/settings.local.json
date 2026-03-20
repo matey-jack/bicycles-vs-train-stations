@@ -1,7 +1,19 @@
 {
   "permissions": {
     "allow": [
-      "Bash(./gradlew run:*)"
+      "Bash(./gradlew run:*)",
+      "Bash(trang --version)",
+      "Bash(java -version)",
+      "Bash(npx --yes xsd-gen --help)",
+      "Bash(curl -L -o /tmp/trang.jar \"https://repo1.maven.org/maven2/com/thaiopensource/trang/20091111/trang-20091111.jar\")",
+      "Bash(where java:*)",
+      "Bash(JAVA_HOME=\"/c/Users/Robert/.jdks/corretto-24.0.2\")",
+      "Bash(\"$JAVA_HOME/bin/java\" -jar /tmp/trang.jar)",
+      "Bash(JAVA=\"/c/Users/Robert/.jdks/corretto-24.0.2/bin/java\")",
+      "Bash(INPUT=\"C:/Users/Robert/s/hackathon-bike-station/station-data/2026-03-20T02_28_09.xml\")",
+      "Bash(OUTPUT=\"C:/Users/Robert/s/hackathon-bike-station/station-data/station-data.xsd\")",
+      "Bash(\"$JAVA\" -Xmx2g -jar /tmp/trang.jar \"$INPUT\" \"$OUTPUT\")",
+      "Bash(JAVA_HOME=\"/c/Users/Robert/.jdks/corretto-24.0.2\" ./gradlew run)"
     ]
   }
 }
