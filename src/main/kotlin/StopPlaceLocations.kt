@@ -60,6 +60,13 @@ fun main() {
         }
     }
 
+    val keys = stopPlacesEl.children("StopPlace")
+        .flatMap { it.child("keyList")?.children("KeyValue") ?: emptyList() }
+        .mapNotNull { it.child("Key")?.textTrim }
+        .toSortedSet()
+    println("Keys in StopPlace keyList:")
+    keys.forEach { println("  $it") }
+
     val csvFile = File("station-data/stop-place-locations.csv")
     writeCsv(csvFile, locations)
     println("Wrote ${locations.size} locations to ${csvFile.path}")
