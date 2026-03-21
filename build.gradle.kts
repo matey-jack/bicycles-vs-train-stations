@@ -16,7 +16,7 @@ application {
     // IMPORTANT for stdout.encoding: when running in Powershell, set the encoding there (Profile.ps1)
     // regarding file.encoding: apparently, OkHttp also uses this when no charset is provided in the Content-Type header.
     applicationDefaultJvmArgs = listOf("-Dstdout.encoding=UTF-8", "-Dfile.encoding=UTF-8")
-    mainClass.set("ebuparser.MainKt")
+    mainClass.set("BicycleTrafficKt")
 }
 
 tasks.test {
