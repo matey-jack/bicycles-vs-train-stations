@@ -1,0 +1,1355 @@
+﻿ANI;name;status;district;provider;city;center_lat;center_long;description;Mobilitätsstation;S-Bahnhof;U-Bahnhof;Regionalbahnhof;Fernbahnhof
+11412;Bietzkestraße / Eggersdorferstraße;INACTIVE;Friedrichsfelde;CallABike;Berlin;52.50431;13.50457;;0;0;0;0;0
+51410;Volksgartenstr. / Kleingedankstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92176;6.94914;;0;0;0;0;0
+11110;U Rathaus Neukölln / Schönstedtstraße;ACTIVE;Neukölln;CallABike;Berlin;52.481541;13.434527;;0;0;1;0;0
+10666;Lenaustraße / Kottbusser Damm;ACTIVE;Kreuzberg;CallABike;Berlin;52.489994;13.42428;;0;0;0;0;0
+10966;Jelbi U Kottbusser Tor / Reichenberger Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49865392;13.41959154;;1;0;1;0;0
+51406;Mobilstation Salierring / Trierer Str.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92800780644017;6.943097189068794;;0;0;1;0;0
+51515;Eifelstr. (Stadtbahn) / Waisenhausgasse;ACTIVE;Altstadt-Süd;CallABike;Köln;50.9265965;6.9462116;;0;0;1;0;0
+10682;Mobility Hub S Charlottenburg / Lewishamstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.505319;13.302458;;1;1;0;1;0
+29906;Universität / Moorweidenstraße;ACTIVE;Rotherbaum;SRHH;Hamburg;53.563755;9.987659;;0;0;0;0;0
+10232;S Bornholmer Straße / Bornholmer Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.55437;13.39924;;0;1;0;0;0
+50737;Mobilstation Marzellenstr. / Am Erzbistum;ACTIVE;Altstadt-Nord;CallABike;Köln;50.943528394141126;6.955849751830101;Angelegt 09.04.2025;0;0;0;0;0
+51534;Mobilstation Am Weidenbach / Trierer Str.;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92778042198288;6.945902779698372;Angelegt 09.04.2025;0;0;0;0;0
+51906;Bonner Str. / Cäsarstr.;ACTIVE;Bayenthal;CallABike;Köln;50.906986953646275;6.963908784091473;Angelegt 09.04.2025;0;0;0;0;0
+51514;Am Leystapel / Große Witschgasse;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93265;6.96274;;0;0;0;0;0
+51535;Mobilstation An der Malzmühle;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93371170730148;6.9593798741698265;Angelegt 09.04.2025;0;0;0;0;0
+51536;Am Weidenbach / Am Pantaleonsberg (Finanzamt Süd);ACTIVE;Altstadt-Süd;CallABike;Köln;50.9289095143434;6.946702748537064;Angelegt 09.04.2025;0;0;0;0;0
+50822;Deutz Severinsbrücke Stadtbahn;ACTIVE;Deutz;CallABike;Köln;50.93096454847819;6.97232823818922;Angelegt 09.04.2025;0;1;0;0;0
+51124;Piusstraße / Geleniusstraße;ACTIVE;Ehrenfeld;CallABike;Köln;50.9383306;6.921931100029278;Angelegt 09.04.2025;0;0;0;0;0
+51112;Weinsbergstraße / Oskar-Jäger-Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.945083188832314;6.907996125519276;Angelegt 09.04.2025;0;0;0;0;0
+51116;Maarweg / Stolberger Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94169869753959;6.898570172488689;Angelegt 09.04.2025;0;0;0;0;0
+51111;Widdersdorfer Str. / Maarweg;ACTIVE;Ehrenfeld;CallABike;Köln;50.94588422580045;6.897792331874371;Angelegt 09.04.2025;0;0;0;0;0
+51125;Stolberger Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94187805788893;6.905833259224892;Angelegt 09.04.2025;0;0;0;0;0
+51126;Josef-Lammerting-Allee;ACTIVE;Ehrenfeld;CallABike;Köln;50.94562819966271;6.887274384498596;Angelegt 09.04.2025;0;0;0;0;0
+51127;Vitalisstr. / Wendelinstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94310842165554;6.882001496851444;Angelegt 09.04.2025;0;0;0;0;0
+51128;Oskar-Jäger-Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.947915274280795;6.907762102782726;Angelegt 09.04.2025;0;0;0;0;0
+10340;U Uhlandstraße / Grolmannstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.50263;13.32499;;0;0;1;0;0
+51129;Vogelsanger Str. / Leyendeckerstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.9512025;6.9073742;Angelegt 09.04.2025;0;0;0;0;0
+51107;Vogelsanger Str. / Äußere Kanalstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.952686568836604;6.899368800222874;Angelegt 09.04.2025;0;0;0;0;0
+11503;Teststation Tempelhofer Feld;INACTIVE;Friedrichshain;CallABike;Berlin;52.47932441070412;13.40965448296823;;;;;;
+10821;Jelbi Nollendorfplatz / Kleiststraße;ACTIVE;Schöneberg;CallABike;Berlin;52.5004;13.35358;;1;0;1;0;0
+51101;Helmholtzstr. / Gumprechtstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.954781947854975;6.904478073120117;Angelegt 09.04.2025;0;0;0;0;0
+51130;Venloer Str. / Äußere Kanalstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.956662027101295;6.903534270823002;Angelegt 09.04.2025;0;0;0;0;0
+51131;Weinsberg Str. / Mechtern Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94281;6.91808;Angelegt 09.04.2025;0;0;0;0;0
+50522;Parkgürtel / Baadenberger Str.;ACTIVE;Neuehrenfeld;CallABike;Köln;50.95858680139489;6.924992613494396;Angelegt 11.04.2025;0;0;0;0;0
+11304;Frankfurter Allee / Magdalenenstraße;ACTIVE;Lichtenberg;CallABike;Berlin;52.5122204;13.48819971;;0;0;1;0;0
+24701;Holborn / Moorburger Bogen;CLOSED;Moorburg;SRHH;Hamburg;53.474811;9.949581;;0;0;0;0;0
+50523;Innere Kanal Str. / Am Gleisdreieck;ACTIVE;Neuehrenfeld;CallABike;Köln;50.95335;6.93841;Angelegt 11.04.2025;0;0;0;0;0
+50217;Merheimer Str. / Mauenheimer Str.;ACTIVE;Nippes;CallABike;Köln;50.96894994130091;6.946984715759754;Angelegt 11.04.2025;0;0;0;0;0
+50218;Neusser Str. / Friedrich Karl Str.;ACTIVE;Nippes;CallABike;Köln;50.975066396552414;6.950780712068081;Angelegt 11.04.2025;0;0;0;0;0
+50219;ICE Ausbesserungswerk Nippes;ACTIVE;Nippes;CallABike;Köln;50.978492;6.926206;Angelegt 11.04.2025;0;0;0;0;0
+50621;Mobilstation Maybachstr.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.94797547561169;6.947226449847221;Angelegt 11.04.2025;0;0;0;0;0
+51423;Mobilstation Titusstr. / Oberländer Wall;ACTIVE;Neustadt-Süd;CallABike;Köln;50.918139;6.967139;Angelegt 11.04.2025;0;0;0;0;0
+54701;Klettenbergpark / Luxemburger Str.;ACTIVE;Klettenberg;CallABike;Köln;50.907682;6.919445;;0;0;0;0;0
+50220;Amsterdamer Str. / Xantener Str.;ACTIVE;Nippes;CallABike;Köln;50.966195362728904;6.968598961830139;Angelegt 11.04.2025;0;0;0;0;0
+29602;(offline) U Osterstraße / Heußweg;INACTIVE;Eimsbüttel;SRHH;Hamburg;53.5759741;9.9523312;;0;0;1;0;0
+50221;Josefine-Clouth-Str. / Xantener Str.;ACTIVE;Nippes;CallABike;Köln;50.96674;6.96361;Angelegt 11.04.2025;0;0;0;0;0
+55707;Stolberger Str. / Eupener Str.;ACTIVE;Müngersdorf;CallABike;Köln;50.94234177195732;6.889813095331192;Angelegt 11.04.2025;0;0;0;0;0
+12007;S-Bahnhof Strausberg Stadt;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.57758;13.88782;;;;;;
+10426;Jelbi Henriette-Herz-Park;ACTIVE;Tiergarten;CallABike;Berlin;52.51084;13.37264;;1;1;1;1;1
+10693;Heidestraße / Otto-Weidt-Platz;ACTIVE;Mitte;CallABike;Berlin;52.5331320951;13.3661799599;;0;0;0;0;0
+51802;Kierberger Str. / Kreuznacher Str.;ACTIVE;Raderberg;CallABike;Köln;50.909633419098675;6.9528597593307495;Angelegt 11.04.2025;0;0;0;0;0
+51803;Bonner Str. / Marktstr.;ACTIVE;Raderberg;CallABike;Köln;50.91134409142401;6.961963176727295;Angelegt 11.04.2025;0;0;0;0;0
+51907;Schiller Str. / Cäsarstr.;INACTIVE;Bayenthal;CallABike;Köln;50.91134409142401;6.961963176727295;Angelegt 09.04.2025;0;0;0;0;0
+51804;Brühler Str. / Rheinsteinstr.;ACTIVE;Raderberg;CallABike;Köln;50.90760112124223;6.960269026458263;Angelegt 11.04.2025;0;0;0;0;0
+10797;Testi;INACTIVE;Adlershof;CallABike;Berlin;52.5430366;13.411643;;;;;;
+58202;Neusser Str. (Scheibenstr. Stadtbahn);ACTIVE;Weidenpesch;CallABike;Köln;50.98500267837449;6.946707107126713;Angelegt 11.04.2025;0;0;0;0;0
+51711;Kierberger Str. / Nauheimer Str.;ACTIVE;Zollstock;CallABike;Köln;50.910155168137265;6.947034001350403;Angelegt 11.04.2025;0;0;0;0;0
+51709;Zollstock Gürtel / Kalscheurer Weg;ACTIVE;Zollstock;CallABike;Köln;50.90579;6.93962;Angelegt 11.04.2025;0;0;0;0;0
+51614;Rhöndorfer Str. / Klettenberggürtel;ACTIVE;Sülz;CallABike;Köln;50.9094197;6.9301181;Angelegt 11.04.2025;0;0;0;0;0
+50301;Am Botanischen Garten / Johannes Müller Str.;ACTIVE;Riehl;CallABike;Köln;50.96412224776801;6.972333267331123;Angelegt 11.04.2025;0;0;0;0;0
+50302;Amsterdamer Str. / Riehler Gürtel;ACTIVE;Riehl;CallABike;Köln;50.96730620386999;6.969573019969514;Angelegt 11.04.2025;0;0;0;0;0
+50303;Naumannstr. / Riehler Tal;ACTIVE;Riehl;CallABike;Köln;50.96731993293324;6.976465880870819;Angelegt 11.04.2025;0;0;0;0;0
+50309;Boltensternstr. / SBK;ACTIVE;Riehl;CallABike;Köln;50.96676720372925;6.980174432873535;Angelegt 11.04.2025;0;0;0;0;0
+12018;Jelbi S+U Zoologischer Garten / Hardenbergplatz;ACTIVE;Charlottenburg;CallABike;Berlin;52.5065625;13.3328529;;1;1;1;1;1
+57700;Am Wassermann / Wasseramselweg;ACTIVE;Vogelsang;CallABike;Köln;50.949079997770724;6.87702264636755;Angelegt 11.04.2025;0;0;0;0;0
+50305;Riehler Gürtel / Stammheimer Str.;ACTIVE;Riehl;CallABike;Köln;50.96445313308686;6.9766368716955185;Angelegt 11.04.2025;0;0;0;0;0
+50308;Barbara Str. / Riehler Tal;ACTIVE;Riehl;CallABike;Köln;50.96878060889721;6.9757430255413055;Angelegt 11.04.2025;0;0;0;0;0
+50306;Niederländer Ufer / An der Schanz;ACTIVE;Riehl;CallABike;Köln;50.95981;6.98145;Angelegt 11.04.2025;0;0;0;0;0
+56701;Sebastianstr. (Stadtbahn) / Industriestr.;ACTIVE;Niehl;CallABike;Köln;50.985502475941416;6.9609285145998;Angelegt 11.04.2025;0;0;0;0;0
+50734;Marzellenstraße / Am Erbizturm;INACTIVE;Altstadt-Nord;CallABike;Köln;50.94391;6.95592;;0;0;0;0;1
+51908;Schillerstr. / Cäsarstr.;ACTIVE;Bayenthal;CallABike;Köln;50.90747;6.96754;Angelegt 16.04.2025;0;0;0;0;0
+10905;U Moritzplatz / Oranienstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50416;13.40957;;0;0;1;0;0
+10511;Tucholskystraße / Torstraße;ACTIVE;Mitte;CallABike;Berlin;52.52792553;13.39269002;;0;0;0;0;0
+54801;Neusser Str. / Wilhelm-Sollman-Str. (Stadtbahn);ACTIVE;Longerich;CallABike;Köln;50.99228382556088;6.940755620598793;Angelegt 16.04.2025;0;0;0;0;0
+52701;S Technologiepark / Girlitzweg;ACTIVE;Vogelsang;CallABike;Köln;50.9490062792855;6.887592896819115;Angelegt 16.04.2025;0;1;0;0;0
+50222;Kempener Str. / Simon Meister Str.;ACTIVE;Nippes;CallABike;Köln;50.96569683538405;6.946166977286339;Angelegt 16.04.2025;0;0;0;0;0
+50223;Amsterdamer Str. / Johannes-Müller-Str.;ACTIVE;Nippes;CallABike;Köln;50.96389609569327;6.968851089477539;Angelegt 16.04.2025;0;0;0;0;0
+57701;Am Wassermann / Belvederebrücke;ACTIVE;Vogelsang;CallABike;Köln;50.950451;6.873863;Angelegt 16.04.2025;0;0;0;0;0
+50630;Brüsseler Straße / Aachener Straße;ACTIVE;Neustadt-Nord;CallABike;Köln;50.936614;6.933489;;0;0;1;0;0
+10851;S+U Yorckstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.492484;13.370795;;0;0;1;0;0
+20110;U Fuhlsbüttel-Nord / Flughafenstr.;ACTIVE;Langenhorn;SRHH;Hamburg;53.640098;10.017443;Angelegt 30.04.2025;0;0;1;0;0
+10548;Jelbi S+U Potsdamer Platz / Auguste-Hauschner-Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.51003;13.37597;;1;1;1;1;0
+10453;Jelbi Paulstraße / Magnus-Hirschfeld-Ufer;ACTIVE;Moabit;CallABike;Berlin;52.51848;13.35502;;1;0;0;0;0
+10971;U Kottbusser Tor / Admiralstraße;INACTIVE;Kreuzberg;CallABike;Berlin;52.498156968;13.417150978;;1;0;1;0;0
+10531;Jelbi Spandauer Straße / Marx-Engels-Forum;ACTIVE;Mitte;CallABike;Berlin;52.51931;13.40567;;1;0;0;0;0
+10463;Jelbi S+U Hbf / Europaplatz;ACTIVE;Moabit;CallABike;Berlin;52.525477;13.368127;;1;1;1;1;1
+10587;Jelbi Glinkastraße / Jägerstraße;ACTIVE;Mitte;CallABike;Berlin;52.514;13.38638;;1;0;0;0;0
+10456;Straße des 17. Juni / Großer Stern;INACTIVE;Tiergarten;CallABike;Berlin;52.514791;13.352824;;0;0;0;0;0
+10671;U Bayrischer Platz / Westarpstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.48967;13.34032;;0;0;1;0;0
+10910;Oranienplatz / vor Hausnummer 4;ACTIVE;Kreuzberg;CallABike;Berlin;52.5019803;13.4144943;;0;0;0;0;0
+10969;Jelbi Oranienplatz / Naunynstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50237473;13.41687164;;1;0;0;0;0
+10118;August-Lindemann-Straße / Eldenaer Str.;ACTIVE;Friedrichshain;CallABike;Berlin;52.52;13.46248;;0;0;0;0;0
+11119;An der Alten Fasanerie;INACTIVE;Reinickendorf;CallABike;Berlin;52.60853982551641;13.366915229118707;;;;;;
+10116;Mühsamstraße / Eldenaer Str.;ACTIVE;Friedrichshain;CallABike;Berlin;52.52118;13.4548;;0;0;0;0;0
+10119;Bänschstraße / Pettenkoferstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51732;13.47159;;0;0;0;0;0
+10117;Walter-Friedländer-Str. / Thaerstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.52454;13.45716;;0;0;0;0;0
+10560;Legiendamm / Heinrich-Heine-Platz;ACTIVE;Mitte;CallABike;Berlin;52.50651;13.41758;;0;0;0;0;0
+10836;Jelbi Bayreuther Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.50121;13.34346;;1;0;1;0;0
+17002;U Vinetastraße;ACTIVE;Pankow;CallABike;Berlin;52.5589233;13.4136444;;0;0;1;0;0
+10952;Jelbi Admiralbrücke;ACTIVE;Kreuzberg;CallABike;Berlin;52.49501;13.41412;;1;0;0;0;0
+10672;Martin-Luther-Straße / Hohenstaufenstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49462;13.34637;;0;0;1;0;0
+17003;Prenzlauer Promenade / Gustav-Adolf-Straße;ACTIVE;Pankow;CallABike;Berlin;52.5520875;13.4305735;;0;0;0;0;0
+18701;Bühringstraße / Jacobsohnstraße;INACTIVE;Weißensee;CallABike;Berlin;52.5579154;13.4390461;;;;;;
+10850;U Augsburger Str. / Lietzenburger Str.;ACTIVE;Schöneberg;CallABike;Berlin;52.49954;13.335924;;0;0;1;0;0
+10934;Jelbi Hohenstaufenplatz / Dieffenbachstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49158;13.42028;;1;0;1;0;0
+10963;Muskauer Straße / Pücklerstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50207479;13.43041023;;0;0;0;0;0
+10583;Jelbi In den Ministergärten / Ebertstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.51219;13.37746;;1;0;0;0;0
+10976;Franz-Künstler-Straße / Alexandrinenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50215;13.40272;;0;0;0;0;0
+10918;Zeughofstraße / Wrangelstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50131;13.43505;;0;0;0;0;0
+10965;Jelbi Mariannenstraße / Skalitzer Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49881749;13.42210926;;1;0;1;0;0
+10981;Bergfriedstraße / Ritterstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50095;13.411706;;0;0;0;0;0
+11006;Luftseite Eingang am Tempelhofer Feld / Velo Berlin;INACTIVE;Tempelhof;CallABike;Berlin;52.480266296;13.395047;;;;;;
+11104;U Hermannplatz / Hasenheide;ACTIVE;Neukölln;CallABike;Berlin;52.486539;13.424262;;0;0;1;0;0
+12031;Theater an der Parkaue;ACTIVE;Lichtenberg;CallABike;Berlin;52.51694;13.47779;;0;1;1;0;0
+11012;Bäumerplan / Wüsthoffstraße;ACTIVE;Tempelhof;CallABike;Berlin;52.478765;13.374552;;0;0;0;0;0
+10906;Waldemarstraße / Adalbertstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.503348;13.4205361;;0;0;0;0;0
+10921;Blücherstraße / Mehringdamm;ACTIVE;Kreuzberg;CallABike;Berlin;52.49572;13.38989;;0;0;1;0;0
+10611;U Weberwiese / Karl-Marx-Allee;ACTIVE;Friedrichshain;CallABike;Berlin;52.51666;13.44329;;0;0;1;0;0
+10612;U Frankfurter Tor / Warschauer Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51538;13.45328;;0;0;1;0;0
+12029;Alte Jakobstraße / Franz-Künstler-Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50151;13.39798;;0;0;0;0;0
+12030;Alte Jakobstraße / Ritterstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50455;13.39927;;0;0;0;0;0
+12032;Kielblockstraße / Möllendorfstraße;ACTIVE;Lichtenberg;CallABike;Berlin;52.51906;13.47963;;0;0;0;0;0
+12036;Karl-Marx-Str. / Hobrechtstraße;ACTIVE;Neukölln;CallABike;Berlin;52.48548;13.42663;;0;0;1;0;0
+12035;Karl-Marx-Str. / Rollbergstraße;ACTIVE;Neukölln;CallABike;Berlin;52.47957;13.43721;;0;0;0;0;0
+10610;Karl-Marx-Allee / Koppenstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51786;13.43685;;0;0;0;0;0
+2622;CCH / Bahnhof Dammtor;CLOSED;Umland Hamburg-West;SRHH;Hamburg;53.560971;9.98627;Für UITP 2025 angelegt;0;0;0;0;0
+10257;Oderberger Straße / Schwedter Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.54016636;13.4056914;;0;0;0;0;0
+2621;Messe Eingang Mitte / Fernsehturm;CLOSED;Umland Hamburg-West;SRHH;Hamburg;53.562747;9.97587;Für UITP 2025 angelegt;0;0;0;0;0
+10595;Jelbi Unter den Linden / Charlottenstraße;ACTIVE;Mitte;CallABike;Berlin;52.51731;13.39041;;1;0;1;0;0
+10670;Jelbi Grünberger Straße / Simon-Dach-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51169686;13.45743153;;1;0;0;0;0
+12028;Jelbi U Paradestraße;ACTIVE;Tempelhof;CallABike;Berlin;52.478;13.38609;;1;0;1;0;0
+12033;Ella-Barowsky-Str./Gotenstraße;ACTIVE;Tempelhof;CallABike;Berlin;52.47731;13.36;;0;0;0;0;0
+10679;Jelbi Neustädtischer Kirchplatz;ACTIVE;Mitte;CallABike;Berlin;52.51844;13.38481;;1;0;0;0;0
+13202;Handjerystraße / Varziner Straße;ACTIVE;Friedenau;CallABike;Berlin;52.4767627;13.3327125;;0;1;1;0;0
+10538;Jelbi S+U Brandenburger Tor / Unter den Linden;ACTIVE;Mitte;CallABike;Berlin;52.51633;13.38131;;1;1;1;0;0
+10459;Jelbi Futurium;ACTIVE;Mitte;CallABike;Berlin;52.5235609358129;13.3738346052271;;1;1;1;1;1
+10857;U Konstanzer Straße / Brandenburgische Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.49398;13.30996;;0;0;1;0;0
+10449;Turmstraße / Waldstraße;ACTIVE;Moabit;CallABike;Berlin;52.52810891;13.33074303;;0;0;0;0;0
+10460;Jelbi S+U Hauptbahnhof / Europaplatz;INACTIVE;Mitte;CallABike;Berlin;52.525477249286;13.3681270024589;erstellt 27.08.2025;;;;;
+10802;Jelbi U Nollendorfplatz;ACTIVE;Schöneberg;CallABike;Berlin;52.49914;13.35219;;1;0;1;0;0
+10421;Jelbi U Hansaplatz;ACTIVE;Hansaviertel;CallABike;Berlin;52.518365;13.342617;;1;0;1;0;0
+20401;Deelböge / Orchideenstieg;ACTIVE;Alsterdorf;SRHH;Hamburg;53.60256;9.98984;Angelegt am 27.08.2025;0;0;0;0;0
+10678;Jelbi Dorotheenstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.518701;13.387514;;1;0;0;0;0
+50613;Herwarthstr. / Dorothee-Sölle-Platz;INACTIVE;Neustadt-Nord;CallABike;Köln;50.94337;6.93882;;0;0;0;0;0
+10655;Pflügerstraße / Pannierstraße;ACTIVE;Neukölln;CallABike;Berlin;52.489803;13.434104;;0;0;0;0;0
+26405;Neugrabener Markt / Neugrabener Bahnhofstraße;ACTIVE;Neugraben-Fischbek;SRHH;Hamburg;53.46977;9.8523;;0;0;0;0;0
+51504;Peterstr. / Leonard-Tietz-Str.;ACTIVE;Altstadt-Süd;CallABike;Köln;50.933964;6.950674;;0;0;1;0;0
+25102;Dweerlandweg / JVA Billwerder;ACTIVE;Billwerder;SRHH;Hamburg;53.509699;10.110768;;0;0;0;0;0
+10704;Jelbi Joseph-von-Eichendorff-Gasse / Linkstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.50737;13.37512;;1;1;1;1;0
+27300;Norbert-Schmid-Platz / Tegelsbarg;ACTIVE;Hummelsbüttel;SRHH;Hamburg;53.653849;10.062379;angelegt am 25.07.2025;0;0;0;0;0
+10845;U Berliner Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.48713;13.33099;;0;0;1;0;0
+22405;Bramfelder Chaussee / Energienetze Hamburg;ACTIVE;Bramfeld;SRHH;Hamburg;53.602738;10.070696;Angelegt am 27.08.2025 ;0;0;0;0;0
+11103;S Sonnenallee / Siegfried-Aufhäuser-Platz;ACTIVE;Neukölln;CallABike;Berlin;52.4729675;13.4551582;;0;1;0;0;0
+10458;Jelbi Katharina-Heinroth-Ufer / Parkside Gallery Office;ACTIVE;Tiergarten;CallABike;Berlin;52.50821934;13.34371618;;1;0;0;0;0
+22504;U Berne / Berner Heerweg;ACTIVE;Farmsen-Berne;SRHH;Hamburg;53.627277;10.139415;Angelegt 25.07.2025;0;0;1;0;0
+10846;U Güntzelstraße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.49099;13.33068;;0;0;1;0; ICE-Bhf
+10977;Fidicinstraße / Friesenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4865679;13.3940873;;0;0;0;0;0
+10345;Jelbi U Wilmersdorfer Straße / Kantstraße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.506667;13.30448;;1;0;1;0;0
+50805;S Köln Messe/Deutz  / Ottoplatz;ACTIVE;Deutz;CallABike;Köln;50.9402362;6.97551787;;0;1;0;1;1
+50802;Rheinparkweg / Kennedy-Ufer;ACTIVE;Deutz;CallABike;Köln;50.94507;6.97052;;0;0;0;0;0
+50808;Deutzer Freiheit (Stadtbahn) / Siegburger Str.;ACTIVE;Deutz;CallABike;Köln;50.93675;6.97168;;0;0;1;0;0
+10699;Scharnhorststraße / Habersaathstraße;ACTIVE;Mitte;CallABike;Berlin;52.53064;13.37399;;0;0;0;0;0
+10535;Jelbi Unter den Linden / Glinkastraße;ACTIVE;Mitte;CallABike;Berlin;52.51676;13.38792;;1;0;0;0;0
+11009;Loewenhardtdamm / Manfred-von-Richthofen-Straße;ACTIVE;Tempelhof;CallABike;Berlin;52.47882;13.37817;;0;0;0;0;0
+10924;Spreewaldplatz / Wiener Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4976178;13.431631;;0;0;0;0;0
+50705;Konrad-Adenauer-Ufer / Kunibertsgasse;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94627;6.96349;;0;0;0;0;0
+10674;Stralauer Allee / Rochowstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.49961;13.45831;;0;0;0;0;0
+10680;Matthiasstraße / Pufendorfstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.522961;13.440431;angelegt am 24.10.2025;0;0;0;0;0
+10360;U Adenauerplatz / Lewishamstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.50032;13.30726;;0;0;1;0;0
+10226;Jelbi S Storkower Straße / Franz-Jacob-Straße;ACTIVE;Fennpfuhl;CallABike;Berlin;52.52438;13.46549;;1;1;0;0;0
+13203;S+U Bundesplatz;ACTIVE;Friedenau;CallABike;Berlin;52.4773628;13.3289391;;0;1;1;0;0
+10705;Jelbi Marlene-Dietrich-Platz / Eichhornstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.50699;13.37284;;1;1;1;1;0
+10308;Jelbi U Rosenthaler Platz Nord;ACTIVE;Mitte;CallABike;Berlin;52.5296;13.39959;;1;0;1;0;0
+10683;Siegessäule / Ausgang Brandenburger Tor;ACTIVE;Tiergarten;CallABike;Berlin;52.51474;13.35231;Deaktiviert seit 11.07.25. ;0;0;0;0;0
+51503;Im Laach;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93555;6.945894;;0;0;1;0;0
+10848;Prinzregentenstraße / Waghäuseler Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.4834692;13.333178;;0;0;0;0;0
+10707;Jelbi Ludwig-Beck-Straße / Potsdamer Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.50897;13.37315;;1;1;1;1;0
+50515;Wöhlerstraße / Nußbaumerstraße;ACTIVE;Neuehrenfeld;CallABike;Köln;50.955802;6.929239;;0;0;0;0;0
+10849;Am Mühlenberg/Meraner Str.;ACTIVE;Schöneberg;CallABike;Berlin;52.4851183;13.3387836;;0;0;0;0;0
+10706;Jelbi Brüder-Grimm-Gasse / Linkstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.5064;13.37441;;1;1;1;1;0
+11307;Buchberger Straße;ACTIVE;Lichtenberg;CallABike;Berlin;52.50996;13.49065;;0;0;0;0;0
+29404;Wördemanns Weg / Vogt-Kölln-Straße;ACTIVE;Stellingen;SRHH;Hamburg;53.59776;9.9319;;0;0;0;0;0
+11406;U Friedrichsfelde / Einbecker Straße;INACTIVE;Friedrichsfelde;CallABike;Berlin;52.505329856612;13.513730612392349;;0;0;1;0;0
+50628;Hohenzollernring / Maastrichterstraße;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93872;6.93936;;0;0;1;0;0
+25707;Neuer Weg / Brookdeich;ACTIVE;Bergedorf;SRHH;Hamburg;53.48446;10.21236;;0;0;0;0;0
+50516;Leyendeckerstraße (Stadtbahn) / Hospeltstraße;ACTIVE;Neuehrenfeld;CallABike;Köln;50.954391;6.909494;;0;0;0;0;0
+50517;Lenauplatz (Stadtbahn) / Nußbaumerstraße;ACTIVE;Neuehrenfeld;CallABike;Köln;50.958263;6.918484;;0;0;0;0;0
+10948;Ritterstraße / Alexandrinenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.503292;13.403569;;0;0;0;0;0
+11000;Jelbi U Platz der Luftbrücke;ACTIVE;Tempelhof;CallABike;Berlin;52.4850086;13.3870724;;1;0;1;0;0
+11410;Wohnheim Sewanstraße / Balatonstraße;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.4972;13.5141;;0;0;0;0;0
+50518;Blücherpark / Parkgürtel;ACTIVE;Neuehrenfeld;CallABike;Köln;50.961032;6.930708;;0;0;0;0;0
+10978;Tempodrom;INACTIVE;Kreuzberg;CallABike;Berlin;52.50222;13.38161;;;;;;
+11010;U Platz der Luftbrücke / Dudenstraße;ACTIVE;Tempelhof;CallABike;Berlin;52.48481;13.38557;;0;0;1;0;0
+23205;Harald-Stender-Platz / FC St. Pauli;ACTIVE;St. Pauli;SRHH;Hamburg;53.553437;9.966056;;0;0;0;0;0
+50710;Köln Hauptbahnhof / Domseite;ACTIVE;Altstadt-Nord;CallABike;Köln;50.942202;6.958206;;0;1;1;1;1
+11402;Jelbi Marktstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.50348;13.47387;;1;0;0;0;1
+10607;Jelbi Landsberger Allee / Danziger Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.52631;13.44677;;1;0;0;0;0
+29208;AKN Burgwedel / Roman-Zeller-Platz;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.64724;9.90898;;0;1;0;0;0
+50719;Am Bollwerk / Frankenwerft;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93938;6.96216;;0;0;0;0;0
+51312;Universität (Stadtbahn) / Wilhelm-Waldeyer-Str.;ACTIVE;Lindenthal;CallABike;Köln;50.92643;6.93166;;0;0;1;0;0
+10259;Jelbi S Landsberger Allee / Storkower Straße;ACTIVE;Fennpfuhl;CallABike;Berlin;52.52879;13.4584;;1;1;0;0;0
+10228;Jelbi S Storkower Straße / Hermann-Blankenstein-Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.52335;13.46437;08.07.25: Verschiebung Jelbi;1;1;0;0;0
+11202;Jelbi S Treptower Park / Puschkinallee;ACTIVE;Alt-Treptow;CallABike;Berlin;52.49272;13.46055;;1;1;0;0;0
+51508;Zülpicher Platz (Stadtbahn) / Hohenstaufenring;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93102;6.941;;0;0;1;0;0
+24105;Stadtdeich / Hammerbrooklyn;ACTIVE;Hammerbrook;SRHH;Hamburg;53.545739;10.007644;;0;0;0;0;0
+11422;S Rummelsburg / Nöldnerstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.5016372;13.4774106;;0;1;0;0;0
+50614;Friesenplatz (Stadtbahn) / Limburger Str.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.94062;6.93822;;0;0;1;0;0
+10461;Turmstraße / Ottostraße;ACTIVE;Moabit;CallABike;Berlin;52.526559;13.335312;;0;0;0;0;0
+10499;Jelbi Platz vor dem Neuen Tor;ACTIVE;Mitte;CallABike;Berlin;52.52857;13.37889;;1;0;0;0;0
+10676;Jelbi Fasanerieallee;ACTIVE;Tiergarten;CallABike;Berlin;52.51411;13.34899;;1;0;0;0;0
+10514;Jelbi Große Hamburger Straße / Auguststraße;ACTIVE;Mitte;CallABike;Berlin;52.52712;13.39808;;1;0;0;0;0
+10402;S Schöneberg / Gustav-Freytag-Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.4793328;13.3498987;;0;1;0;0;0
+10844;U Rathaus Schöneberg;ACTIVE;Schöneberg;CallABike;Berlin;52.48364;13.34158;;0;0;1;0;0
+10498;Jelbi Tieckstraße / Eichendorffstraße;ACTIVE;Mitte;CallABike;Berlin;52.52948;13.38828;;1;0;0;0;0
+13201;S+U Innsbrucker Platz;ACTIVE;Friedenau;CallABike;Berlin;52.47843;13.3429875;;0;1;1;0;0
+17001;S+U Pankow;ACTIVE;Pankow;CallABike;Berlin;52.5668369;13.412058;;0;1;1;0;0
+23509;Hammerbrookstraße / Kurt-Schumacher-Allee;ACTIVE;St. Georg;SRHH;Hamburg;53.55284;10.01894;Angelegt am 27.08.2025;0;0;0;0;0
+10692;U Eberswalderstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5403265;13.4118293;angelegt am 25.06.2025;0;0;1;0;0
+50806;LANXESS arena / Opladener Straße;ACTIVE;Deutz;CallABike;Köln;50.939144;6.981524;;0;0;0;0;0
+10262;Jelbi U Stadtmitte / Krausenstraße;ACTIVE;Mitte;CallABike;Berlin;52.50952;13.39041;;1;0;1;0;0
+50403;Düsseldorfer Straße / Raumannskaul;ACTIVE;Mülheim;CallABike;Köln;50.97316;7.00261;;0;0;0;0;0
+10327;Jelbi Tempelhofer Feld / Columbiadamm;ACTIVE;Kreuzberg;CallABike;Berlin;52.4832535;13.4030267;;1;0;0;0;0
+10423;Jelbi Tiergarten / Klopstockstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.513738;13.336862;;1;1;0;0;0
+50402;Mühlheim Berliner Straße (Stadtbahn);ACTIVE;Mülheim;CallABike;Köln;50.97467;7.01378;;0;0;0;0;0
+10515;Jelbi Kleine Rosenthaler Straße / Steinstraße;ACTIVE;Mitte;CallABike;Berlin;52.5273;13.40341;;1;0;0;0;0
+10111;Exerzierstraße / Uferstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.55348;13.37691;;0;0;0;0;0
+50404;Clevischer Ring / Hacketäuerstraße;ACTIVE;Mülheim;CallABike;Köln;50.97123;7.00712;;0;0;0;0;0
+50401;Tiefentalstraße / Rixdorfer Straße;ACTIVE;Mülheim;CallABike;Köln;50.97546;7.00712;;0;0;0;0;0
+10405;S+U Westhafen;ACTIVE;Moabit;CallABike;Berlin;52.536691;13.344093;;0;1;1;0;0
+50407;Keupstraße (Stadtbahn) / Clevischer Ring;ACTIVE;Mülheim;CallABike;Köln;50.96628;7.00669;;0;0;0;0;0
+50411;Mainaustraße / Andreasstraße;ACTIVE;Mülheim;CallABike;Köln;50.95983;7.00029;;0;0;0;0;0
+50405;Von-Sparr-Straße;ACTIVE;Mülheim;CallABike;Köln;50.9707617;7.011871;;0;0;0;0;0
+50409;Bergischer Ring / Bachstraße;ACTIVE;Mülheim;CallABike;Köln;50.96133;7.00322;;0;0;0;0;0
+10497;Jelbi U Weinmeisterstraße / Gormannstraße;ACTIVE;Mitte;CallABike;Berlin;52.52619;13.40402;;1;0;1;0;0
+50408;Eulenbergstraße / Mündelstraße;ACTIVE;Mülheim;CallABike;Köln;50.96226;7.00958;;0;0;0;0;0
+50406;Düsseldorfer Straße / Dünnwalder Straße;ACTIVE;Mülheim;CallABike;Köln;50.96777;7.00294;;0;0;0;0;0
+50420;Ulitzkastraße / Theodor-Brauer-Straße;ACTIVE;Mülheim;CallABike;Köln;50.95224;6.99528;;0;0;0;0;0
+50519;Schirmer Str. / Overbeck Str.;ACTIVE;Neuehrenfeld;CallABike;Köln;50.954819;6.926962;;0;0;0;0;0
+12010;Jelbi S+U Jungfernheide / Max-Dohrn-Straße;ACTIVE;Charlottenburg-Nord;CallABike;Berlin;52.53088;13.300595;;1;1;1;1;0
+50410;Deutz-Mülheimer Straße / Wallstraße;ACTIVE;Mülheim;CallABike;Köln;50.96108;6.99707;;0;0;0;0;0
+10349;Jelbi U Mierendorffplatz;ACTIVE;Charlottenburg;CallABike;Berlin;52.525534;13.304658;;1;0;1;0;0
+50421;Mülheimer Stadtgarten / Jan-Wellem-Straße;ACTIVE;Mülheim;CallABike;Köln;50.95781;7.00664;;0;0;0;0;0
+50415;S Bhf. Köln Mülheim / Montanusstraße;ACTIVE;Mülheim;CallABike;Köln;50.95734;7.01181;;0;1;0;1;0
+10956;Jelbi U Südstern / Fontanepromenade;ACTIVE;Kreuzberg;CallABike;Berlin;52.48995;13.40716;;1;0;1;0;0
+25601;ZZZ / ZZZ;CLOSED;Umland Hamburg-Nord;SRHH;Hamburg;53.47379;9.85369;;;;;;
+10465;S Beusselstraße / Erna-Samuel-Straße;ACTIVE;Moabit;CallABike;Berlin;52.532828;13.328796;;0;1;0;0;0
+50412;Frankfurter Straße / Elisabeth-Breuer-Straße;ACTIVE;Mülheim;CallABike;Köln;50.95964;7.00844;;0;0;0;0;0
+50422;Bahnhof Köln-Mülheim;ACTIVE;Mülheim;CallABike;Köln;50.957861;7.011778;;0;1;0;1;0
+27301;Brillkamp / Hummelsbütteler Markt;ACTIVE;Hummelsbüttel;SRHH;Hamburg;53.64253;10.04752;;0;0;0;0;0
+10263;Jelbi Volksbühne;ACTIVE;Mitte;CallABike;Berlin;52.52609;13.4114;;1;0;0;0;0
+50423;Schanzenstraße;ACTIVE;Mülheim;CallABike;Köln;50.966639;7.009917;;0;0;0;0;0
+50414;Bergischer Ring / Schleiermacherstraße;ACTIVE;Mülheim;CallABike;Köln;50.95695;7.00076;;0;0;0;0;0
+50413;Windmühlenstraße / Danzierstraße;ACTIVE;Mülheim;CallABike;Köln;50.95767;6.99651;;0;0;0;0;0
+20907;Dieselstraße / Middendorfstraße;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.59889;10.05449;;0;0;0;0;0
+10495;Jelbi Dorothea-Schlegel-Platz;ACTIVE;Mitte;CallABike;Berlin;52.51968;13.38607;;1;0;0;0;0
+10496;Jelbi Geschwister-Scholl-Straße / Georgenstraße;ACTIVE;Mitte;CallABike;Berlin;52.52033;13.392;;1;0;0;0;0
+50418;Carlswerk Straße / Schanzenstraße;ACTIVE;Mülheim;CallABike;Köln;50.969861;7.018806;;0;0;0;0;0
+50416;Regentenstraße / Ratsstraße;ACTIVE;Mülheim;CallABike;Köln;50.9656;7.00316;;0;0;0;0;0
+10641;Jelbi Tamara-Danz-Straße / Wanda-Kallenbach-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50513958;13.44568114;;1;0;0;0;0
+27200;Ueckerstraße / Welsestraße;PREPARED;Lurup;SRHH;Hamburg;53.60471;9.88018;;0;0;0;0;0
+50419;Gaußstraße / Deutz-Mülheimer-Straße;ACTIVE;Mülheim;CallABike;Köln;50.9517;6.98939;;0;0;0;0;0
+24907;Hinter der Dorfkirche / Leipeltstraße;PREPARED;Wilhelmsburg;SRHH;Hamburg;53.4906;10.00718;;0;0;0;0;0
+10494;Jelbi Zietenplatz;ACTIVE;Mitte;CallABike;Berlin;52.51188;13.38437;;1;0;0;0;0
+10351;U Sophie-Charlotte-Platz / Schloßstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.511255793;13.297593472;;0;0;1;0;0
+10962;Oranienstraße / Adalbertstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50148254;13.41822415;;0;0;1;0;0
+11128;S Sonnenallee / Saalestraße;ACTIVE;Neukölln;CallABike;Berlin;52.473963;13.456055;;0;1;0;0;0
+50417;Deutz‐Mülheimer Straße / Auenweg;ACTIVE;Mülheim;CallABike;Köln;50.9552;6.99192;;0;0;0;0;0
+11204;Schlesische Straße / Cuvrystraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49882;13.44612;;1;0;0;0;0
+10361;S Messe Nord ZOB / Neue Kanstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.506663;13.283707;;0;1;0;0;0
+10957;Jelbi Schönleinstraße / Urbanstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49031;13.41984;;1;0;1;0;0
+10852;Jelbi Betriebshof Cicerostraße / Hochmeisterplatz;ACTIVE;Wilmersdorf;CallABike;Berlin;52.494118;13.302509;;1;0;0;0;0
+10307;Jelbi Carnotstraße / Spreeside Offices;ACTIVE;Charlottenburg;CallABike;Berlin;52.52323;13.32026;;1;0;0;0;0
+11201;Jelbi S Treptower Park / Elsenstraße;ACTIVE;Alt-Treptow;CallABike;Berlin;52.49317;13.45909;;1;1;0;0;0
+11203;Jelbi S Treptower Park / Hafen;ACTIVE;Alt-Treptow;CallABike;Berlin;52.49252;13.46117;;1;1;0;0;0
+10854;U Fehrbelliner Platz / Brandenburgische Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.49056;13.31333;;0;0;1;0;0
+10355;S Heerstraße / Boyenallee;INACTIVE;Westend;CallABike;Berlin;52.508211129;13.258258795;;0;1;0;0;0
+10357;Bahnhof Wannsee / Kronprinzessinnenweg;ACTIVE;Wannsee;CallABike;Berlin;52.421547;13.179091;;0;1;0;1;1
+10856;U Blissestraße / Berliner Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.48631;13.32094;;0;0;1;0;0
+10853;S Hohenzollerndamm / Seesener Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.48852;13.30148;;0;1;0;0;0
+14101;S Halensee / Kurfürstendamm;ACTIVE;Halensee;CallABike;Berlin;52.49698;13.2912;;0;1;0;0;0
+50204;Blücherstraße / Niehler Straße;ACTIVE;Nippes;CallABike;Köln;50.966375;6.958674;;0;0;0;0;0
+50207;Kempener Str. / Cranachstr.;ACTIVE;Nippes;CallABike;Köln;50.960835;6.952854;;0;0;0;0;0
+10909;Lindenstraße / Jüdisches Museum;ACTIVE;Kreuzberg;CallABike;Berlin;52.5023513;13.394571;;0;0;0;0;0
+10362;S Westend / Spandauer Damm;INACTIVE;Charlottenburg;CallABike;Berlin;52.5185;13.28504;;0;1;0;0;0
+10858;U Hohenzollernplatz / Uhlandstraße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.493799;13.323955;;0;0;1;0;0
+50208;Kempener Str. / Siebachstr.;ACTIVE;Nippes;CallABike;Köln;50.963369;6.949313;;0;0;0;0;0
+51523;Chlodwigplatz / Karolingerring;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92121868;6.95940949;;0;0;1;0;0
+23504;Lange Reihe / Kirchenallee;ACTIVE;St. Georg;SRHH;Hamburg;53.5552;10.0082;;0;0;1;0;0
+50209;Neusser Str. / Nordstr.;ACTIVE;Nippes;CallABike;Köln;50.96784;6.952992;;0;0;0;0;0
+10347;Jelbi U Kochstraße / Puttkamer Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50519;13.39083;;1;0;1;0;0
+10702;Jelbi U Samariterstraße / Silvio-Meier-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51517;13.46287;;1;0;1;0;0
+51530;Severinstraße / Am Genossenschaftshaus;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92489;6.95845;;0;0;1;0;0
+50715;Appellhofplatz (Stadtbahn) / Burgmauer;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94113;6.95068;;0;0;1;0;0
+50210;Merheimer Str. / Mauenheimer Gürtel;ACTIVE;Nippes;CallABike;Köln;50.971801;6.946189;;0;0;0;0;0
+50725;Obenmarspforten / Marspfortengasse;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93774;6.95699;;0;0;0;0;0
+50211;Friedrich-Karl-Str. / Niehler Kirchweg;ACTIVE;Nippes;CallABike;Köln;50.974029;6.956898;;0;0;0;0;0
+28205;Volksparkstadion / Uwe-Seeler-Allee;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.5874741;9.9038208;;0;0;0;0;0
+50717;Neven-Du Mont-Str. / Breite Str.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93905;6.95051;;0;0;1;0;0
+50724;Gürzenichstr. / Kleine Sandkaul;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93619;6.95863;;0;0;1;0;0
+10700;Jelbi Charité-Campus Virchow-Klinikum / Forum;ACTIVE;Wedding;CallABike;Berlin;52.54131004;13.34031;;1;0;0;0;0
+10926;Jelbi Eisenbahnstraße / Wrangelstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50227;13.43242;;1;0;0;0;0
+10979;Jelbi Lachmannstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49184;13.4209;;1;0;1;0;0
+10462;Jelbi Wilhelmstraße / Zimmerstraße;ACTIVE;Mitte;CallABike;Berlin;52.50704;13.38585;;1;0;1;0;0
+10260;Jelbi S Landsberger Allee / Otto-Ostrowski-Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.52737;13.45351;;1;1;0;0;0
+50520;Everhardstr. / Subbelrather Str.;ACTIVE;Neuehrenfeld;CallABike;Köln;50.949874;6.928891;;0;0;0;0;0
+11011;Mussehlstraße / Bayernring;ACTIVE;Tempelhof;CallABike;Berlin;52.48319;13.379973;;0;0;0;0;0
+12011;Jelbi S Ostkreuz / Sonntagstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5045;13.46771;;1;1;0;1;1
+10925;Jelbi Besselpark;ACTIVE;Kreuzberg;CallABike;Berlin;52.50405;13.39102;;1;0;1;0;0
+10701;Jelbi Charité-Campus Virchow-Klinikum / Südstraße;ACTIVE;Wedding;CallABike;Berlin;52.54092;13.345;;1;0;0;0;0
+28203;S Bahrenfeld / Friedensallee;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.5601749;9.90909;;0;1;0;0;0
+10980;U Mehringdamm / Rathaus Kreuzberg;ACTIVE;Kreuzberg;CallABike;Berlin;52.49366;13.38564;;0;0;1;0;0
+10703;Gärtnerstraße / Simplonstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.508192;13.459537;;0;0;0;0;0
+10629;Modersohnstraße / Revaler Straße;INACTIVE;Friedrichshain;CallABike;Berlin;52.5064199;13.4589386;;0;0;0;0;0
+50214;Lohsestr. (Stadtbahn) / Neusser Str.;ACTIVE;Nippes;CallABike;Köln;50.958559;6.955318;;0;0;1;0;0
+50700;Altenberger Straße / Raiffeiseneck;ACTIVE;Altstadt-Nord;CallABike;Köln;50.944526;6.958938;;0;1;1;1;1
+10410;Jelbi S+U Hauptbahnhof / Europaplatz Ost;INACTIVE;Moabit;CallABike;Berlin;52.52611;13.36949;;1;1;1;1;1
+51102;Äußere Kanalstraße / Feltenstraße;ACTIVE;Ossendorf;CallABike;Köln;50.96072;6.90733;;1;0;0;0;0
+23506;Kurt-Schumacher-Allee / Nagelsweg;ACTIVE;St. Georg;SRHH;Hamburg;53.5517;10.016;;0;0;0;0;0
+51242;Otto-Fischer-Straße / Bahnhof Süd;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92666;6.93727;;0;0;0;0;1
+10261;Jelbi Gendarmenmarkt / Jägerstraße;INACTIVE;Mitte;CallABike;Berlin;52.51416;13.39348;;1;0;0;0;0
+50738;Hansaring / Lübecker Straße;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94963;6.95363;;0;1;0;0;0
+50765;Liverpooler Platz / Pariser Platz;PREPARED;Chorweiler;CallABike;Köln;51.02163;6.89855;;1;0;0;0;0
+51513;Antongasse / Kronengasse;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93583;6.95225;;0;0;0;0;0
+51147;Am Bahnhof / Kemenatenweg;PREPARED;Libur;CallABike;Köln;50.85916;7.07927;;1;1;0;0;0
+51146;Bahnhof Porz-Wahn / Am Bahnhof;PREPARED;Libur;CallABike;Köln;50.85772;7.07997;;1;1;0;0;0
+5040999;x;INACTIVE;Mülheim;CallABike;Köln;50.96157;7.0035;;;;;;
+5040333;x;INACTIVE;Mülheim;CallABike;Köln;50.97292;7.00267;;;;;;
+5040666;x;INACTIVE;Mülheim;CallABike;Köln;50.96751;7.00318;;;;;;
+11001;Jelbi S+U Tempelhof / Manfred-von-Richthofen-Straße;ACTIVE;Tempelhof;CallABike;Berlin;52.47169;13.38595;; Jelbi; U-Bhf; RegionalBhf; FernBhf; ICE-Bhf
+10478;Jelbi S Tiergarten / Wegelystraße;ACTIVE;Tiergarten;CallABike;Berlin;52.51438;13.33563;;1;1;0;0;0
+50521;S Ehrenfeld / Schönsteinstr.;ACTIVE;Neuehrenfeld;CallABike;Köln;50.951655;6.91557;;0;1;0;1;0
+27101;Reeseberg / Anzengruberstraße;ACTIVE;Wilstorf;SRHH;Hamburg;53.4489336;9.9904343;;0;0;0;0;0
+28701;Bahrenfelder Straße / Völckersstraße;ACTIVE;Ottensen;SRHH;Hamburg;53.5569855;9.9280143;;0;0;0;0;0
+10479;Jelbi Am Park / Lennéstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.51144;13.37372;;1;0;0;0;0
+10982;Jelbi Marie-Elisabeth-Lüders-Haus;ACTIVE;Mitte;CallABike;Berlin;52.520835914169645;13.377481572154679;;1;0;0;0;0
+11013;Jelbi Tempelhofer Damm / Peter-Strasser-Weg;ACTIVE;Tempelhof;CallABike;Berlin;52.47642;13.38605;;1;0;0;0;0
+50718;Ludwigstr. / Brückenstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.938861;6.955194;;0;0;0;0;0
+50736;Mobilstation Richartzstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93986385846334;6.955297887325287;Angelegt 09.04.2025;0;0;0;0;0
+10708;Jelbi Holteistraße / Boxhagenerstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50947;13.46544;;1;0;0;0;0
+50203;Josefine-Clouth-Str. / Seekabelstr.;ACTIVE;Nippes;CallABike;Köln;50.963447;6.962547;;0;0;0;0;0
+10364;Jelbi S+U Zoologischer Garten / Hertzallee;ACTIVE;Charlottenburg;CallABike;Berlin;52.50885;13.33432;;1;1;1;1;1
+10968;Jelbi Dresdner Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50105542;13.41698491;;1;0;1;0;0
+10698;Jelbi Kronprinzenbrücke;ACTIVE;Mitte;CallABike;Berlin;52.52241;13.37653;;1;0;0;0;0
+10973;Jelbi Adalbertstraße / Naunynstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50209411;13.4199586;;1;0;0;0;0
+10944;Jelbi Fichtestraße / Körtestraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49138;13.4129;;1;0;0;0;0
+10943;Jelbi Freiligrathstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49095;13.41039;;1;0;0;0;0
+28702;Bleickenallee / Kinderkrankenhaus Altona;ACTIVE;Ottensen;SRHH;Hamburg;53.5513321;9.9130271;;0;0;0;0;0
+10216;S+U Schönhauser Allee;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.549253;13.416962;;0;1;1;0;0
+10958;Jelbi Graefestraße / Urbanstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49121;13.41628;;1;0;0;0;0
+10831;Pallasstraße / Potsdamer Straße;INACTIVE;Schöneberg;CallABike;Berlin;52.49448;13.35954;;;;;;
+10843;Jelbi Eisenacher Straße / Kleiststraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49994;13.34951;;1;0;1;0;0
+10677;Jelbi Mittelstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.518016;13.389009;;1;0;0;0;0
+10675;Jelbi Bundeswehrkrankenhaus;ACTIVE;Mitte;CallABike;Berlin;52.53482;13.36971;;1;0;0;0;0
+26809;Mobility Hub Hamburg-Harburg / Hannoversche Str.;ACTIVE;Harburg;SRHH;Hamburg;53.456305;9.98988;;0;1;0;1;1
+10243;Jelbi Rosa-Luxemburg-Straße / Hirtenstraße;ACTIVE;Mitte;CallABike;Berlin;52.52575;13.41087;;1;0;0;0;0
+10960;Jelbi Huxleys Neue Welt;ACTIVE;Kreuzberg;CallABike;Berlin;52.48687;13.42231;;1;0;1;0;0
+12006;S-Bahnhof Strausberg Nord;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.59101;13.90907;;;;;;
+10659;Jelbi Rummelsburger Platz;ACTIVE;Friedrichshain;CallABike;Berlin;52.50704614;13.43727044;;1;1;0;1;1
+10839;Jelbi Frobenstraße / Bülowstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49857;13.35966;;1;0;1;0;0
+10620;Jelbi Grünberger Straße / Warschauer Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51227613;13.45343054;;1;0;0;0;0
+25100;(offline) S Billwerder-Moorfleet / Alter Landweg;INACTIVE;Billwerder;SRHH;Hamburg;53.51642;10.0964;;;;;;
+10242;Jelbi Karl-Liebknecht-Straße / Hirtenstraße;ACTIVE;Mitte;CallABike;Berlin;52.52494;13.41352;;1;0;0;0;0
+10448;Jelbi Zimmerstraße;ACTIVE;Mitte;CallABike;Berlin;52.50751;13.38775;;1;0;1;0;0
+10663;Jelbi S+U Warschauer Straße / Tamara-Danz-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50547117;13.4473307;;1;1;0;0;0
+10104;Jelbi Linienstraße / Rückerstraße;ACTIVE;Mitte;CallABike;Berlin;52.52842;13.40768;;1;0;1;0;0
+10431;Jelbi Mendelssohn-Bartholdy-Park;ACTIVE;Tiergarten;CallABike;Berlin;52.5028;13.37387;;1;0;1;0;0
+10668;Jelbi Libauer Straße / Kopernikusstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50996023;13.45515566;;1;0;0;0;0
+10447;Jelbi Niederkirchnerstraße;ACTIVE;Mitte;CallABike;Berlin;52.50716;13.38211;;1;1;0;0;0
+10442;Jelbi S+U Hauptbahnhof / Heidestraße;ACTIVE;Moabit;CallABike;Berlin;52.52715;13.37076;;1;1;1;1;1
+10512;Jelbi Charité-Campus Mitte;ACTIVE;Mitte;CallABike;Berlin;52.52776;13.37664;;1;0;0;0;0
+10626;Jelbi Libauer Straße / Revaler Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50844984;13.45293536;;1;1;0;0;0
+10444;Jelbi S+U Hauptbahnhof / Ella-Trebe-Straße;ACTIVE;Moabit;CallABike;Berlin;52.52395;13.36829;;1;1;1;1;1
+10412;Jelbi Platz des 18. März / Simsonweg;ACTIVE;Tiergarten;CallABike;Berlin;52.51627;13.3756;;1;0;0;0;0
+10940;Jelbi U Südstern;ACTIVE;Kreuzberg;CallABike;Berlin;52.48936;13.40747;;1;0;1;0;0
+10457;Krausenstraße / Axel-Springer-Straße;ACTIVE;Mitte;CallABike;Berlin;52.51002872;13.40025678;;0;0;0;0;0
+23902;U Mümmelmannsberg / Kandinskyallee;ACTIVE;Billstedt;SRHH;Hamburg;53.52839;10.15012;;0;0;1;0;0
+10661;Jelbi Mühlenstraße / Mildred-Harnack-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50481764;13.4402832;;1;0;0;0;0
+10241;Jelbi U Alexanderplatz / Bernhard-Weiß-Straße;ACTIVE;Mitte;CallABike;Berlin;52.52255;13.41596;;1;0;1;0;0
+10571;Jelbi Kronenstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.51121;13.39016;;1;0;1;0;0
+10106;Hussitenstraße / Scheringstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54202;13.3827;;0;0;0;0;0
+20817;Baumkamp / Ohlsdorfer Straße;PREPARED;Winterhude;SRHH;Hamburg;53.59928;10.00573;;0;0;0;0;0
+10115;Gerichtstraße / Adolfstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54492;13.36557;;0;0;0;0;0
+10533;Jelbi Am Lustgarten / Schlossplatz;ACTIVE;Mitte;CallABike;Berlin;52.51852;13.40071;;1;0;1;0;0
+10359;Mommsenstraße / Wielandstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5030933;13.3152767;;0;0;0;0;0
+10673;Martin-Luther-Straße / Grunewaldstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.48912;13.34425;;0;0;1;0;0
+10691;Seestraße / Nordufer;ACTIVE;Wedding;CallABike;Berlin;52.54145;13.33418;;0;0;0;0;0
+10694;Heidestraße / Clara-Mleinek-Straße;ACTIVE;Mitte;CallABike;Berlin;52.5343495;13.3641499;;0;0;0;0;0
+10695;Annemarie-Renger-Straße / Am Hamburger Bhf.;ACTIVE;Mitte;CallABike;Berlin;52.5312567;13.3694131;;0;0;0;0;0
+10696;Stargarder Straße / Dunckerstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.544603;13.4223949;;0;1;0;0;0
+10697;Cantianstraße / Topsstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.54303;13.41164;;0;0;1;0;0
+11007;Bäumerplan / Werner-Voß-Damm;ACTIVE;Tempelhof;CallABike;Berlin;52.47606;13.37523;;0;0;0;0;0
+12222;Stallschreiberstraße / Alexandrinenstraße;ACTIVE;Mitte;CallABike;Berlin;52.506144;13.408134;;0;0;0;0;0
+10816;Olivaer Platz;ACTIVE;Wilmersdorf;CallABike;Berlin;52.4997121;13.3131848;;0;0;0;0;0
+10813;Ludwigkirchplatz / Pfalzburger Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.4977499;13.3228809;;0;0;0;0;0
+10847;Güntzelstraße / Bamberger Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.49051;13.33675;;0;0;0;0;0
+12034;Karl-Marx-Str. / Herrnhuter Weg;ACTIVE;Neukölln;CallABike;Berlin;52.47574;13.43974;;0;0;1;0;0
+50823;Siegburger Str. / Im Hasental (Drehbrücke Stadtbahn);ACTIVE;Deutz;CallABike;Köln;50.92865529661246;6.975079849362373;;0;0;0;0;0
+29203;AKN Schnelsen / Pinneberger Straße;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.6333162;9.906502;;0;1;0;0;0
+12037;Jelbi U Boddinstraße / Selchower Straße;PREPARED;Neukölln;CallABike;Berlin;52.47911;13.42517;;1;0;1;0;0
+10625;Straße der Pariser Kommune / Karl-Marx-Allee;ACTIVE;Friedrichshain;CallABike;Berlin;52.51677854284163;13.44089163032704;;0;0;0;0;0
+10464;U Kurfürstenstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.4999;13.362233;;0;0;1;0;0
+51419;Zülpicher Wall / Lindenstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.93153;6.93173;;0;0;0;0;0
+10855;S+U Heidelberger Platz / Mecklenburgische Straße;ACTIVE;Wilmersdorf;CallABike;Berlin;52.48047;13.31232;;0;1;1;0;0
+10213;Choriner Straße / Schwedter Straße;ACTIVE;Mitte;CallABike;Berlin;52.5342411;13.4081751;;0;0;0;0;0
+20901;U Habichtstraße / Steilshooper Straße;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.593726;10.0506397;;0;0;1;0;0
+21300;U Uhlandstraße / Eilenau;ACTIVE;Hohenfelde;SRHH;Hamburg;53.5649733;10.0267591;;0;0;1;0;0
+10619;Marchlewskistraße / Wedekindstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5129106;13.4456295;;0;0;0;0;0
+20100;Hugo-Kirchberg-Straße / Tesa;ACTIVE;Langenhorn;SRHH;Hamburg;53.6542858;9.9852741;;0;0;0;0;0
+20200;Hamburg Airport / Terminal 1;ACTIVE;Fuhlsbüttel;SRHH;Hamburg;53.6343571;10.0060719;;0;1;0;0;0
+10438;Neue Nationalgalerie / Potsdamer Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.50667;13.36832;;0;0;0;0;0
+20500;Röntgenstraße / Philips;ACTIVE;Fuhlsbüttel;SRHH;Hamburg;53.6234817;10.0121461;;0;0;0;0;0
+20600;Süderfeldstraße / Universitätsklinikum Eppendorf;ACTIVE;Eppendorf;SRHH;Hamburg;53.5940746;9.973634;;0;0;0;0;0
+20700;Löwenstraße / Eppendorfer Weg;ACTIVE;Hoheluft-Ost;SRHH;Hamburg;53.5837607;9.9780502;;0;0;0;0;0
+20800;U Alsterdorf / Otto-Wels-Straße;ACTIVE;Winterhude;SRHH;Hamburg;53.6062121;10.0121773;;0;0;1;0;0
+20602;Martinistraße / Haupteingang Klinikum;ACTIVE;Eppendorf;SRHH;Hamburg;53.5890672;9.9760396;;0;0;0;0;0
+21002;Eduard-Rhein-Ufer / Schwanenwik;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.567766;10.016158;;0;0;0;0;0
+20801;U Sengelmannstraße / Djakartaweg;ACTIVE;Winterhude;SRHH;Hamburg;53.6092522;10.0229434;;0;0;1;0;0
+10631;Jelbi S+U Warschauer Straße / Rudolfstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5051369;13.4499268;;1;1;1;0;0
+22400;Herthastraße / Bramfelder Chaussee;ACTIVE;Bramfeld;SRHH;Hamburg;53.6118763;10.0757963;;0;0;0;0;0
+10830;Apostelkirche / Kurfürstenstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.50084;13.35853;;0;0;0;0;0
+20811;Jarrestraße / Rambatzweg;ACTIVE;Winterhude;SRHH;Hamburg;53.5840184;10.0211409;;0;0;0;0;0
+25801;Göhlbachtal / Berufliche Schule Harburg;ACTIVE;Eißendorf;SRHH;Hamburg;53.454541;9.965422;;0;0;0;0;0
+20902;Fuhlsbüttler Straße / Hellbrookstraße;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.5916627;10.0439571;;0;0;0;0;0
+25202;Binnenfeldredder / Habermannstraße;ACTIVE;Lohbrügge;SRHH;Hamburg;53.5041055;10.2110034;;0;0;0;0;0
+22700;U Wandsbek-Gartenstadt / Ostpreußenplatz;ACTIVE;Wandsbek;SRHH;Hamburg;53.5919389;10.0751261;;0;0;1;0;0
+20903;S+U Barmbek / Wiesendamm;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.5871014;10.0432255;;0;1;1;0;0
+21801;Tonndorfer Hauptstraße / Sonnenweg;ACTIVE;Tonndorf;SRHH;Hamburg;53.5864607;10.1250098;;0;0;0;1;0
+21000;Hofweg / Am Langenzug;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.5777689;10.014145;;0;0;0;0;0
+21004;Mundsburger Brücke / Papenhuder Straße;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.5659546;10.0192013;;0;0;0;0;0
+20905;Lämmersieth / Wachtelstraße;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.5868586;10.0569306;;0;0;0;0;0
+21100;Schleidenstraße / Osterbekstraße;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5840775;10.0334305;;0;0;0;0;0
+21101;Weidestraße / Johannes-Prassek-Park;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5808604;10.0258301;;0;0;0;0;0
+25704;Billwerder Billdeich / TSG Sportforum;ACTIVE;Bergedorf;SRHH;Hamburg;53.49638;10.18305;;0;0;0;0;0
+29900;Bogenstraße / Grindelallee;ACTIVE;Rotherbaum;SRHH;Hamburg;53.571215;9.9777525;;0;0;0;0;0
+10114;Adolfstraße / Plantagenstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54639;13.36708;;0;0;0;0;0
+10417;Paulstraße / Melanchthonstraße;ACTIVE;Moabit;CallABike;Berlin;52.5209801;13.355636;;0;0;0;0;0
+26400;Fischbeker Heidbrook / Quartiersmitte;ACTIVE;Neugraben-Fischbek;SRHH;Hamburg;53.46503;9.81492;;0;0;0;0;0
+21103;U Dehnhaide / Barmbeker Markt;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5801019;10.0415431;;0;0;1;0;0
+29807;Heilwigstraße / St. Benedictstraße;ACTIVE;Harvestehude;SRHH;Hamburg;53.5828377;9.9938065;;0;0;0;0;0
+21104;Bartholomäusstraße / Beim Alten Schützenhof;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5757961;10.0292368;;0;0;0;0;0
+21105;U Hamburger Straße / Wagnerstraße;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.574664;10.0371316;;0;0;1;0;0
+21600;Wohldorfer Damm / Bergstedter Markt;ACTIVE;Bergstedt;SRHH;Hamburg;53.67133;10.12406;;0;0;0;0;0
+24600;Hermann-Blohm-Straße / Am Elbtunnel;ACTIVE;Steinwerder;SRHH;Hamburg;53.54137;9.96672;;0;0;0;0;0
+21200;U Alter Teichweg / Nordschleswiger Straße;ACTIVE;Dulsberg;SRHH;Hamburg;53.5855048;10.0654363;;0;0;1;0;0
+10642;Travestraße / Traveplatz;ACTIVE;Friedrichshain;CallABike;Berlin;52.51103;13.47117;;0;0;0;0;0
+29908;Rothenbaumchaussee / Binderstraße;ACTIVE;Rotherbaum;SRHH;Hamburg;53.568162;9.988539;;0;0;0;0;0
+21201;S Friedrichsberg / Krausestraße;ACTIVE;Dulsberg;SRHH;Hamburg;53.5761931;10.0581165;;0;1;0;0;0
+25503;Adolf-Köster-Damm / Felix-Jud-Ring;ACTIVE;Neuallermöhe / Allermöhe;SRHH;Hamburg;53.485378;10.146805;;0;0;0;0;0
+20105;Jütlandring / Asklepios Klinik Nord-Ochsenzoll;ACTIVE;Langenhorn;SRHH;Hamburg;53.67278;10.00387;;0;0;0;0;0
+21901;Alphonsstraße / Asklepios Klinik Wandsbek;ACTIVE;Marienthal;SRHH;Hamburg;53.56986;10.09051;;0;0;0;0;0
+11302;U Magdalenenstraße / Ruschestraße;ACTIVE;Lichtenberg;CallABike;Berlin;52.512779;13.48529;;0;0;1;0;0
+27800;S Rissen / Gudrunstraße;ACTIVE;Rissen / Sülldorf;SRHH;Hamburg;53.5823;9.7585;;0;1;0;0;0
+12022;Jelbi Sommerbad Neukölln;ACTIVE;Neukölln;CallABike;Berlin;52.48029;13.41693;;1;0;0;0;0
+28102;S Hochkamp / Reichskanzlerstraße;ACTIVE;Osdorf;SRHH;Hamburg;53.56138;9.84306;;0;1;0;0;0
+21301;U Wartenau / Lübecker Straße;ACTIVE;Hohenfelde;SRHH;Hamburg;53.5636;10.0341;;0;0;1;0;0
+23800;U Horner Rennbahn / Rennbahnstraße;ACTIVE;Horn;SRHH;Hamburg;53.553405;10.083929;;0;0;1;0;0
+22500;U Farmsen / Rahlstedter Weg;ACTIVE;Farmsen-Berne;SRHH;Hamburg;53.606246;10.12021;;0;0;1;0;0
+22702;Friedrich-Ebert-Damm / Helbingtwiete;ACTIVE;Wandsbek;SRHH;Hamburg;53.5882091;10.0959102;;0;0;0;0;0
+21303;Lübecker Straße / Marienkrankenhaus;ACTIVE;Hohenfelde;SRHH;Hamburg;53.5597908;10.0285559;;0;0;1;0;0
+21302;Alsterschwimmhalle / Ifflandstraße;ACTIVE;Hohenfelde;SRHH;Hamburg;53.5614969;10.0222969;;0;0;0;0;0
+21304;S Landwehr / Ramazan-Avci-Platz;ACTIVE;Hohenfelde;SRHH;Hamburg;53.5610456;10.0371155;;0;1;0;0;0
+22502;Friedrich-Ebert-Damm / Charlie-Mills-Straße;ACTIVE;Farmsen-Berne;SRHH;Hamburg;53.5914569;10.1068144;;0;0;0;0;0
+22901;S+U Wandsbeker Chaussee / Börnestraße;ACTIVE;Eilbek;SRHH;Hamburg;53.570463;10.0596839;;0;1;1;0;0
+22903;S Hasselbrook / Papenstraße;ACTIVE;Eilbek;SRHH;Hamburg;53.5648236;10.0546155;;0;1;0;1;0
+23502;Hauptbahnhof / Glockengießerwall;ACTIVE;St. Georg;SRHH;Hamburg;53.5536651;10.0047117;;0;1;1;1;1
+10917;Lausitzer Platz / Eisenbahnstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.5008438;13.4304316;;0;0;0;0;0
+29000;Chemnitzstraße / Max-Brauer-Allee;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.55529;9.9430105;;0;0;0;0;0
+25700;S Nettelnburg / Friedrich-Frank-Bogen;ACTIVE;Bergedorf;SRHH;Hamburg;53.4884373;10.1822656;;0;1;0;0;0
+20802;U Lattenkamp / Bebelallee;ACTIVE;Winterhude;SRHH;Hamburg;53.5996475;9.9942534;;0;0;1;0;0
+20601;Kümmellstraße / Robert-Koch-Straße;ACTIVE;Eppendorf;SRHH;Hamburg;53.5902653;9.9867687;;0;0;0;0;0
+22703;U Wandsbek Markt / Wandsbeker Marktstraße;ACTIVE;Wandsbek;SRHH;Hamburg;53.5724591;10.0689898;;0;0;1;0;0
+23307;Axel-Springer-Platz/Wexstraße;ACTIVE;Neustadt;SRHH;Hamburg;53.5520645;9.9861736;;0;0;0;0;0
+23310;S Stadthausbrücke / Neuer Wall;ACTIVE;Neustadt;SRHH;Hamburg;53.5497248;9.9865907;;0;1;0;0;0
+23200;Bahnhof Dammtor / Dag-Hammarskjöld-Platz;ACTIVE;Rotherbaum;SRHH;Hamburg;53.56;9.98993;;0;1;1;1;1
+23507;S+U Berliner Tor / Beim Strohhause;ACTIVE;St. Georg;SRHH;Hamburg;53.5533;10.0246;;0;1;1;0;0
+29500;Siemersplatz / Kollaustraße;ACTIVE;Lokstedt;SRHH;Hamburg;53.6001145;9.9639673;;0;0;0;0;0
+10644;Jelbi Gabriel-Max-Straße / Wühlischstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50963847;13.45800138;;1;0;0;0;0
+29907;Bahnhof Dammtor / Theodor-Heuss-Platz;ACTIVE;Rotherbaum;SRHH;Hamburg;53.5615285;9.9902975;;0;1;0;1;1
+24102;S Hammerbrook / Sachsenfeld;ACTIVE;Hammerbrook;SRHH;Hamburg;53.5462129;10.0240296;;0;1;0;0;0
+23312;S+U Landungsbrücken / Johannisbollwerk;ACTIVE;Neustadt;SRHH;Hamburg;53.5452401;9.9735052;;0;1;1;0;0
+23305;Jungfernstieg / Neuer Jungfernstieg;ACTIVE;Neustadt;SRHH;Hamburg;53.555075;9.991227;;0;0;0;0;0
+50727;Große Sandkaul / Gürzenichstraße;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93637;6.95698;;0;0;1;0;0
+24201;Rothenburgsorter Marktplatz / Lindleystraße;ACTIVE;Rothenburgsort;SRHH;Hamburg;53.5342989;10.0390903;;0;0;0;0;0
+11501;U Tierpark / Sewanstraße;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.4966;13.52375;;0;0;1;0;0
+24901;Groß-Sand / Wilhelmsburger Krankenhaus;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.5039209;9.98561;;0;0;0;0;0
+25200;Lohbrügger Markt / Ludwig-Rosenberg-Ring;ACTIVE;Lohbrügge;SRHH;Hamburg;53.494675;10.206894;;0;0;0;0;0
+26800;Kanalplatz / Harburger Schlossstraße;CLOSED;Harburg;SRHH;Hamburg;53.4665;9.984148;;;;;;
+26805;Herbert-Wehner-Platz / Großer Schippsee;ACTIVE;Harburg;SRHH;Hamburg;53.4604544;9.983371;;0;1;0;0;0
+26806;Bahnhof Harburg / Moorstraße;ACTIVE;Harburg;SRHH;Hamburg;53.457259;9.9880009;;0;1;0;0;0
+29005;Van-der-Smissen-Straße / Große Elbstraße;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.543879;9.942521;;0;0;0;0;0
+29503;Grandweg / Veilchenweg;ACTIVE;Lokstedt;SRHH;Hamburg;53.5893176;9.9645098;;0;0;0;0;0
+29200;U Niendorf-Nord / Nordalbingerweg;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.6408807;9.9501016;;0;0;1;0;0
+29604;Goebenstraße / Eppendorfer Weg;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5775738;9.9632555;;0;0;0;0;0
+23410;U Meßberg / Willy-Brandt-Straße;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5478376;9.9987475;;0;0;1;0;0
+23313;U Baumwall / Elbphilharmonie;ACTIVE;Neustadt;SRHH;Hamburg;53.544236;9.9813953;;0;0;1;0;0
+10912;U Möckernbrücke / Hallesches Ufer;ACTIVE;Kreuzberg;CallABike;Berlin;52.49936;13.3825224;;0;0;1;0;0
+23505;Steindamm / Stralsunder Straße;ACTIVE;St. Georg;SRHH;Hamburg;53.5542298;10.0133578;;0;0;0;0;0
+23402;Kurze Mühren / Spitalerstraße;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5525446;10.0039714;;0;1;1;1;1
+23503;Hauptbahnhof / Heidi-Kabel-Platz;ACTIVE;St. Georg;SRHH;Hamburg;53.554045;10.007809;;0;1;1;1;1
+23704;U Hammer Kirche / Hammer Park;ACTIVE;Hamm;SRHH;Hamburg;53.5563054;10.0557904;;0;0;1;0;0
+24000;Auf dem Sande / Kehrwieder / Miniatur Wunderland;ACTIVE;Hafencity;SRHH;Hamburg;53.543731;9.98971;;0;0;0;0;0
+10667;Jelbi Friedhof Columbiadamm;ACTIVE;Neukölln;CallABike;Berlin;52.48242;13.40702;;1;0;0;0;0
+10911;Jelbi U Gleisdreieck;ACTIVE;Kreuzberg;CallABike;Berlin;52.5008;13.37388;;1;0;1;0;0
+22704;U Wandsbek Markt / Schlossgarten;ACTIVE;Wandsbek;SRHH;Hamburg;53.5717267;10.0684343;;0;0;1;0;0
+28902;Neuer Pferdemarkt / Beim Grünen Jäger;ACTIVE;Sternschanze;SRHH;Hamburg;53.5589207;9.9638882;;0;0;0;0;0
+29001;Holstenstraße / Thadenstraße;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.555875;9.9509314;;0;0;0;0;0
+29400;S Stellingen / Randstraße;ACTIVE;Stellingen;SRHH;Hamburg;53.5902068;9.9193001;;0;1;0;0;0
+29501;U Hagenbecks Tierpark / Koppelstraße;ACTIVE;Lokstedt;SRHH;Hamburg;53.5935754;9.9433572;;0;0;1;0;0
+29603;Heußweg / Wiesenstraße;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5775772;9.9529266;;0;0;0;0;0
+28200;Notkestraße / DESY Hörsaal;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.574966;9.8790264;;0;0;0;0;0
+10501;Arkonaplatz / Wollinerstraße;ACTIVE;Mitte;CallABike;Berlin;52.53746;13.40328;;0;0;0;0;0
+28202;Bahrenfelder Chaussee / Von-Sauer-Straße;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.5660868;9.9107673;;0;0;0;0;0
+28500;Elbchaussee/Teufelsbrück;ACTIVE;Nienstedten;SRHH;Hamburg;53.5475418;9.8614191;;0;0;0;0;0
+28705;Große Rainstraße/Ottenser Hauptstraße;ACTIVE;Ottensen;SRHH;Hamburg;53.552293;9.9304296;;0;0;0;0;0
+28708;Ottenser Marktplatz / Platz der Republik;ACTIVE;Ottensen;SRHH;Hamburg;53.5477986;9.9345253;;0;0;0;0;0
+28900;S+U Sternschanze / Dänenweg;ACTIVE;Sternschanze;SRHH;Hamburg;53.564464;9.9687688;;0;1;1;0;0
+29804;Innocentiapark / Oberstraße;ACTIVE;Harvestehude;SRHH;Hamburg;53.5774806;9.9817279;;0;0;0;0;0
+29805;Grindelberg / Bezirksamt Eimsbüttel;ACTIVE;Harvestehude;SRHH;Hamburg;53.5754217;9.9778997;;0;0;0;0;0
+29003;S Königstraße / Struenseestraße;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.5471;9.94241;;0;1;0;0;0
+24803;Hovestraße / Aurubis;ACTIVE;Veddel;SRHH;Hamburg;53.5224314;10.0315502;;0;0;0;0;0
+23302;U Gänsemarkt / Caffamacherreihe;ACTIVE;Neustadt;SRHH;Hamburg;53.55609;9.98434;;0;0;1;0;0
+24011;Versmannstraße / Gerda-Gmelin Platz;ACTIVE;Hafencity;SRHH;Hamburg;53.5399814;10.0135358;;0;0;0;0;0
+22404;Fabriciusstraße / Buschrosenweg;ACTIVE;Bramfeld;SRHH;Hamburg;53.6014984;10.0626843;;0;0;0;0;0
+23900;Billstedter Platz / Öjendorfer Weg;ACTIVE;Billstedt;SRHH;Hamburg;53.540096;10.106106;;0;0;1;0;0
+23401;Kleine Rosenstraße / Gerhart-Hauptmann-Platz;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5516329;9.9983944;;0;0;0;0;0
+23408;Domstraße / Willy-Brandt-Straße;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5476077;9.9941763;;0;0;0;0;0
+24202;S Tiefstack / Ausschläger Allee;ACTIVE;Rothenburgsort;SRHH;Hamburg;53.5306;10.06528;;0;1;0;0;0
+23701;Sievekingsallee / Sievekingdamm;ACTIVE;Hamm;SRHH;Hamburg;53.5608226;10.0525372;;0;0;0;0;0
+10336;U Kurfürstendamm / Joachimsthaler Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5035057;13.3306405;;0;0;1;0;0
+29505;U Hagendeel / Hinter der Lieth;ACTIVE;Lokstedt;SRHH;Hamburg;53.6035016;9.9449732;;0;0;1;0;0
+29905;Harvestehuder Weg / Alte Rabenstraße;ACTIVE;Rotherbaum;SRHH;Hamburg;53.567397;10.0010502;;0;0;0;0;0
+29802;U Hoheluftbrücke / Kaiser-Friedrich-Ufer;ACTIVE;Harvestehude;SRHH;Hamburg;53.5781186;9.975999;;0;0;1;0;0
+13301;Mellenseestraße / Dolgenseestraße;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.493788;13.508565;;0;0;0;0;0
+21109;Bramfelder Straße / Pfenningsbusch;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5827133;10.0465113;;0;0;0;0;0
+20501;S+U Ohlsdorf / Alsterdorfer Straße;ACTIVE;Ohlsdorf;SRHH;Hamburg;53.6207542;10.0325302;;0;1;1;0;0
+20400;Alsterdorfer Markt / Evangelische Stiftung;ACTIVE;Alsterdorf;SRHH;Hamburg;53.6122251;10.023695;;0;0;0;0;0
+27001;Fähranleger Finkenwerder/ Butendeichsweg;ACTIVE;Finkenwerder;SRHH;Hamburg;53.5362;9.87775;;0;0;0;0;0
+27901;Borsteler Chaussee / Köppenstraße;ACTIVE;Alsterdorf;SRHH;Hamburg;53.6075027;9.9786862;;0;0;0;0;0
+24012;Amerigo-Vespucci-Platz / Baakenwerder Straße;ACTIVE;Hafencity;SRHH;Hamburg;53.5365884;10.0223117;;0;0;0;0;0
+25204;Lohbrügger Landstraße / BG Klinikum;ACTIVE;Lohbrügge;SRHH;Hamburg;53.50789;10.18008;;0;0;0;0;0
+25703;Glindersweg / Bethesda-Krankenhaus;ACTIVE;Bergedorf;SRHH;Hamburg;53.4865296;10.2344349;;0;0;0;0;0
+29204;U Schippelsweg / Paul-Sorge-Straße;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.6345523;9.9525964;;0;0;1;0;0
+20815;(offline) S Rübenkamp / Weg bei den Gärten;INACTIVE;Barmbek-Nord;SRHH;Hamburg;53.60478;10.03263;;0;1;0;0;0
+20103;U Langenhorn Nord / Foorthkamp;ACTIVE;Langenhorn;SRHH;Hamburg;53.6611939;10.0173298;;0;0;1;0;0
+10206;Mauerpark / Schwedter Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.54028;13.4048;;0;0;0;0;0
+24800;(offline) Am Elbtunnel / ITS Weltkongress;CLOSED;Steinwerder;SRHH;Hamburg;53.541254;9.96501;;;;;;
+29504;Troplowitzstraße / Beiersdorf  / NXP;ACTIVE;Lokstedt;SRHH;Hamburg;53.5826913;9.9569882;;0;0;0;0;0
+11419;Mobility Hub Südkreuz II / Suadicanistraße;INACTIVE;Schöneberg;CallABike;Berlin;52.47426;13.36557;;1;1;0;1;1
+10669;Jelbi Grünberger Höfe;ACTIVE;Friedrichshain;CallABike;Berlin;52.51191922;13.45557503;;1;0;0;0;0
+29401;Langenfelder Damm / Müggenkampstraße;ACTIVE;Stellingen;SRHH;Hamburg;53.5807951;9.9383736;;0;0;0;0;0
+10634;Jelbi Oberbaumbrücke;ACTIVE;Friedrichshain;CallABike;Berlin;52.50297532;13.44629967;;1;0;1;0;0
+10113;Uferstraße / Martin-Opitz Straße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.55075;13.37354;;0;0;0;0;0
+10353;Jelbi Messe / Halle 19;INACTIVE;Westend;CallABike;Berlin;52.50653;13.27579;;1;0;0;0;0
+51402;Moltkestr. (Stadtbahn) / Richard-Wagner-Str.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.93562;6.93166;;0;0;1;0;0
+51409;Eifeplatz (Stadtbahn) / Eifelstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92359;6.94413;;0;0;1;0;0
+10568;Jelbi Jägerstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.513902;13.389044;;1;0;1;0;0
+26701;Eißendorfer Pferdeweg / Asklepios-Klinik Harburg;ACTIVE;Heimfeld;SRHH;Hamburg;53.4596899;9.9511068;;0;0;0;0;0
+27500;Heegbarg / Alstertal-Einkaufszentrum;ACTIVE;Poppenbüttel;SRHH;Hamburg;53.65394;10.09221;;0;0;0;0;0
+29902;Allende-Platz / Grindelhof;ACTIVE;Rotherbaum;SRHH;Hamburg;53.5679095;9.9824051;;0;0;0;0;0
+20108;Langenhorner Chaussee / Oehleckerring;ACTIVE;Langenhorn;SRHH;Hamburg;53.66006;10.00315;;0;0;0;0;0
+25101;S Mittlerer Landweg / Am Gleisdreieck;ACTIVE;Billwerder;SRHH;Hamburg;53.49718;10.13173;Angelegt 03.03.2025;0;1;0;0;0
+21108;Von-Essen-Straße / Dehnhaide;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5783627;10.0459902;;0;0;0;0;0
+25802;Hainholzweg / Strucksbarg;ACTIVE;Harburg;SRHH;Hamburg;53.44985;9.93735;;0;0;0;0;0
+29403;S Langenfelde / Försterweg;ACTIVE;Stellingen;SRHH;Hamburg;53.5796379;9.9323118;;0;1;0;0;0
+28804;Mariannenruhplatz / Eva-Rühmkorf-Straße;ACTIVE;Altona-Nord;SRHH;Hamburg;53.5615339;9.939122;;0;0;0;0;0
+12015;ICE-Werk / Wallensteinstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.48951;13.51024;;0;0;0;0;0
+10239;Jelbi S+U Alexanderplatz / Dircksenstraße;ACTIVE;Mitte;CallABike;Berlin;52.52269;13.40935;;1;1;1;1;0
+22300;Schreyerring / Fehlinghöhe;ACTIVE;Steilshoop;SRHH;Hamburg;53.611895;10.058243;;0;0;0;0;0
+26404;Rehrstieg / Hausbrucher Str.;ACTIVE;Hausbruch;SRHH;Hamburg;53.480466;9.874502;Angelegt 03.03.2025;0;0;0;0;0
+26403;Im Fischbeker Heidbrook / Apfelbeerenring;ACTIVE;Neugraben-Fischbek;SRHH;Hamburg;53.46629;9.81063;;0;0;0;0;0
+29506;Behrmannplatz / Grelckstraße;ACTIVE;Lokstedt;SRHH;Hamburg;53.5994;9.95871;;0;0;0;0;0
+28809;S Diebsteich / Plöner Straße;ACTIVE;Altona-Nord;SRHH;Hamburg;53.56687;9.93474;;0;0;0;0;0
+12012;S Rummelsburg / Hauptstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.5009;13.47694;;0;1;0;0;0
+21005;Lerchenfeld / Uferstraße;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.5670185;10.0317688;;0;0;0;0;0
+12014;Betriebsbahnhof Rummelsburg / Saganer Straße;ACTIVE;Rummelsburg;CallABike;Berlin;52.492902;13.4940071;;0;0;0;0;0
+20109;U Kiwittsmoor / Fibiger Str.;ACTIVE;Langenhorn;SRHH;Hamburg;53.675043;10.016993;Angelegt 03.03.2025;0;0;1;0;0
+23706;Carl-Petersen-Straße / Stoeckhardtstraße;ACTIVE;Hamm;SRHH;Hamburg;53.5577;10.05033;Angelegt 21.03.2025;0;0;0;0;0
+20604;Tarpenbekstraße / Ernst-Thälmann-Platz;ACTIVE;Eppendorf;SRHH;Hamburg;53.59529;9.98439;;0;0;0;0;0
+22001;Gyula-Trebitsch-Platz / Kaskadenpark;ACTIVE;Jenfeld;SRHH;Hamburg;53.58128;10.13295;;0;0;0;0;0
+29207;Wendlohstraße / Braunlager Weg;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.62971;9.94093;;0;0;0;0;0
+23508;Danziger Straße / Rostocker Straße;ACTIVE;St. Georg;SRHH;Hamburg;53.55622;10.0144;;0;0;0;0;0
+29507;Hagenbeckstraße / Lenzweg;ACTIVE;Lokstedt;SRHH;Hamburg;53.58354;9.94786;;0;0;0;0;0
+27005;(offline) Fähranleger Finkenwerder;CLOSED;Alsterdorf;SRHH;Hamburg;53.53601;9.87821;;;;;;
+29402;AKN + S Eidelstedt / Reichsbahnstrtaße;ACTIVE;Stellingen;SRHH;Hamburg;53.59666;9.90608;;0;1;0;0;0
+26807;Maretstraße / Baererstraße;ACTIVE;Harburg;SRHH;Hamburg;53.4539632;9.9822123;;0;0;0;0;0
+27900;Borsteler Chaussee / Alphapark;ACTIVE;Groß Borstel;SRHH;Hamburg;53.605147;9.9830656;;0;0;0;0;0
+10688;U Schwartzkopffstraße;ACTIVE;Mitte;CallABike;Berlin;52.53567;13.37689;;0;0;1;0;0
+10685;Jelbi Marschallbrücke;INACTIVE;Mitte;CallABike;Berlin;52.519786;13.380496;;1;0;0;0;0
+10689;Sellerstraße / Müllerstraße;ACTIVE;Wedding;CallABike;Berlin;52.53963;13.37039;;0;0;1;0;0
+10832;U Spichernstraße / Bundesallee;ACTIVE;Wilmersdorf;CallABike;Berlin;52.49626;13.3313;;0;0;1;0;0
+10919;U Schlesisches Tor /  Oberbaumstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.5014054;13.4422208;;0;0;1;0;0
+10594;Jelbi Charlottenstraße / Rosmarinstraße;ACTIVE;Mitte;CallABike;Berlin;52.51617;13.39086;;1;0;1;0;0
+29909;Bundesstraße / Universität;ACTIVE;Rotherbaum;SRHH;Hamburg;53.56701;9.97721;;0;0;0;0;0
+24006;S+U Elbbrücken / Versmannstraße;ACTIVE;Hafencity;SRHH;Hamburg;53.5352671;10.0244635;;0;1;1;0;0
+51412;Vorgebirgstr. / Bonner Wall;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91881;6.94996;;0;0;0;0;0
+51420;Volksgartenstraße / Lutherkirche;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91991;6.95365;;0;0;0;0;0
+10579;Jelbi Wilhelmstraße / An der Kolonnade;ACTIVE;Mitte;CallABike;Berlin;52.51266;13.38268;;1;0;1;0;0
+10112;Uferstraße / BVG Hauptwerkstätten;INACTIVE;Gesundbrunnen;CallABike;Berlin;52.55229;13.3749;;;;;;
+51414;Bonner Wall (Stadtbahn) / Kyllstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91564;6.96127;;0;0;1;0;0
+11407;Münsterlandplatz / Weitlingstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.503665;13.494725;;0;0;0;0;0
+51204;Friedrich-Schmidt-Str. / Voigtelstr.;ACTIVE;Braunsfeld;CallABike;Köln;50.934598;6.894929;;0;0;0;0;0
+51509;Humboldtstr. / Huhnsgasse;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93126;6.94366;;0;0;0;0;0
+51510;Thieboldsgasse / Alexianerstr.;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93266;6.94726;;0;0;0;0;0
+11409;Studentenwerk / Aristotelessteig;ACTIVE;Karlshorst;CallABike;Berlin;52.49034;13.52122;;0;0;0;0;0
+11408;HTW Zentralbibliothek / Treskowallee;ACTIVE;Karlshorst;CallABike;Berlin;52.492131;13.526642;;0;0;0;0;0
+10211;Winsstraße / Jablonskistraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5364492;13.4277928;;0;0;0;0;0
+50723;Seidmacherinnengäßchen / Heumarkt;ACTIVE;Altstadt-Nord;CallABike;Köln;50.9375;6.95992;;0;0;1;0;0
+10214;Kollwitzstraße / Knaackstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5352631;13.4172892;;0;0;0;0;0
+10215;Olga-Benario-Prestes-Straße / Greifswalder Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.538124;13.435725;;0;0;0;0;0
+12023;Jelbi Herrfurthstraße;ACTIVE;Neukölln;CallABike;Berlin;52.47668;13.41884;;1;0;0;0;0
+23600;Eiffestraße / Normannenweg;ACTIVE;Borgfelde;SRHH;Hamburg;53.552055;10.0304716;;0;0;0;0;0
+55706;Lövenicher Weg / Wendelinstr.;INACTIVE;Müngersdorf;CallABike;Köln;50.93867;6.87668;;0;0;0;0;0
+10217;Am Wasserturm / Belforter Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5327228;13.4176514;;0;0;0;0;0
+22002;Barsbütteler Straße / Öjendorfer Damm;ACTIVE;Jenfeld;SRHH;Hamburg;53.5707997;10.1362771;;0;0;0;0;0
+10218;Greifswalder Straße / Hufelandstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5331928;13.4295431;;0;0;0;0;0
+10819;Jelbi Maaßenstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.4982;13.35393;;1;0;1;0;0
+51519;Seyengasse / Rosenstr.;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92695;6.96141;;0;0;0;0;0
+10525;Jelbi S+U Friedrichstraße / Georgenstraße;ACTIVE;Mitte;CallABike;Berlin;52.51976;13.38736;;1;1;1;1;0
+51310;Universität / Albertus-Magnus-Platz;ACTIVE;Lindenthal;CallABike;Köln;50.929094;6.928012;;0;0;0;0;0
+21700;Bahnhof Rahlstedt / Helmut-Steidl-Platz;ACTIVE;Rahlstedt;SRHH;Hamburg;53.60431;10.15455;;0;0;0;1;0
+51525;Jakobstraße / Josephstraße;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92638;6.95705;;0;0;1;0;0
+51302;Herbert-Lewin-Str. / Universität;ACTIVE;Lindenthal;CallABike;Köln;50.93471;6.92188;;0;0;0;0;0
+10961;Bergmannstraße / Nostitzstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4897074;13.3897902;;0;0;0;0;0
+55705;RheinEnergieSTADION / Eingang Süd-Ost;ACTIVE;Müngersdorf;CallABike;Köln;50.932257;6.875822;;0;0;0;0;0
+10413;Kirchstraße / vor Hausnummer 24;ACTIVE;Moabit;CallABike;Berlin;52.5239671;13.349418;;0;0;0;0;0
+10249;Charlottenstraße / Anton-Wilhelm-Amo-Straße;ACTIVE;Mitte;CallABike;Berlin;52.51240112;13.39158627;;0;0;1;0;0
+10519;Mollstraße / Otto-Braun-Straße;ACTIVE;Mitte;CallABike;Berlin;52.525441;13.420692;;0;0;0;0;0
+50817;TH Köln / Campus Deutz;INACTIVE;Deutz;CallABike;Köln;50.93431;6.98787;;0;0;0;0;0
+24015;Überseeallee / Magdeburger Brücke;ACTIVE;Hafencity;SRHH;Hamburg;53.54086;10.00001;Angelegt 24.03.2025;0;0;0;0;0
+10975;Neuenburger Str. / Alexandrinenstr.;ACTIVE;Kreuzberg;CallABike;Berlin;52.4995101;13.4002113;Angelegt 25.03.2025;0;0;0;0;0
+51524;Mechtildisstr. / Holzmarkt;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92856;6.96229;;0;0;0;0;0
+10550;Jelbi Museum für Kommunikation;ACTIVE;Mitte;CallABike;Berlin;52.51042;13.38727;;1;0;0;0;0
+55703;Junkersdorfer Str. / Roman-Kühnel-Weg;ACTIVE;Müngersdorf;CallABike;Köln;50.932738;6.881622;;0;0;0;0;0
+51203;Maarweg (Stadtbahn) / Kitschburger Str.;ACTIVE;Braunsfeld;CallABike;Köln;50.936721;6.900502;;0;0;1;0;0
+51528;Kämmergasse / Agrippastraße;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93291;6.95248;;0;0;0;0;0
+55702;RheinEnergieSTADION (Stadtbahn) / Aachener Str.;ACTIVE;Müngersdorf;CallABike;Köln;50.937664;6.874211;;0;0;1;0;0
+51201;Friedrich-Schmidt-Str. / Kitschburger Str.;ACTIVE;Braunsfeld;CallABike;Köln;50.934343;6.901095;;0;0;0;0;0
+10561;Jelbi S+U Potsdamer Platz / Botschaft von Kanada;ACTIVE;Mitte;CallABike;Berlin;52.50981;13.37749;;1;1;1;1;0
+10824;EUREF-Campus / Torgauer Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.48271;13.357634;;0;0;0;0;0
+51529;Jean-Jülich-Straße / Karl-Korn-Straße;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92361;6.96306;;0;0;0;0;0
+29609;U Schlump / Gustav-Falke-Straße;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.568152;9.9702496;;0;0;1;0;0
+10500;U Schwarzkopffstraße / Wöhlertstraße;INACTIVE;Mitte;CallABike;Berlin;52.5362225;13.3763668;;;;;;
+10527;Grimmzentrum / Planckstraße;ACTIVE;Mitte;CallABike;Berlin;52.5202262;13.390435;;0;0;1;0;0
+10566;Jelbi Reichstagufer;ACTIVE;Tiergarten;CallABike;Berlin;52.51896;13.38105;;1;0;0;0;0
+10520;Jelbi Charité-Campus Mitte / Rahel-Hirsch-Weg;ACTIVE;Mitte;CallABike;Berlin;52.5263018;13.3780063;;1;0;0;0;0
+10837;Jelbi An der Urania;ACTIVE;Schöneberg;CallABike;Berlin;52.50088;13.34594;;1;0;0;0;0
+10540;Jelbi Lennestraße / Ebertstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.51215;13.37627;;1;0;0;0;0
+51532;Mengelbergstraße / Am Perlengraben;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93006;6.95386;;0;0;0;0;0
+10415;Elberfelder Straße / Essener Straße;ACTIVE;Moabit;CallABike;Berlin;52.5233629;13.3361564;;0;0;0;0;0
+51533;Follerstraße / Im Sionstal;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93077;6.95969;;0;0;0;0;0
+11411;Sewanstraße / Rummelsburgerstraße;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.49995;13.49649;;0;0;0;0;0
+51104;Venloer Str./Gürtel (Stadtbahn) / Ehrenfeldgürtel;ACTIVE;Ehrenfeld;CallABike;Köln;50.949487;6.9163;;0;0;1;0;0
+10335;Kurfürstendamm / Rankestraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5041441;13.3353692;;0;0;0;0;0
+10416;Stromstraße / Essener Straße;ACTIVE;Moabit;CallABike;Berlin;52.52428;13.34227;;0;0;1;0;0
+10247;Wallstraße / Neue Grünstraße;ACTIVE;Mitte;CallABike;Berlin;52.51119162;13.40562657;;0;0;1;0;0
+10354;U Theodor-Heuss-Platz / Lindenallee;ACTIVE;Westend;CallABike;Berlin;52.510102203;13.272252914;;0;0;1;0;0
+21106;Uferstraße / Wagnerstraße;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5711465;10.0402044;;0;0;0;0;0
+10657;Krossener Straße / Gabriel-Max-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51050047;13.45858735;;0;0;0;0;0
+10915;U Kottbusser Tor / Reichenberger Straße;INACTIVE;Kreuzberg;CallABike;Berlin;52.4992507;13.4175816;;;;;;
+10937;Monumentenstraße / Katzbachstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.48768;13.37634;;0;0;0;0;0
+25201;Bahnhof Bergedorf / Johann-Meyer-Straße;ACTIVE;Lohbrügge;SRHH;Hamburg;53.490496;10.206105;;0;1;0;1;1
+50617;Im Mediapark / Cinedom;ACTIVE;Neustadt-Nord;CallABike;Köln;50.94823;6.94512;;0;0;0;0;0
+51607;Heisterbachstr. / Siebengebirgsallee;ACTIVE;Sülz;CallABike;Köln;50.91182;6.92898;;0;0;0;0;0
+11105;Karl-Marx-Platz / Karl-Marx-Straße;ACTIVE;Neukölln;CallABike;Berlin;52.47357;13.44124;;0;0;0;0;0
+10209;Prenzlauer Allee / Danziger Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53923;13.42492;;0;0;0;0;0
+25901;Ernst-Bergeest-Weg / Binnenfeld;ACTIVE;Marmstorf;SRHH;Hamburg;53.44144;9.95867;;0;0;0;0;0
+10251;Unter den Linden / Schadowstraße;INACTIVE;Mitte;CallABike;Berlin;52.51687989;13.38355627;;;;;;
+51609;Gottesweg / Heisterbachstraße;ACTIVE;Sülz;CallABike;Köln;50.91363;6.9329;;0;0;0;0;0
+10435;Jelbi Klingelhöferstraße / Von-der-Heydt-Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.50687;13.35232;;1;0;0;0;0
+51405;Rathenauplatz / Lochnerstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.93078;6.93625;;0;0;0;0;0
+10528;Burgstraße / Neue Promenade;INACTIVE;Mitte;CallABike;Berlin;52.52202;13.40069;;0;1;0;0;0
+51408;S Süd / Gabelsbergstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92657;6.93871;;0;0;0;1;0
+10654;Weichselstraße / Weichselplatz;ACTIVE;Neukölln;CallABike;Berlin;52.487976;13.437949;;0;0;0;0;0
+51611;Gerolsteinerstraße / Berrenratherstraße;ACTIVE;Sülz;CallABike;Köln;50.91665;6.92286;;0;0;0;0;0
+51612;Arnulfstraße / Am Forschungsmanagement;ACTIVE;Sülz;CallABike;Köln;50.9213;6.92909;;0;0;0;0;0
+51613;Weißhausstraße / Rhöndorferstraße;ACTIVE;Sülz;CallABike;Köln;50.91877;6.93705;;0;0;0;0;0
+51306;Dürener Str./Gürtel (Stadtbahn);ACTIVE;Lindenthal;CallABike;Köln;50.927868;6.908529;;0;0;1;0;0
+10582;Jelbi Ebertstraße / Hannah-Arendt-Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.51331;13.37728;;1;0;0;0;0
+10922;Jelbi Graefestraße / Boeckhstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49377;13.41861;;1;0;0;0;0
+51701;Pohligstr. (Stadtbahn) / Am Vorgebirgstor;ACTIVE;Zollstock;CallABike;Köln;50.91667;6.94179;;0;0;1;0;0
+10959;Jelbi Hasenheide / Jahnstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.48773;13.41929;;1;0;1;0;0
+24802;Müggenburger Hauptdeich / Aurubis Werk-Ost;ACTIVE;Veddel;SRHH;Hamburg;53.51528;10.03463;;0;0;0;0;0
+12021;Jelbi U Boddinstraße;ACTIVE;Neukölln;CallABike;Berlin;52.48046;13.42402;;1;0;1;0;0
+51109;Vogelsanger Str. / Fröbelplatz;ACTIVE;Ehrenfeld;CallABike;Köln;50.946519;6.9178435;;0;0;0;0;0
+51702;Herthastr. / Bremsstr.;ACTIVE;Zollstock;CallABike;Köln;50.91284;6.94466;;0;0;0;0;0
+51703;Briedeler Str. / Zeltinger Str.;ACTIVE;Zollstock;CallABike;Köln;50.91261;6.94015;;0;0;1;0;0
+10639;Jelbi S+U Jannowitzbrücke / Holzmarktstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.513611;13.422223;;1;1;1;0;0
+12025;Jelbi Allerstraße;ACTIVE;Neukölln;CallABike;Berlin;52.47438;13.41946;;1;0;0;0;0
+51801;Raderberger Straße / Mannsfelder Straße;ACTIVE;Raderberg;CallABike;Köln;50.90841;6.95751;;0;0;0;0;0
+10422;Jelbi S+U Hauptbahnhof / Europaplatz West;INACTIVE;Moabit;CallABike;Berlin;52.52594;13.36864;;1;1;1;1;1
+51901;Schönhauser Straße / Koblenzer Straße;ACTIVE;Bayenthal;CallABike;Köln;50.91252;6.9668;;0;0;0;0;0
+50820;Brügelmannstraße / Wolfgang-Anheisser-Straße;ACTIVE;Deutz;CallABike;Köln;50.94328;6.98538;;0;0;0;0;0
+10446;Jelbi Bundesministerium der Finanzen;ACTIVE;Mitte;CallABike;Berlin;52.50814;13.38525;;1;0;0;0;0
+10585;Jelbi Behrenstraße / Glinkastraße;ACTIVE;Mitte;CallABike;Berlin;52.51548;13.38721;;1;0;1;0;0
+51903;Mathiaskirchplatz / Schillerstraße;ACTIVE;Bayenthal;CallABike;Köln;50.90955;6.9664;;0;0;0;0;0
+52001;Bayenthalgürtel / Pferdmengesstraße;ACTIVE;Marienberg;CallABike;Köln;50.90438;6.97171;;0;0;0;0;0
+10949;Jelbi Dieffenbachstraße / Graefestraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49234;13.41751;;1;0;0;0;0
+10950;Jelbi Dieffenbachstraße / Grimmstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49309;13.41453;;1;0;0;0;0
+52002;Bonner Straße / Bayenthalgürtel;ACTIVE;Marienberg;CallABike;Köln;50.9035065;6.964908600018479;;0;0;0;0;0
+50816;Alarichstraße / Waltharistraße;ACTIVE;Deutz;CallABike;Köln;50.93379;6.98021;;0;0;0;0;0
+51704;Ürziger Straße / Graacher Straße;INACTIVE;Zollstock;CallABike;Köln;50.90934;6.93714;;;;;;
+10248;Alte Leipziger Straße / Niederwallstraße;ACTIVE;Mitte;CallABike;Berlin;52.51241629;13.39953134;;0;0;1;0;0
+10555;Köpenicker Straße / Michaelkirchstraße;ACTIVE;Mitte;CallABike;Berlin;52.5096883;13.4218596;;0;0;0;0;0
+28802;Bahnhof Altona Ost/Max-Brauer-Allee;ACTIVE;Altona-Nord;SRHH;Hamburg;53.5521235;9.9360445;;0;1;0;1;1
+10591;Jelbi Leipziger Straße / Wilhelmstraße;ACTIVE;Mitte;CallABike;Berlin;52.51046;13.38405;;1;0;1;0;0
+22401;Werner-Otto-Straße / OTTO Group;ACTIVE;Bramfeld;SRHH;Hamburg;53.6002752;10.070455;;0;0;0;0;0
+25702;Wentorfer Straße / Bezirksamt Bergedorf;ACTIVE;Bergedorf;SRHH;Hamburg;53.487427;10.22;;0;0;0;0;0
+21001;Winterhuder Weg / Zimmerstraße;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.5752329;10.0208452;;0;0;0;0;0
+20814;Winterlindenweg / Loki-Schmidt-Platz;ACTIVE;Winterhude;SRHH;Hamburg;53.60498;10.03007;;0;0;0;0;0
+51707;Raderthalgürtel / Brühler Straße;ACTIVE;Zollstock;CallABike;Köln;50.90399;6.95644;;0;0;0;0;0
+10662;Jelbi Simon-Dach-Straße / Revaler Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50808848;13.4552524;;1;1;0;0;0
+10452;Jelbi Lichtensteinallee / Café am Neuen See;ACTIVE;Tiergarten;CallABike;Berlin;52.5108;13.3453;;1;0;0;0;0
+51904;Tacitusstraße / Gustav-Heinemann-Ufer;INACTIVE;Bayenthal;CallABike;Köln;50.911;6.9737;;;;;;
+11101;S+U Neukölln / Saalestraße;ACTIVE;Neukölln;CallABike;Berlin;52.46968;13.44207;;0;1;1;0;0
+51902;Schönhauser Straße / Gustav-Heinemann-Ufer;ACTIVE;Bayenthal;CallABike;Köln;50.914362;6.971782;;0;0;1;0;0
+10920;Jelbi U Görlitzer Straße / Skalitzer Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49890287;13.425817;;1;0;1;0;0
+21102;Weidestraße / Biedermannplatz;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5800545;10.0340893;;0;0;0;0;0
+11421;S Friedrichsfelde Ost / Seddiner Straße;INACTIVE;Friedrichsfelde;CallABike;Berlin;52.51366839;13.52076498;;0;1;0;0;0
+10253;Oranienburger Straße / Große Präsidentenstraße;ACTIVE;Mitte;CallABike;Berlin;52.52360429;13.40130276;;0;1;1;0;0
+24902;Ursula-Falke-Terrassen / Mengestraße;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.4993934;9.9973306;;0;0;0;0;0
+21900;Universität der Bundeswehr / Rodigallee;ACTIVE;Marienthal;SRHH;Hamburg;53.5705928;10.1050525;;0;0;0;0;0
+24900;Veringstraße / Mannesallee;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.5139612;9.9872264;;0;0;0;0;0
+10820;S Julius-Leber-Brücke / Kolonnenstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.48583;13.36079;;0;1;0;0;0
+26808;Veritaskai / Theodor-Yorck-Straße;ACTIVE;Harburg;SRHH;Hamburg;53.465908;9.989261;;0;0;0;0;0
+29904;Universität / Schlüterstraße;ACTIVE;Rotherbaum;SRHH;Hamburg;53.5668538;9.9861005;;0;0;0;0;0
+51708;Marienhof / Neuenahrer Straße;ACTIVE;Zollstock;CallABike;Köln;50.90642;6.95261;;0;0;0;0;0
+24003;U Überseequartier / Grasbrookpark;ACTIVE;Hafencity;SRHH;Hamburg;53.5402289;9.996601;;0;0;1;0;0
+20803;Überseering / Mexikoring;ACTIVE;Winterhude;SRHH;Hamburg;53.6019226;10.0247116;;0;0;0;0;0
+23308;U St. Pauli / Millerntorplatz;ACTIVE;Neustadt;SRHH;Hamburg;53.5510393;9.9703157;;0;0;1;0;0
+23411;U Steinstraße / Deichtorplatz;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5485968;10.0043929;;0;0;1;0;0
+21202;U Straßburger Straße / Nordschleswiger Straße;ACTIVE;Dulsberg;SRHH;Hamburg;53.5819094;10.0681426;;0;0;1;0;0
+21802;Kuehnstraße / Albert-Schweitzer-Ring;ACTIVE;Wandsbek;SRHH;Hamburg;53.577866;10.1179412;;0;0;0;0;0
+22900;U Ritterstraße / Wandsbeker Chaussee;ACTIVE;Eilbek;SRHH;Hamburg;53.5671642;10.0445073;;0;0;1;0;0
+11106;Böhmischer Platz / Böhmische Straße;ACTIVE;Neukölln;CallABike;Berlin;52.47386;13.44931;;0;0;0;0;0
+22503;U Oldenfelde / Busbrookhöhe;ACTIVE;Farmsen-Berne;SRHH;Hamburg;53.6184;10.1261896;;0;0;1;0;0
+10320;U Deutsche Oper / Krumme Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.51209;13.30947;;0;0;1;0;0
+23201;U Messehallen / Marktstraße;ACTIVE;St. Pauli;SRHH;Hamburg;53.5585407;9.9754066;;0;0;1;0;0
+29201;U Niendorf Markt / Tibarg;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.6190646;9.9512885;;0;0;1;0;0
+23703;U Rauhes Haus / Horner Weg;ACTIVE;Hamm;SRHH;Hamburg;53.5555163;10.0668116;;0;0;1;0;0
+23404;U Rathaus / Mönckebergstraße;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5507471;9.9971918;;0;0;0;0;0
+29206;U Joachim-Mähl-Straße / Paul-Sorge-Straße;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.628749;9.950037;;0;0;1;0;0
+23501;U Lohmühlenstraße / Steindamm;ACTIVE;St. Georg;SRHH;Hamburg;53.5572474;10.0201086;;0;0;1;0;0
+29801;U Klosterstern / Eppendorfer Baum;ACTIVE;Harvestehude;SRHH;Hamburg;53.5820093;9.987613;;0;0;1;0;0
+23802;U Legienstraße / Riedweg;ACTIVE;Horn;SRHH;Hamburg;53.547643;10.095515;;0;0;1;0;0
+20805;U Hudtwalckerstraße / Bebelallee;ACTIVE;Winterhude;SRHH;Hamburg;53.5943;9.99575;;0;0;1;0;0
+10596;Jelbi Neue Wache;ACTIVE;Mitte;CallABike;Berlin;52.51781;13.39617;;1;0;0;0;0
+29800;U Eppendorfer Baum / Isestraße;ACTIVE;Harvestehude;SRHH;Hamburg;53.5832;9.98441;;0;0;1;0;0
+10536;Jelbi Bebelplatz;ACTIVE;Mitte;CallABike;Berlin;52.51755;13.39248;;1;0;0;0;0
+29606;U Emilienstraße / Fruchtallee;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.571413;9.953322;;0;0;1;0;0
+25705;Soltaustraße / Arnoldistieg;ACTIVE;Bergedorf;SRHH;Hamburg;53.48241;10.22167;;0;0;0;0;0
+51531;Isabellenstraße / Ulrichgasse;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92609;6.95441;;0;0;0;0;0
+23300;St. Petersburger Straße / Bei den Kirchhöfen;ACTIVE;Neustadt;SRHH;Hamburg;53.5599232;9.9817141;;0;0;0;0;0
+29608;U Christuskirche / Fruchtallee;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5695515;9.963122;;0;0;1;0;0
+24009;Stockmeyerstraße / Am Lohsepark;ACTIVE;Hafencity;SRHH;Hamburg;53.5439932;10.0037042;;0;0;0;0;0
+20603;U Kellinghusenstraße / Loogeplatz;ACTIVE;Eppendorf;SRHH;Hamburg;53.5886203;9.9912514;;0;0;1;0;0
+21006;Schöne Aussicht / Karlstraße;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.57392;10.00808;;0;0;0;0;0
+10450;Stromstraße / Birkenstraße;ACTIVE;Moabit;CallABike;Berlin;52.53160463;13.34379019;;0;0;1;0;0
+23301;Sievekingplatz / Gorch-Fock-Wall;ACTIVE;Neustadt;SRHH;Hamburg;53.5560891;9.9798768;;0;0;0;0;0
+10652;Jelbi Rathausstraße / Poststraße;ACTIVE;Mitte;CallABike;Berlin;52.51748;13.40509;;1;0;0;0;0
+20502;S+U Ohlsdorf / Im Grünen Grunde;ACTIVE;Ohlsdorf;SRHH;Hamburg;53.6208912;10.0307898;;0;1;1;0;0
+24904;S Wilhelmsburg / Wilhelm-Strauß-Weg;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.4978272;10.0069661;;0;1;0;0;0
+29605;Sandweg / Sophienallee;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5698436;9.9494978;;0;0;0;0;0
+27600;Saseler Markt / Stadtbahnstraße;ACTIVE;Wandsbek;SRHH;Hamburg;53.653663;10.110788;;0;0;0;0;0
+28400;S Wellingsbüttel / Rolfinckstraße;ACTIVE;Wellingsbüttel;SRHH;Hamburg;53.6403577;10.0839026;;0;1;0;0;0
+29300;S Iserbrook / Heidrehmen;ACTIVE;Rissen / Sülldorf;SRHH;Hamburg;53.5757935;9.8151882;;0;1;0;0;0
+28101;S Klein Flottbek / Ohnhorststraße;ACTIVE;Osdorf;SRHH;Hamburg;53.5584613;9.8620075;;0;1;0;0;0
+26804;S Harburg Rathaus / Deichhausweg;ACTIVE;Harburg;SRHH;Hamburg;53.4597969;9.9807445;;0;1;0;0;0
+28801;S Holstenstraße / Düppelstraße;ACTIVE;Altona-Nord;SRHH;Hamburg;53.5627435;9.9485047;;0;1;0;0;0
+20503;S Kornweg / Tornberg;ACTIVE;Ohlsdorf;SRHH;Hamburg;53.632486;10.054869;;0;1;0;0;0
+27700;S Elbgaustraße / Weidplan;ACTIVE;Eidelstedt;SRHH;Hamburg;53.6028986;9.8934007;;0;1;0;0;0
+25500;S Allermöhe / Walter-Rudolphi-Weg;ACTIVE;Neuallermöhe / Allermöhe;SRHH;Hamburg;53.490092;10.1583872;;0;1;0;0;0
+20906;S Alte Wöhr / Rübenkamp;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.597329;10.035994;;0;1;0;0;0
+28600;Paul-Ehrlich-Straße / Asklepios Klinik Altona;ACTIVE;Othmarschen;SRHH;Hamburg;53.5544393;9.9007751;;0;0;0;0;0
+29607;Osterstraße / Bismarckstraße;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5731378;9.9623157;;0;0;0;0;0
+24010;Oberhafenquartier Nord / Oberhafenbrücke;ACTIVE;Hafencity;SRHH;Hamburg;53.54438;10.00686;;0;0;0;0;0
+10516;Jelbi Alte Schönhauser Straße / Linienstraße;ACTIVE;Mitte;CallABike;Berlin;52.52802;13.40895;;1;0;1;0;0
+26900;Neuländer Kamp / Eurofins;ACTIVE;Gut Moor / Neuland;SRHH;Hamburg;53.4616214;10.0037508;;0;0;0;0;0
+28204;Luruper Chauseee / Ebertallee;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.5735091;9.8928559;;0;0;0;0;0
+23406;Mönckebergstraße / Steintorwall;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5516;10.0054;;0;1;1;1;1
+28707;Neumühlen / Övelgönne;ACTIVE;Ottensen;SRHH;Hamburg;53.5443237;9.9147836;;0;0;0;0;0
+24301;Liebigstraße / Berzeliusstraße;ACTIVE;Billbrook;SRHH;Hamburg;53.53083;10.1061999;;0;0;0;0;0
+24300;Liebigstraße / Wöhlerstraße;ACTIVE;Billbrook;SRHH;Hamburg;53.5350314;10.0821132;;0;0;0;0;0
+22402;Hellbrookkamp / Novomind AG;ACTIVE;Bramfeld;SRHH;Hamburg;53.5969786;10.0625948;;0;0;0;0;0
+23405;Jakobikirchhhof / Steinstraße;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.5503;10.0015;;0;0;1;0;0
+24013;Baakenallee / Lola-Rogge-Platz;ACTIVE;Hafencity;SRHH;Hamburg;53.53775;10.01205;;0;0;0;0;0
+24905;Georg-Wilhelm-Straße / Mankiewicz;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.495001;9.9905211;;0;0;0;0;0
+22701;Friedrich-Ebert-Damm / Lomerstraße;ACTIVE;Wandsbek;SRHH;Hamburg;53.5849031;10.0796104;;0;0;0;0;0
+20900;Fuhlsbüttler Straße / Hartzloh;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.6013965;10.0410597;;0;0;0;0;0
+25501;Fanny-Lewald-Ring;ACTIVE;Neuallermöhe / Allermöhe;SRHH;Hamburg;53.47882;10.16926;;0;0;0;0;0
+20102;U Ochsenzoll / Langenhorner Chaussee;ACTIVE;Langenhorn;SRHH;Hamburg;53.6788622;10.0007441;;0;0;1;0;0
+28803;Felicitas-Kukuck-Straße / Lille Torv;ACTIVE;Altona-Nord;SRHH;Hamburg;53.55941;9.93758;;0;0;0;0;0
+29006;Fischmarkt / Breite Straße;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.5462561;9.9509203;;0;0;0;0;0
+28703;Fischersallee / Bleickenallee;ACTIVE;Ottensen;SRHH;Hamburg;53.550801841;9.922218;;0;0;0;0;0
+27006;Fähre Rüschpark / Hein-Saß-Weg;ACTIVE;Finkenwerder;SRHH;Hamburg;53.5395521;9.8629254;;0;0;0;0;0
+20101;U Langenhorn Markt / Tangstedter Landstraße;ACTIVE;Langenhorn;SRHH;Hamburg;53.6487732;10.01638;;0;0;1;0;0
+20806;Borgweg / Stadtpark;ACTIVE;Winterhude;SRHH;Hamburg;53.592024;10.0149671;;0;0;1;0;0
+20810;Goldbekplatz / Semperstraße;ACTIVE;Winterhude;SRHH;Hamburg;53.5837633;10.0099239;;0;0;0;0;0
+20804;Planetarium / Otto-Wels-Straße;ACTIVE;Winterhude;SRHH;Hamburg;53.5957835;10.0137813;;0;0;0;0;0
+20812;Überseering / New-York-Ring;ACTIVE;Winterhude;SRHH;Hamburg;53.6037678;10.0196543;;0;0;0;0;0
+20813;Gertigstraße / Forsmannstraße;ACTIVE;Winterhude;SRHH;Hamburg;53.5819454;10.0149698;;0;0;0;0;0
+20904;S+U Barmbek / Piazzetta-Ralph-Giordano;ACTIVE;Barmbek-Nord;SRHH;Hamburg;53.5877561;10.0462678;;0;1;1;0;0
+21003;U Mundsburg / Schürbeker Straße;ACTIVE;Uhlenhorst;SRHH;Hamburg;53.5696272;10.0271792;;0;0;1;0;0
+21107;Lortzingstraße / Friedrichsberger Straße;ACTIVE;Barmbek-Süd;SRHH;Hamburg;53.5735977;10.0495173;;0;0;0;0;0
+21204;Eulenkamp / Straßburger Stieg;ACTIVE;Dulsberg;SRHH;Hamburg;53.5835656;10.0718072;;0;0;0;0;0
+21500;Strandweg / Fähre Blankenese;ACTIVE;Blankenese;SRHH;Hamburg;53.557009;9.8037871;;0;0;0;0;0
+21203;Elsässer Straße / Stormarner Straße;ACTIVE;Dulsberg;SRHH;Hamburg;53.579135;10.0643842;;0;0;0;0;0
+22403;Bramfelder Chaussee / Maisredder;ACTIVE;Bramfeld;SRHH;Hamburg;53.6268;10.08527;;0;0;0;0;0
+10344;Meinekestraße / Lietzenburgerstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5005778;13.3289281;;;;;;
+22501;U Trabrennbahn / Traberweg;ACTIVE;Farmsen-Berne;SRHH;Hamburg;53.5980544;10.1014064;;0;0;1;0;0
+22902;Hasselbrookstraße / Ritterstraße;ACTIVE;Eilbek;SRHH;Hamburg;53.5639635;10.0460523;;0;0;0;0;0
+23203;Paulinenplatz / Wohlwillstraße;ACTIVE;St. Pauli;SRHH;Hamburg;53.5542;9.96246;;0;0;0;0;0
+23303;Gustav-Mahler-Platz / Büschstraße;ACTIVE;Neustadt;SRHH;Hamburg;53.5562757;9.9901855;;0;0;0;0;0
+23202;U Feldstraße / Marktstraße;ACTIVE;St. Pauli;SRHH;Hamburg;53.5574053;9.9693116;;0;0;1;0;0
+23403;Rathausmarkt / Mönckebergstraße;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.550146606;9.99374732;;0;0;1;0;0
+23306;Enckeplatz / Hütten;ACTIVE;Neustadt;SRHH;Hamburg;53.5524456;9.9769555;;0;0;0;0;0
+23204;Bernhard-Nocht-Straße / Zirkusweg;ACTIVE;St. Pauli;SRHH;Hamburg;53.5472336;9.9659991;;0;0;0;0;0
+23407;U Rödingsmarkt / Großer Burstah;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.54872;9.98728;;0;0;1;0;0
+23309;Großneumarkt / Thielbek;ACTIVE;Neustadt;SRHH;Hamburg;53.5509548;9.9803737;;0;0;0;0;0
+26803;Harburger Ring / Neue Straße;ACTIVE;Harburg;SRHH;Hamburg;53.4607195;9.9776623;;0;1;0;0;0
+10658;Persiusstraße / Bödikerstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50057383;13.46383151;;0;0;0;0;0
+23700;U Burgstraße / Hammer Landstraße;ACTIVE;Hamm;SRHH;Hamburg;53.5557369;10.0413081;;0;0;1;0;0
+23409;Schopenstehl / Alter Fischmarkt;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.548703;9.997126;;0;0;0;0;0
+23311;Michaeliskirche / Krayenkamp;ACTIVE;Neustadt;SRHH;Hamburg;53.5480498;9.9795315;;0;0;0;0;0
+29004;S Reeperbahn / Königstraße;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.549501;9.954934;;0;1;0;0;0
+23500;Lange Reihe / Lohmühlenpark;ACTIVE;St. Georg;SRHH;Hamburg;53.5597846;10.0147532;;0;0;0;0;0
+24903;Neuenfelder Straße / Kurt-Emmerich-Platz;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.4972109;10.0035483;S-Bhf. zwar entfernt aber Ausgang führt direkt zum StadtRAD;0;1;0;0;0
+27501;S Poppenbüttel / Stormarnplatz;ACTIVE;Poppenbüttel;SRHH;Hamburg;53.65147;10.09567;;0;1;0;0;0
+24008;Oberbaumbrücke / Ericusspitze;ACTIVE;Hafencity;SRHH;Hamburg;53.5458;10.00302;;0;0;0;0;0
+24005;U HafenCity Universität / Versmannstraße;ACTIVE;Hafencity;SRHH;Hamburg;53.5408324;10.0059951;;0;0;1;0;0
+23801;Manshardtstraße / Einkaufszentrum Manshardtstraße;ACTIVE;Horn;SRHH;Hamburg;53.559215;10.107447;;0;0;0;0;0
+23705;Süderstraße / Osterbrookplatz;ACTIVE;Hamm;SRHH;Hamburg;53.5468782;10.0581822;;0;0;0;0;0
+24004;Osakaallee / Überseequartier;ACTIVE;Hafencity;SRHH;Hamburg;53.5414801;9.9997778;;0;0;1;0;0
+24801;S Veddel / Wilhelmsburger Platz;ACTIVE;Veddel;SRHH;Hamburg;53.5227176;10.014771;;0;1;0;0;0
+24200;S Rothenburgsort / Billhorner Deich;ACTIVE;Rothenburgsort;SRHH;Hamburg;53.54024;10.0425868;;0;1;0;0;0
+24101;Amsinckstraße / Nordkanalbrücke;ACTIVE;Hammerbrook;SRHH;Hamburg;53.5479029;10.0134581;;0;0;0;0;0
+24104;Heidenkampsweg / R+V Versicherung;ACTIVE;Hammerbrook;SRHH;Hamburg;53.5441547;10.0311573;;0;0;0;0;0
+24906;Karl-Arnold-Ring / Dahlgrünring;ACTIVE;Wilhelmsburg;SRHH;Hamburg;53.4846314;10.0188932;;0;0;0;0;0
+24804;Peutestraße / Hatraco;ACTIVE;Veddel;SRHH;Hamburg;53.5238121;10.0365371;;0;0;0;0;0
+25203;Heidhorst / Bockhorster Weg;ACTIVE;Bergedorf;SRHH;Hamburg;53.5173672;10.1686453;;0;0;0;0;0
+25205;Korachstraße / Helmuth-Hübener-Weg;ACTIVE;Lohbrügge;SRHH;Hamburg;53.51022;10.20746;;0;0;0;0;0
+24303;Moorfleeter Straße / Pinkertweg;ACTIVE;Billbrook;SRHH;Hamburg;53.52636;10.09269;;0;0;0;0;0
+10941;Jelbi Hasenheide / Graefestraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.48856;13.41424;;1;0;0;0;0
+25502;Henriette-Herz-Ring / Grachtenplatz;ACTIVE;Neuallermöhe / Allermöhe;SRHH;Hamburg;53.48288;10.17656;;0;0;0;0;0
+26700;S Heimfeld / Alter Postweg;ACTIVE;Heimfeld;SRHH;Hamburg;53.4652601;9.9636162;;0;1;0;0;0
+25701;Vierlandenstraße / Johann-Adolf-Hasse-Platz;ACTIVE;Bergedorf;SRHH;Hamburg;53.488449;10.210913;;0;0;0;0;0
+26801;Schellerdamm / Hausnummer 22;ACTIVE;Harburg;SRHH;Hamburg;53.4642483;9.9861364;;0;0;0;0;0
+28100;Osdorfer Landstraße / Elbe-Einkaufszentrum;ACTIVE;Osdorf;SRHH;Hamburg;53.5716251;9.8624551;;0;0;0;0;0
+27100;Gotthelfweg / Außenmühlenteich;ACTIVE;Wilstorf;SRHH;Hamburg;53.4477775;9.9806788;;0;0;0;0;0
+27702;Eidelstedt Center / Elbgaustraße;ACTIVE;Eidelstedt;SRHH;Hamburg;53.6066444;9.9042238;;0;0;0;0;0
+27902;Gert-Marcus-Straße / Anni-Glissmann-Weg;ACTIVE;Groß Borstel;SRHH;Hamburg;53.60342;9.97278;;0;0;0;0;0
+28201;Notkestraße / DESY Gebäude 25b;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.5785932;9.8828794;;0;0;0;0;0
+28805;Holstenstraße / Max-Brauer-Allee;ACTIVE;Altona-Nord;SRHH;Hamburg;53.5586275;9.948675;;0;0;0;0;0
+51012;S Trimbornstr. / Dillenburger Str.;ACTIVE;Kalk;CallABike;Köln;50.935235;6.997724;;0;1;0;1;0
+28700;Hohenzollernring / Friedensallee;ACTIVE;Ottensen;SRHH;Hamburg;53.5567033;9.9185877;;0;0;0;0;0
+28704;Eulenstraße / Große Brunnenstraße;ACTIVE;Ottensen;SRHH;Hamburg;53.5508019;9.9251306;;0;0;0;0;0
+28706;Bahnhof Altona / Busbahnhof;ACTIVE;Ottensen;SRHH;Hamburg;53.5518627;9.9338608;;0;1;0;1;1
+29101;AKN Eidelstedt Zentrum / Johann-Schmidt-Straße;ACTIVE;Eidelstedt;SRHH;Hamburg;53.6095;9.90051;;0;1;0;0;0
+10664;Jelbi Marchelewskistraße / Revaler Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50848619;13.44903092;;1;1;0;0;0
+28901;Schulterblatt / Eifflerstraße;ACTIVE;Sternschanze;SRHH;Hamburg;53.562709;9.96099;;0;0;0;0;0
+20202;Erdkampsweg / Hummelsbütteler Landstraße;ACTIVE;Fuhlsbüttel;SRHH;Hamburg;53.6278;10.0252;;0;0;0;0;0
+10972;Jelbi Kohlfurter Straße / Fraenkelufer;ACTIVE;Kreuzberg;CallABike;Berlin;52.49666685;13.41873973;;1;0;1;0;0
+23901;U Merkenstraße / Möllner Landstraße;ACTIVE;Billstedt;SRHH;Hamburg;53.5386;10.12237;;0;0;1;0;0
+29205;Modering / Oldesloer Straße;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.6372393;9.9219981;;0;0;0;0;0
+29202;Max-Zelck-Straße / Haus der Kirche;ACTIVE;Niendorf / Schnelsen;SRHH;Hamburg;53.620563;9.944963;;0;0;0;0;0
+24014;Baakenhöft / Baakenhafenbrücke;ACTIVE;Hafencity;SRHH;Hamburg;53.538562;10.008208;;0;0;0;0;0
+29601;Lappenbergsallee / Bei der Apostelkirche;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5755791;9.9444076;;0;0;0;0;0
+24100;Zentralbibliothek / Münzstraße;ACTIVE;Hammerbrook;SRHH;Hamburg;53.5503621;10.0089194;;0;0;0;0;0
+29700;Eppendorfer Weg / Hoheluftchaussee;ACTIVE;Hoheluft-West;SRHH;Hamburg;53.5817183;9.9711315;;0;0;0;0;0
+29600;Methfesselstraße / Luruper Weg;ACTIVE;Eimsbüttel;SRHH;Hamburg;53.5801876;9.9467626;;0;0;1;0;0
+23100;S Neuwiedenthal / Striepenweg;ACTIVE;Hausbruch;SRHH;Hamburg;53.47371;9.87714;;0;1;0;0;0
+29806;Mittelweg / Sophienterrasse;ACTIVE;Harvestehude;SRHH;Hamburg;53.5764487;9.9931246;;0;0;0;0;0
+29901;U Hallerstraße / Rothenbaumchaussee;ACTIVE;Rotherbaum;SRHH;Hamburg;53.572081;9.988801;;0;0;1;0;0
+20807;Südring / Stadthallenbrücke;ACTIVE;Winterhude;SRHH;Hamburg;53.5914185;10.0303399;;0;0;0;0;0
+10951;Jelbi Graefestraße / Planufer;ACTIVE;Kreuzberg;CallABike;Berlin;52.49576;13.41963;;1;0;0;0;0
+26402;S Neugraben / Am Neugrabener Bahnhof;ACTIVE;Neugraben-Fischbek;SRHH;Hamburg;53.47379;9.85369;;0;1;0;0;0
+10543;Fischerinsel / Mühlendamm;INACTIVE;Mitte;CallABike;Berlin;52.5144596;13.4066141;;0;0;0;0;0
+25706;Randersweide / Kampweg;ACTIVE;Bergedorf;SRHH;Hamburg;53.476477;10.196289;;0;0;0;0;0
+55704;RheinEnergieSTADION / Eingang Süd-West;ACTIVE;Müngersdorf;CallABike;Köln;50.932364;6.873951;;0;0;0;0;0
+50105;S Nippes / Escher Straße;ACTIVE;Bilderstöckchen;CallABike;Köln;50.95854;6.94114;;0;1;0;0;0
+25803;Ehestorfer Weg / Triftstraße;ACTIVE;Eißendorf;SRHH;Hamburg;53.45521;9.94652;;0;0;0;0;0
+24103;Bullerdeich / Stadtreinigung Hamburg;ACTIVE;Hammerbrook;SRHH;Hamburg;53.544979;10.03685;;0;0;0;0;0
+28800;Eimsbütteler Straße / Waterloostraße;ACTIVE;Altona-Nord;SRHH;Hamburg;53.566226;9.95344;;0;0;0;0;0
+29002;Bruno-Tesch-Platz / Jessenstraße;ACTIVE;Altona-Altstadt;SRHH;Hamburg;53.5512957;9.9457792;;0;0;0;0;0
+29502;Emil-Andresen-Straße / Lohkoppelweg;ACTIVE;Lokstedt;SRHH;Hamburg;53.5929203;9.9520663;;0;0;0;0;0
+23702;Caspar-Voght-Straße / Sievekingsallee;ACTIVE;Hamm;SRHH;Hamburg;53.5598655;10.0616996;;0;0;0;0;0
+24302;Bredowstraße / Pinkertweg;ACTIVE;Billbrook;SRHH;Hamburg;53.52691;10.07924;;0;0;0;0;0
+24002;Am Strandkai / Großer Grasbrook;ACTIVE;Hafencity;SRHH;Hamburg;53.5395429;9.9937633;;0;0;0;0;0
+24001;Am Kaiserkai / Großer Grasbrook;ACTIVE;Hafencity;SRHH;Hamburg;53.5417783;9.9929183;;0;0;0;0;0
+51507;Heumarkt (Stadtbahn) / Pipinstr.;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93522;6.96001;;0;0;1;0;0
+10823;Jelbi Kalckreuthstraße / Fuggerstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49911;13.34787;;1;0;0;0;0
+50101;S Geldernstr./Parkgürtel;ACTIVE;Bilderstöckchen;CallABike;Köln;50.968877;6.940183;;0;1;1;0;0
+50815;S Messe/Deutz / Charles-de-Gaulle-Platz;ACTIVE;Deutz;CallABike;Köln;50.94158;6.97365;;0;1;0;1;1
+10436;Stauffenbergstraße / Reichpietschufer;ACTIVE;Tiergarten;CallABike;Berlin;52.50604;13.3625;;0;0;0;0;0
+10330;Jelbi Goethestraße / Wilmersdorfer Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.50895;13.3063;;1;0;1;0;0
+10356;U Neu-Westend / Steubenplatz;INACTIVE;Westend;CallABike;Berlin;52.516273457;13.260204493;;0;0;1;0;0
+11405;Alte Jakobstraße / Lindenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49931;13.39577;;0;0;0;0;0
+10570;Jelbi Anton-Wilhelm-Amo-Straße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.51213;13.38897;;1;0;1;0;0
+10804;Jelbi Motzstraße / Martin-Luther-Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.49735;13.34655;;1;0;0;0;0
+10807;Hohenstaufenstraße / Kyffhäuserstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.4946311;13.3520633;;0;0;0;0;0
+10809;S+U Yorckstraße / Katzlerstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.4927775;13.3690605;;0;1;0;0;0
+10100;S Wedding / Lindowerstraße;ACTIVE;Wedding;CallABike;Berlin;52.54286;13.36686;;0;1;1;0;0
+10929;Wilmsstraße  / Tempelherrenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4954574;13.4015609;;0;0;0;0;0
+20808;U Saarlandstraße / Wiesendamm;ACTIVE;Winterhude;SRHH;Hamburg;53.58872;10.03286;;0;0;1;0;0
+10572;Jelbi Bundesdruckerei;ACTIVE;Mitte;CallABike;Berlin;52.50852;13.402758;;1;0;0;0;0
+10645;Dolziger Straße / Voigtstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51869;13.46925;;0;0;0;0;0
+10105;Voltastraße / Jasmunderstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54079;13.38737;;0;0;0;0;0
+10103;Voltastraße / Brunnenstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54242;13.39254;;0;0;1;0;0
+11414;Bezirksamt Lichtenberg  / Amt für Statistik;INACTIVE;Friedrichsfelde;CallABike;Berlin;52.507887;13.524755;;0;0;0;0;0
+10665;Jelbi S Warschauer Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50783;13.45082;;1;1;0;0;0
+10333;S Charlottenburg / U Wilmersdorfer Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5057121;13.3063751;;0;0;1;0;0
+10545;U Hausvogteiplatz / Niederwallstraße;ACTIVE;Mitte;CallABike;Berlin;52.51344449;13.397085305;;0;0;1;0;0
+10350;Alt-Lietzow / Guerickestraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5181;13.31359;;0;0;0;0;0
+10441;Tiergartenstraße / Stauffenbergstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.50989;13.3641;;0;0;0;0;0
+10258;Jelbi Otto-Braun-Straße / Alexanderstraße;ACTIVE;Mitte;CallABike;Berlin;52.52058;13.4149;;1;1;1;1;1
+10954;Jelbi Klinikum Am Urban / Dieffenbachstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49386;13.41139;;1;0;0;0;0
+10651;DB InfraGO AG / Markgrafendamm;ACTIVE;Friedrichshain;CallABike;Berlin;52.50308;13.46156;;0;0;0;0;0
+10234;Schivelbeiner Straße /  Schönfließer Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.55107;13.40826;;0;0;0;0;0
+10102;Mobility Hub S+U Gesundbrunnen / Brunnenstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54824245;13.38869868;;0;1;1;1;1
+10341;U Adenauerplatz / Lewishamstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5002516;13.3072945;;;;;;
+10517;S Oranienburger Straße / Tucholskystraße;ACTIVE;Mitte;CallABike;Berlin;52.52536076;13.39305222;;0;1;0;0;0
+10556;Jelbi S+U Potsdamer Platz / G.-Tergit-Promenade;ACTIVE;Tiergarten;CallABike;Berlin;52.50812;13.37653;;1;1;1;1;0
+11004;Mobility Hub Südkreuz I / General-Pape-Straße;ACTIVE;Tempelhof;CallABike;Berlin;52.47576;13.36612;;1;1;0;1;1
+10451;Jelbi Philharmonie;ACTIVE;Tiergarten;CallABike;Berlin;52.51053;13.36807;; Jelbi; U-Bhf; RegionalBhf; FernBhf; ICE-Bhf
+10608;Jelbi Samariterplatz;ACTIVE;Friedrichshain;CallABike;Berlin;52.51804;13.46565;Verschoben am 17.12.2025;1;0;0;0;0
+11130;(offline) S+U Bhf. Neukölln / Karl-Marx-Straße;INACTIVE;Neukölln;CallABike;Berlin;52.469948;13.441477;;1;1;0;0;0
+10814;U Eisenacher Straße / Schwäbische Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.4898918;13.351779;;0;0;1;0;0
+10635;S Ostbahnhof / Erich-Steinfurt-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5109127;13.4370391;;0;1;0;1;1
+10200;Greifenhagener Straße / Stargarder Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.54748;13.41507;;0;1;1;0;0
+10440;Lützowstraße / Potsdamer Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.50324;13.36523;;0;0;0;0;0
+10602;Ebertystraße / Kochhannstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.52512;13.45244;;0;0;0;0;0
+10914;Jelbi U Prinzenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.498635;13.407881;;1;0;1;0;0
+10933;Fontanepromenade / Urbanstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4928521;13.4084872;;0;0;0;0;0
+10947;Trebbiner Straße / Tempelhofer Ufer;ACTIVE;Kreuzberg;CallABike;Berlin;52.4994176;13.3778335;;1;0;0;0;0
+10203;Pappelallee / Stargarder Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.546799;13.417706;;0;0;0;0;0
+23400;S+U Jungfernstieg / Ballindamm;ACTIVE;Hamburg-Altstadt;SRHH;Hamburg;53.55214;9.9954386;;0;1;1;0;0
+50513;S Ehrenfeld / Hüttenstr.;ACTIVE;Neuehrenfeld;CallABike;Köln;50.95209;6.91907;;0;1;0;1;1
+10101;Jelbi U Amrumer Straße;ACTIVE;Wedding;CallABike;Berlin;52.54203;13.34843;;1;0;1;0;0
+28300;S Othmarschen / Beselerplatz;ACTIVE;Groß Flottbek;SRHH;Hamburg;53.5604815;9.8874;;0;1;0;0;0
+10826;S Schöneberg / Ebersstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.4803251;13.3522431;;0;1;0;0;0
+28208;[Nord] August-Kirch-Straße / Max-Schmeling-Straße;CLOSED;Bahrenfeld;SRHH;Hamburg;53.58424;9.90215;;0;0;0;0;0
+51311;Joseph-Stelzmann-Str. / Uniklinik;INACTIVE;Lindenthal;CallABike;Köln;50.92516;6.92008;;0;0;0;0;0
+50709;Köln Hauptbahnhof / Breslauer Platz;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94368;6.95998;;0;1;1;1;1
+10454;Rahel-Hirsch-Straße / Ella-Trebe-Straße;ACTIVE;Moabit;CallABike;Berlin;52.522755;13.368536;;0;1;1;1;1
+10455;Hannah-Arendt-Straße / Ebertstraße;INACTIVE;Mitte;CallABike;Berlin;52.51325;13.378194;;0;0;0;0;0
+10238;Jelbi Karl-Liebknecht-Straße / Berliner Fernsehturm;ACTIVE;Mitte;CallABike;Berlin;52.52132562;13.40772528;;1;0;0;0;0
+11112;Jelbi Mühlenstraße / Straße der Pariser Kommune;ACTIVE;Friedrichshain;CallABike;Berlin;52.50810546;13.43514843;;1;1;0;1;1
+10358;Albert-Einstein-Ring / eBay;ACTIVE;Wannsee;CallABike;Berlin;52.406307406670834;13.188612117065198;;0;0;0;0;0
+10630;S Ostkreuz / Neue Bahnhofstraße;INACTIVE;Friedrichshain;CallABike;Berlin;52.50529;13.46947;;0;1;0;1;1
+10575;Rotes Rathaus / Neptunbrunnen;ACTIVE;Mitte;CallABike;Berlin;52.519097;13.408503;;0;0;1;0;0
+50726;Marspfortengasse / Große Budengasse;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93911;6.95676;;0;0;0;0;0
+10227;Jelbi S Landsberger Allee / SSE;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.52853;13.45462;;1;1;0;0;0
+10521;Friedrichstraße / Ziegelstraße;ACTIVE;Mitte;CallABike;Berlin;52.523280224678665;13.387876937453086;;0;0;0;0;0
+10660;Jelbi Edith-Kiss-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50565844;13.439271;;1;0;0;0;0
+50804;Kennedy-Ufer / Charles-de-Gaulle-Platz;ACTIVE;Deutz;CallABike;Köln;50.94186;6.96931;;0;0;0;0;0
+10318;Salzufer / Hannah-Karminski-Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.51559;13.32827;;0;0;0;0;0
+10684;Jelbi Großer Stern;ACTIVE;Tiergarten;CallABike;Berlin;52.51529;13.35035;;1;0;0;0;0
+10584;Google Berlin / Tucholskystraße;ACTIVE;Mitte;CallABike;Berlin;52.52322;13.39211;;0;1;0;0;0
+51105;Körnerstr. (Stadtbahn) / Klarastr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94841;6.92019;;0;0;1;0;0
+10967;Jelbi U Kottbusser Tor / Zentrum Kreuzberg;ACTIVE;Kreuzberg;CallABike;Berlin;52.49938637;13.41748263;;1;0;1;0;0
+10212;Greifswalder Straße /  Danziger Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53592;13.4341;;0;0;0;0;0
+10508;U Naturkundemuseum / Chausseestraße;ACTIVE;Mitte;CallABike;Berlin;52.53075;13.383;;0;0;1;0;0
+10970;Jelbi Admiralstraße / Fraenkelufer;ACTIVE;Kreuzberg;CallABike;Berlin;52.49569247;13.41541568;;1;0;0;0;0
+50721;Kyotostr. / Kyotoplatz;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94571;6.94737;;0;0;0;0;0
+10408;U Turmstraße /  Turmstraße;ACTIVE;Moabit;CallABike;Berlin;52.5262285;13.3414203;;0;0;1;0;0
+50618;Brüsselerstraße / Bismarckstraße;ACTIVE;Neustadt-Nord;CallABike;Köln;50.94093;6.93478;;0;0;0;0;0
+11117;Jelbi Herrfurthplatz West;ACTIVE;Neukölln;CallABike;Berlin;52.47702;13.42109;;1;0;0;0;0
+50814;Deutzer Freiheit / Düppelstraße;INACTIVE;Deutz;CallABike;Köln;50.93677;6.97471;;0;0;0;0;0
+12009;Kraftwerk Berlin / DBME;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.510213344961905;13.419931365194905;;;;;;
+51526;Mobilstation / Severinswall;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92226;6.96011;;0;0;1;0;0
+10974;Jelbi U Görlitzer Bahnhof / Audre-Lorde-Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49954293;13.42669776;;1;0;1;0;0
+10801;U Augsburger Straße / Nürnberger Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.5007121;13.3371073;;0;0;1;0;0
+10633;Markgrafendamm / Laskerstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5013783;13.4664034;;0;0;0;0;1
+10337;Jelbi  U Wilmersdorfer Straße Nord;INACTIVE;Wilmersdorf;CallABike;Berlin;52.5071;13.30653;;1;1;0;0;0
+50307;Zoo/Flora (Stadtbahn) / Riehler Str.;ACTIVE;Riehl;CallABike;Köln;50.957454;6.973012;;0;0;1;0;0
+10339;Mommsenstraße / Schlüterstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5031432;13.3171838;;;;;;
+10325;Hardenbergstraße / Universität der Künste;ACTIVE;Charlottenburg;CallABike;Berlin;52.5088;13.32714;;0;0;0;0;0
+10229;Jelbi S Landsberger Allee / Nordausgang;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53019;13.45469;;1;1;0;0;0
+11102;Jelbi Schillerstraße / Wilmersdorfer Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.51002;13.30596;;1;0;1;0;0
+10343;Knesebeckstraße / Lietzenburgerstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5005749;13.32147;;;;;;
+10404;Birkenstraße / Perleberger Straße;ACTIVE;Moabit;CallABike;Berlin;52.530817;13.3475143;;0;0;0;0;0
+11109;Sonnenallee / Treptower Straße;ACTIVE;Neukölln;CallABike;Berlin;52.477989;13.448326;;0;0;0;0;0
+11118;U Tierpark / Tierpark Berlin;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.498668;13.523072;;0;0;1;0;0
+51710;Zollstockbad Hallenbad / Raderthalgürtel;ACTIVE;Zollstock;CallABike;Köln;50.90442717;6.94860283;;0;0;0;0;0
+10931;Liegnitzer Straße / Reichenberger Straße;INACTIVE;Kreuzberg;CallABike;Berlin;52.4939598;13.4350455;;;;;;
+20809;Leinpfad / Fernsicht;ACTIVE;Winterhude;SRHH;Hamburg;53.5803988;9.9995112;;0;0;0;0;0
+10928;Zossener Straße / Baruther Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49458;13.39499;;0;0;0;0;0
+10808;Jelbi Fuggerstraße / Martin-Luther-Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.49883;13.34643;;1;0;0;0;0
+10108;Jelbi Torstraße / U Rosenthaler Platz;ACTIVE;Mitte;CallABike;Berlin;52.52991;13.40339;;1;0;1;0;0
+10502;Jelbi Gedenkstätte Berliner Mauer;ACTIVE;Mitte;CallABike;Berlin;52.53535;13.39045;;1;0;0;0;0
+50720;Radstation / Johannisstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.942572;6.96026;;0;1;0;1;1
+10810;Yorckstraße / Katzbachstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.491452;13.3773609;;0;0;0;0;0
+1992;Bahnhof Fangschleuse;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.406179;13.825274;;;;;;
+10537;Friedrichstraße / Behrenstraße;ACTIVE;Mitte;CallABike;Berlin;52.51563;13.38932;;0;0;1;0;0
+10592;Jelbi Zimmerstraße / Wilhelmstraße;ACTIVE;Mitte;CallABike;Berlin;52.5074;13.38588;;1;0;0;0;0
+12001;Tesla Tor 1;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.39298;13.78798;;;;;;
+1991;Tesla Tor 2;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.3922278;13.7936475;;;;;;
+18016;Jelbi Nollendorfstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49783;13.35186;;1;0;0;0;0
+10835;Jelbi Eisenacher Straße / Nollendorfstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49727;13.34965;;1;0;0;0;0
+12008;S- Bahnhof Grünau;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.41355;13.5744;;;;;;
+12005;S-Bahnhof Friedrichshagen;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.45748;13.62536;;;;;;
+10838;Jelbi Zietenstraße / Bülowstraßen;ACTIVE;Schöneberg;CallABike;Berlin;52.49913;13.35724;;1;0;0;0;0
+50809;Reischplatz / Deutzer Freiheit;ACTIVE;Deutz;CallABike;Köln;50.93652;6.97649;;0;0;0;0;0
+12004;S-Bahnhof Wilhelmshagen;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.43898;13.72103;;;;;;
+10524;Jelbi S+U Alexanderplatz / Memhardstraße;ACTIVE;Mitte;CallABike;Berlin;52.52372;13.41127;;1;1;0;1;0
+12019;Jelbi S+U Zoologischer Garten / Jebensstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.50668;13.33134;;1;1;1;1;1
+10522;Jelbi Monbijouplatz;ACTIVE;Mitte;CallABike;Berlin;52.52308;13.39924;;1;0;0;0;0
+10205;S Prenzlauer Allee / Ahlbecker Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5438816;13.4266207;;0;1;0;0;0
+10237;Prenzlauer Allee / Krügerstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.55049;13.42948;;0;0;0;0;0
+10842;EUREF-Campus / Wasserturm;ACTIVE;Schöneberg;CallABike;Berlin;52.481098;13.356125;;0;0;0;0;0
+10219;Bötzowstraße /  Pasteurstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53279;13.43552;;0;0;0;0;0
+50620;Weißenburgstraße / Hülchratherstraße;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95401;6.96107;;0;0;0;0;0
+12020;Jelbi S+U Zoologischer Garten / Joachimsthaler;ACTIVE;Charlottenburg;CallABike;Berlin;52.50641;13.33191;;1;1;1;1;1
+10220;Fehrbelliner Straße  /  Choriner Straße;ACTIVE;Mitte;CallABike;Berlin;52.53265;13.40556;;0;0;0;0;0
+10221;U Senefelder Platz /  Schönhauser Allee;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5318711;13.4126812;;0;0;1;0;0
+50735;Victoriastraße / Tunissstraße;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94476;6.95292;;0;0;0;0;0
+11002;S-Bhf Südkreuz / Werner-Voß Damm;INACTIVE;Tempelhof;CallABike;Berlin;52.47448;13.36694;;;;;;
+50626;Innere Kanalstraße / Am Herkulesberg;ACTIVE;Altstadt-Nord;CallABike;Köln;50.9483;6.9327;;0;0;0;0;0
+50821;Kannenbäckerstraße / Studentenwerk;ACTIVE;Deutz;CallABike;Köln;50.93203;6.98895;;0;0;0;0;0
+10927;Großbeerenstraße / Wartenburgstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.495023;13.3839119;;0;0;0;0;0
+10834;Jelbi Motzstraße / Eisenacher Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.49836;13.34976;;1;0;0;0;0
+10539;Spandauer Straße / Grunerstraße;INACTIVE;Mitte;CallABike;Berlin;52.51773;13.40859;;0;0;1;0;0
+10331;Kantstraße / Leibnizstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5064215;13.3134368;;;;;;
+10338;Hindemithplatz / Giesebrechtstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5031154;13.3080509;;;;;;
+10342;Olivaer Platz / Giesebrechtstraße;INACTIVE;Charlottenburg;CallABike;Berlin;52.5006744;13.3119374;;;;;;
+10932;Blücherstraße / Baerwaldstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4928395;13.4017298;;0;0;0;0;0
+51421;Rolandstraße / Am Ohmplatz;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91853;6.95957;;0;0;0;0;0
+50811;Techn. Hochschule (Stadtbahn) / Deutz-Kalker Str.;ACTIVE;Deutz;CallABike;Köln;50.93653;6.98638;;0;0;1;0;0
+10567;Invalidenstraße / Caroline-Michaelis-Straße;ACTIVE;Mitte;CallABike;Berlin;52.53153;13.38651;;0;1;0;0;0
+51415;Trajanstr. / Titusstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.9191;6.96506;;0;0;0;0;0
+10617;Singerstraße / Andreasstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5152187;13.4308184;;0;0;0;0;0
+10636;U Frankfurter Tor / Petersburger Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51638;13.45427;;0;0;1;0;0
+10822;Albertstraße / Hauptstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.48419;13.35307;;0;0;0;0;0
+51501;Schaafenstr. / Am Rinkenpfuhl;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93512;6.94267;;0;0;0;0;0
+10564;Scharnhorststraße / Ida Von Arnim Straße;INACTIVE;Mitte;CallABike;Berlin;52.53418;13.37062;;;;;;
+10643;Wasserturm / Ostkreuz;ACTIVE;Rummelsburg;CallABike;Berlin;52.50248;13.469996;;0;1;0;1;1
+51418;Alteburger Str. / Oberländer Wall;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91658;6.96517;;0;0;0;0;0
+50712;Gereonstr. / Gereonsdriesch;ACTIVE;Altstadt-Nord;CallABike;Köln;50.9432;6.94707;;0;0;0;0;0
+10828;Mobility Hub Südkreuz III / Hildegard-Knef-Platz;ACTIVE;Schöneberg;CallABike;Berlin;52.4753511;13.3642304;;1;1;0;1;1
+51417;Bonner Wall / Zugweg;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91703;6.95598;;0;0;0;0;0
+51505;Cäcilienkloster / Cäcilienstr.;INACTIVE;Altstadt-Süd;CallABike;Köln;50.93484;6.95211;;0;0;0;0;0
+50610;Clever Str. / Theodor-Heuss-Ring;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95007;6.96293;;0;0;0;0;0
+51305;Bachemer Str. / Weyertal;ACTIVE;Lindenthal;CallABike;Köln;50.93085;6.92282;;0;0;0;0;0
+50205;Florastraße (Stadtbahn) / Neusser Straße;ACTIVE;Nippes;CallABike;Köln;50.96509;6.95372;;0;0;1;0;0
+50701;Eigelstein / Thürmchenswall;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94931;6.95743;;0;0;1;0;0
+51304;Dürener Str. / Hans-Sachs-Str.;ACTIVE;Lindenthal;CallABike;Köln;50.93126;6.91815;;0;0;0;0;0
+51318;Euskirchener Str. (Stadtbahn) / Sülzgürtel;ACTIVE;Lindenthal;CallABike;Köln;50.9172;6.91655;;0;0;1;0;0
+51007;Gummersbacher Str. / FH für öffentl. Verwaltung;ACTIVE;Kalk;CallABike;Köln;50.93909;6.99202;;0;0;0;0;0
+10637;Lembruckstraße / Rotherstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50317;13.45298;;0;0;0;0;0
+51121;Weinsbergstr. / Innere Kanalstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94082;6.92334;;0;0;0;0;0
+10805;Meinekestraße / Schaperstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49948;13.32935;;0;0;0;0;0
+51516;Waisenhausgasse / Martinsfeld;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92888;6.94974;;0;0;0;0;0
+12002;Bahnhof Fangschleuse / P+R;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.406179;13.825274;;;;;;
+10916;Jelbi Rio-Reiser-Platz;ACTIVE;Kreuzberg;CallABike;Berlin;52.49996458;13.42318462;;1;0;0;0;0
+11133;U Schönleinstraße / Kottbusser Damm;INACTIVE;Kreuzberg;CallABike;Berlin;52.49399;13.42165;;;;;;
+10329;S+U Zoologischer Garten / Hardenbergplatz;INACTIVE;Charlottenburg;CallABike;Berlin;52.5074;13.33332;;0;1;1;1;1
+10553;U Heinrich-Heine-Straße / Köpenicker Straße;ACTIVE;Mitte;CallABike;Berlin;52.510834;13.416551;;0;0;1;0;0
+26802;Denickestraße / TUHH;ACTIVE;Harburg;SRHH;Hamburg;53.4605283;9.9697692;;0;0;0;0;0
+10939;Bergmannstraße / Marheineke Markthalle;ACTIVE;Kreuzberg;CallABike;Berlin;52.48899;13.3957;;0;0;1;0;0
+51521;Bayenstr. / Harry-Blum-Platz;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92537;6.96542;;0;0;0;0;0
+51314;Kerpener Str. / Uniklinik;ACTIVE;Lindenthal;CallABike;Köln;50.92325;6.91851;;0;0;0;0;0
+51413;Maria-Hilf-Str. / Merowingerstraße;ACTIVE;Neustadt-Süd;CallABike;Köln;50.91983;6.95614;;0;0;0;0;0
+51608;Lotharstr. / Remigiusstr.;ACTIVE;Sülz;CallABike;Köln;50.91884;6.92803;;0;0;0;0;0
+51309;Robert-Koch-Str. / Bardenheuerstr.;ACTIVE;Lindenthal;CallABike;Köln;50.92663;6.92191;;0;0;0;0;0
+51118;Oskar-Jäger-Str./Gürtel (Stadtbahn);ACTIVE;Ehrenfeld;CallABike;Köln;50.93929;6.91088;;0;0;1;0;0
+10222;Heinrich-Roller-Straße / Winsstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5309248;13.4223291;;0;0;0;0;0
+11200;Puschkinallee /  Am Flutgraben;INACTIVE;Alt-Treptow;CallABike;Berlin;52.49639;13.4507;;;;;;
+10621;Boxhagener Platz / Grünberger Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51131;13.4587;;0;0;0;0;0
+10946;Ida-Wolff-Platz / Großbeerenstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.5006;13.38572;;0;0;0;0;0
+11305;Frankfurter Allee / Hubertusstraße;ACTIVE;Lichtenberg;CallABike;Berlin;52.51188382;13.49434804;;0;1;1;1;1
+10530;Jelbi S+U Alexanderplatz / Grunerstraße;ACTIVE;Mitte;CallABike;Berlin;52.52025;13.41348;;1;1;1;1;0
+10551;Leipziger Straße / Hausnummer 45;INACTIVE;Mitte;CallABike;Berlin;52.510698;13.396234;;0;0;0;0;0
+11005;Landseite vor Hangar 4 / Velo Berlin;INACTIVE;Tempelhof;CallABike;Berlin;52.48301;13.39296;;;;;;
+10244;Jelbi Münzstraße / Rochstraße;ACTIVE;Mitte;CallABike;Berlin;52.52439;13.40816;;1;0;0;0;0
+10529;Jelbi Rathausstraße / Berliner Fernsehturm;ACTIVE;Mitte;CallABike;Berlin;52.51984;13.41034;;1;1;1;1;0
+20201;Weg beim Jäger / Lufthansa 2;ACTIVE;Fuhlsbüttel;SRHH;Hamburg;53.62095;9.99762;;0;0;0;0;0
+51512;Blaubach / Waidmarkt;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93259;6.95599;;0;0;0;0;0
+10245;Jelbi Memhardstraße / Rosa-Luxemburg-Straße;ACTIVE;Mitte;CallABike;Berlin;52.52412;13.40996;;1;0;0;0;0
+10913;U Hallesches Tor / Mehringplatz;ACTIVE;Kreuzberg;CallABike;Berlin;52.4981;13.3919;;0;0;1;0;0
+11502;S Karlshorst / Treskowallee;ACTIVE;Karlshorst;CallABike;Berlin;52.48151;13.52563;;0;1;0;0;0
+11132;(offline) S+U Bhf. Hermannstraße / Sigfriedstraße;INACTIVE;Neukölln;CallABike;Berlin;52.46785402024757;13.430675241459706;;;;;;
+10945;Köthener Straße / Bernburger Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50544;13.3765;;0;0;1;0;0
+10574;Jelbi U Klosterstraße / Grunerstraße;ACTIVE;Mitte;CallABike;Berlin;52.51777;13.41205;;1;0;1;0;0
+10803;Geisbergstraße / Ettaler Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.4978154;13.3382338;;0;0;0;0;0
+50215;Amsterdamer Straße / Florastraße;ACTIVE;Nippes;CallABike;Köln;50.95971;6.96733;;0;0;0;0;0
+50619;Neusser Wall / Am Zuckerberg;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95592;6.96699;;0;0;0;0;0
+10352;U Kaiserdamm / Messedamm;INACTIVE;Westend;CallABike;Berlin;52.509808124;13.282150815;;0;1;1;0;0
+50605;Reichenspergerplatz (Stadtbahn) / Wörthstr.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95392;6.96439;;0;0;1;0;0
+50819;DB Betriebsbahnhof / Köln Deutz Feld;INACTIVE;Deutz;CallABike;Köln;50.94111;6.98477;;;;;;
+50514;Liebigstraße (Stadtbahn) / Lukasstraße;ACTIVE;Neuehrenfeld;CallABike;Köln;50.95184;6.9255;;0;0;1;0;0
+50609;Ebertplatz (Stadtbahn) / Theodor-Heuss-Ring;ACTIVE;Neustadt-Nord;CallABike;Köln;50.951;6.95864;;0;0;1;0;0
+50612;S West / Hans-Böckler-Platz;ACTIVE;Neustadt-Nord;CallABike;Köln;50.943938;6.9337466;;0;0;1;1;0
+10681;Friedenstraße / Am Friedhof;ACTIVE;Friedrichshain;CallABike;Berlin;52.52047;13.43796;;0;0;0;0;0
+50615;Aachener Str. Brabanter Str.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.9366;6.93771;;0;0;1;0;0
+50625;Riehler Platz / Am Skulputuren Park;ACTIVE;Neustadt-Nord;CallABike;Köln;50.9551;6.96672;;0;0;1;0;0
+50703;S Hansaring / Hamburger Str.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94879;6.95182;;0;1;1;1;0
+50711;Christophstr./Mediapark (Stadtbahn);ACTIVE;Altstadt-Nord;CallABike;Köln;50.94456;6.9424;;0;0;1;0;0
+50713;Börsenplatz / Gereonstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94282;6.95064;;0;0;1;0;0
+50807;Deutz/Messe (Stadtbahn) / Constantinstr.;ACTIVE;Deutz;CallABike;Köln;50.93878;6.97859;;0;0;1;0;0
+50813;Suevenstr. (Stadtbahn) / Gotenring;ACTIVE;Deutz;CallABike;Köln;50.9330518152;6.9767205464;;0;0;1;0;0
+50729;Magnusstraße / Am Friesenwall;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94032;6.94145;;0;0;1;0;0
+50818;Reitweg / Am Campus Deutz;ACTIVE;Deutz;CallABike;Köln;50.93546;6.98687;;0;0;1;0;0
+51008;Kalk Post (Stadtbahn) / Köln Arcaden;ACTIVE;Kalk;CallABike;Köln;50.93763;6.99871;;0;1;1;1;0
+51110;Piusstr. (Stadtbahn) / Franz-Geuer-Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94609;6.9257;;0;0;1;0;0
+51119;Melaten (Stadtbahn) / Brucknerstr.;ACTIVE;Lindenthal;CallABike;Köln;50.93659;6.91716;;0;0;1;0;0
+51202;Aachener Str./Gürtel (Stadtbahn) / Hülzstr.;ACTIVE;Braunsfeld;CallABike;Köln;50.93676;6.90794;;0;0;1;0;0
+51313;Gleueler Str. (Stadtbahn) / Lindenthalgürtel;ACTIVE;Lindenthal;CallABike;Köln;50.92388;6.9119;;0;0;1;0;0
+51315;Weyertal (Stadtbahn) / Zülpicher Str.;ACTIVE;Lindenthal;CallABike;Köln;50.92374;6.92626;;0;0;1;0;0
+51401;Universitätsstr. (Stadtbahn) / Aachener Str.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.93648;6.92532;;0;0;1;0;0
+51411;Ulrepforte (Stadtbahn) / Sachsenring;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92398;6.95168;;0;0;1;0;0
+51416;Ubierring (Stadtbahn) / Agrippinaufer;ACTIVE;Neustadt-Süd;CallABike;Köln;50.922675;6.966838;;0;0;1;0;0
+10526;S+U Friedrichstraße / Tränenpalast;ACTIVE;Mitte;CallABike;Berlin;52.52106;13.38678;;0;1;1;1;0
+51404;Yitzhak-Rabin-Platz / Hohenstaufenring;ACTIVE;Neustadt-Süd;CallABike;Köln;50.93301;6.93943;;0;0;1;0;0
+51422;Mobilstation / Alteburgerstraße;ACTIVE;Neustadt-Süd;CallABike;Köln;50.921306;6.961905;am 05.11.2025 an Mobilstation verlegt;0;0;1;0;0
+51502;Mauritiuskirche (Stadtbahn) / Mauritiussteinweg;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93419;6.94509;;0;0;1;0;0
+50708;Friesenstraße / Digital X;INACTIVE;Altstadt-Nord;CallABike;Köln;50.94076;6.94328;;;;;;
+51303;Wüllnerstr. / Lortzingplatz;ACTIVE;Lindenthal;CallABike;Köln;50.93157;6.91191;;0;0;0;0;0
+51307;Bachemer Str. / Theresienstr.;ACTIVE;Lindenthal;CallABike;Köln;50.92773;6.91444;;0;0;0;0;0
+12003;S-Bahnhof Erkner;INACTIVE;Berlin Gesamt;CallABike;Berlin;52.4288;13.75319;;;;;;
+51511;Poststr. (Stadtbahn) / Alte Mauer am Bach;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93083;6.95;;0;0;1;0;0
+51114;Piusstr. / Barthelstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.9431;6.92301;;0;0;0;0;0
+51009;S Trimbornstr. / Kalker Hauptstr.;ACTIVE;Kalk;CallABike;Köln;50.93697;6.99449;;0;1;0;1;0
+51603;Arnulfstr. (Stadtbahn) / Luxemburger Str.;ACTIVE;Sülz;CallABike;Köln;50.91897;6.9312;;0;0;1;0;0
+51605;Luxemburger Str. / Gottesweg;ACTIVE;Sülz;CallABike;Köln;50.91545;6.92756;;0;0;1;0;0
+51113;Weinsbergstr./Gürtel (Stadtbahn) / Melatengürtel;ACTIVE;Ehrenfeld;CallABike;Köln;50.943456;6.913175;;0;0;1;0;0
+50602;Neusser Wall / Hülchrather Str.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.9564782941;6.9615422337;;0;0;0;0;0
+51610;Manderscheider Platz / Berrenratherstraße;ACTIVE;Sülz;CallABike;Köln;50.91499;6.92194;;0;0;1;0;0
+10541;Mauerstraße / Französische Straße;INACTIVE;Mitte;CallABike;Berlin;52.5141577;13.3849578;;0;0;1;0;0
+51705;Gottesweg / Höninger Weg;ACTIVE;Zollstock;CallABike;Köln;50.9091;6.94106;;0;0;1;0;0
+10577;Jelbi Behrenstraße / Wilhelmstraße;INACTIVE;Mitte;CallABike;Berlin;52.51459;13.38167;;1;1;1;0;0
+51706;Zollstockgürtel / Bornheimer Straße;ACTIVE;Zollstock;CallABike;Köln;50.90509;6.94284;;0;0;1;0;0
+51905;Bayenthalgürtel / Alteburger Straße;ACTIVE;Bayenthal;CallABike;Köln;50.90626;6.97645;;0;0;1;0;0
+10240;Jelbi Dircksenstraße / Rochstraße;ACTIVE;Mitte;CallABike;Berlin;52.52342;13.40694;;1;0;0;0;0
+51602;Weißhausstr. (Stadtbahn) / Universitätsstr.;ACTIVE;Sülz;CallABike;Köln;50.92128;6.9328;;0;0;1;0;0
+28103;Nienstedtener Marktplatz / Nienstedtener Straße;ACTIVE;Nienstedten;SRHH;Hamburg;53.55446;9.8447;;0;0;0;0;0
+10202;Schönhauser Allee / Milastraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5452518;13.4127188;;0;0;0;0;0
+28206;S Ottensen / Thomasstraße;ACTIVE;Bahrenfeld;SRHH;Hamburg;53.56001;9.92658;;0;1;0;0;0
+20203;Alsterkrugchaussee / Preetzer Straße;ACTIVE;Fuhlsbüttel;SRHH;Hamburg;53.63262;10.01516;;0;0;0;0;0
+26401;Zum Wachtelkönig / Zaunwickenweg;ACTIVE;Neugraben-Fischbek;SRHH;Hamburg;53.47797;9.84878;;0;0;0;0;0
+51506;Hohe Str. / Sternengasse;ACTIVE;Altstadt-Süd;CallABike;Köln;50.93441;6.9562;;0;0;1;0;0
+51517;Severinstaße (Stadtbahn) / Kleine Spitzengasse;ACTIVE;Altstadt-Süd;CallABike;Köln;50.92989;6.9569;;0;0;1;0;0
+10656;Jelbi U Museumsinsel;ACTIVE;Mitte;CallABike;Berlin;52.51740792;13.39937522;;1;0;1;0;0
+11418;S Lichtenberg / Weitlingstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.510038957905046;13.497865367265847;;0;1;1;1;1
+50102;Parkgürtel / Escher Straße;ACTIVE;Bilderstöckchen;CallABike;Köln;50.96417217;6.93399561;;0;0;0;0;0
+51407;Dasselstr./Bahnhof Süd (Stadtbahn) / Moselstr.;ACTIVE;Neustadt-Süd;CallABike;Köln;50.92856;6.93603;;0;0;1;1;0
+11306;S Lichtenberg / Frankfurter Allee;ACTIVE;Lichtenberg;CallABike;Berlin;52.5112415;13.49713579;;0;1;1;1;1
+50201;Werkstattstraße / Nippes;ACTIVE;Nippes;CallABike;Köln;50.96238982;6.94384568;;0;0;0;0;0
+50202;Neusser Straße / Eckewartstraße;ACTIVE;Nippes;CallABike;Köln;50.97196508;6.95129819;;0;0;1;0;0
+11420;S Lichtenberg / Eugeniu-Botnari-Platz;INACTIVE;Rummelsburg;CallABike;Berlin;52.51102524;13.49989835;;0;1;1;1;1
+58201;Friedrich-Karl-Straße / Niehler Kirchweg;INACTIVE;Weidenpesch;CallABike;Köln;50.973992423;6.956407977;;;;;;
+11303;Fanningerstraße / Alfredstraße;INACTIVE;Lichtenberg;CallABike;Berlin;52.5147;13.49045;;0;0;0;0;0
+10443;Europacity / George-Stephenson-Straße;ACTIVE;Moabit;CallABike;Berlin;52.532552;13.364804;;0;0;0;0;0
+51601;Luxemburger Str. / Luxemburger Wall;ACTIVE;Sülz;CallABike;Köln;50.92514;6.93708;;0;0;1;1;0
+10110;Demminer Straße / Putbusser Straße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.54172967;13.39569301;;0;0;1;0;0
+10246;Märkisches Ufer / Am Köllnischen Park;ACTIVE;Mitte;CallABike;Berlin;52.51410391;13.41539007;;0;1;1;0;0
+10687;Schwartzkopffstraße / Caroline-Michaelis-Straße;ACTIVE;Mitte;CallABike;Berlin;52.53543;13.38169;;0;0;0;0;0
+28209;[Süd] August-Kirch-Straße / Max-Schmeling-Straße;CLOSED;Bahrenfeld;SRHH;Hamburg;53.58412;9.90211;;0;1;0;0;0
+10686;Marienstraße / Albrechtsstraße;ACTIVE;Mitte;CallABike;Berlin;52.52222;13.38429;;0;1;1;0;0
+10690;Fennstraße / Müllerstraße;ACTIVE;Wedding;CallABike;Berlin;52.54123;13.36795;;0;1;1;0;0
+10407;Huttenstraße / Beusselstraße;ACTIVE;Moabit;CallABike;Berlin;52.527547;13.328146;;0;0;0;0;0
+10223;Danziger Straße /  Kniprodestraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5320245;13.4409866;;0;0;0;0;0
+10210;Oderberger Straße / Choriner Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53796;13.41151;;0;0;0;0;0
+10107;U Bernauer Straße / Brunnenstraße;ACTIVE;Gesundbrunnen;CallABike;Berlin;52.5388116;13.3958316;;0;0;1;0;0
+10109;Jelbi Linienstraße / Rosenthaler Straße;ACTIVE;Mitte;CallABike;Berlin;52.529;13.40218;;1;0;1;0;0
+10201;Kopenhagener Straße / Schönhauser Allee;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.548719;13.41338;;0;1;1;0;0
+10204;Raumerstraße / Lychener Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.54349;13.41698;;0;0;0;0;0
+10207;U Eberswalder Straße / Lychener Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5409479;13.4145775;;0;0;1;0;0
+10208;S Greifswalder Straße / Greifswalder Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5403315;13.4372451;;0;1;0;0;0
+10225;Am Friedrichshain /  Hufelandstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5296773;13.4368827;;0;0;0;0;0
+10230;Bötzowstraße / Am Friedrichshain;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.52894;13.43085;;0;0;0;0;0
+10231;Prenzlauer Allee / Wörther Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53564;13.42169;;0;0;0;0;0
+10233;Ueckermünder Straße /  Malmöer Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.55302;13.40302;;0;0;0;0;0
+10235;Schönhauser Allee / Bornholmer Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.55342;13.41419;;0;0;0;0;0
+10236;Humannplatz / Stahlheimer Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.54984;13.42194;;0;0;0;0;0
+10306;Helmholtzstraße / Pascalstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5215873;13.3245706;;0;0;0;0;0
+10309;Dovestraße / Salzufer;ACTIVE;Charlottenburg;CallABike;Berlin;52.51987;13.32022;;0;0;0;0;0
+10311;U Richard-Wagner-Platz / Otto-Suhr-Allee;ACTIVE;Charlottenburg;CallABike;Berlin;52.517618;13.3070424;;0;0;1;0;0
+10314;Einsteinufer / Marchstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5168;13.32458;;0;0;0;0;0
+10316;Otto-Suhr-Allee / Cauerstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5147388;13.315478;;0;0;0;0;0
+10319;U Ernst-Reuter-Platz / Marchstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5132403;13.3227467;;0;0;1;0;0
+10321;Technische Universität Berlin / Straße des 17. Juni;ACTIVE;Charlottenburg;CallABike;Berlin;52.5124797;13.3273065;;0;0;0;0;0
+10323;Herderstraße / Schillerstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.510644;13.316588;;0;0;0;0;0
+10324;Jelbi Alte Schönhauser Straße;ACTIVE;Mitte;CallABike;Berlin;52.52651;13.40772;;1;0;1;0;0
+10328;Schlüterstraße / Pestalozzistraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5075171;13.317857;;0;0;0;0;0
+10346;Jelbi U Bismarckstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.51122;13.30519;;1;0;1;0;0
+10334;S Savignyplatz / Knesebeckstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5051709;13.3222156;;0;0;0;0;0
+10332;Jelbi Pestalozzistraße / Wilmersdorfer Straße;ACTIVE;Charlottenburg;CallABike;Berlin;52.5079;13.30596;;1;0;1;0;0
+10348;Pascalstraße / Schlesingerstraße;ACTIVE;Charlottenburg;CallABike;Berlin;52.52324;13.32389;;0;0;0;0;0
+10401;Perleberger Straße / Stephanstraße;ACTIVE;Moabit;CallABike;Berlin;52.53455;13.35413;;0;0;0;0;0
+10403;U Birkenstraße / Wilhelmshavener Straße;ACTIVE;Moabit;CallABike;Berlin;52.5322039;13.3414123;;0;0;1;0;0
+10406;Bremer Straße / Bugenhagenstraße;ACTIVE;Moabit;CallABike;Berlin;52.5283564;13.3389365;;0;0;0;0;0
+10409;Rathenower Straße / Turmstraße;ACTIVE;Moabit;CallABike;Berlin;52.52725;13.35485;;0;0;0;0;0
+10411;Invalidenstraße / Lesser-Ury-Weg;ACTIVE;Moabit;CallABike;Berlin;52.5241951;13.3615476;;0;0;0;0;0
+10414;Alt-Moabit / Gotzkowskystraße;ACTIVE;Moabit;CallABike;Berlin;52.5238916;13.3312521;;0;0;0;0;0
+10419;Agricolastraße / Jagowstraße;ACTIVE;Moabit;CallABike;Berlin;52.5204057;13.3331913;;0;0;0;0;0
+10418;Jelbi S Bellevue;ACTIVE;Hansaviertel;CallABike;Berlin;52.520263;13.346884;;1;1;0;0;0
+10424;Siegessäule / Altonaer Straße;ACTIVE;Tiergarten;CallABike;Berlin;52.51674;13.34458;;0;0;0;0;0
+10425;Klingelhöferstraße / Stülerstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.50934;13.3511;;0;0;0;0;0
+10427;Matthäikirchplatz / Kulturforum;ACTIVE;Tiergarten;CallABike;Berlin;52.5087642;13.3682692;;0;0;0;0;0
+10428;Budapester Straße / Zoo Aquarium;ACTIVE;Tiergarten;CallABike;Berlin;52.50606;13.34245;;0;0;0;0;0
+10429;Lützowplatz / Karl-Heinrich-Ulrichsstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.5039922;13.3527391;;0;0;0;0;0
+10430;Magdeburger Platz / Kluckstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.5030942;13.3612687;;0;0;0;0;0
+10433;Kleiststraße / vor Hausnummer 3-6;INACTIVE;Schöneberg;CallABike;Berlin;52.5004443;13.3505833;;0;0;0;0;0
+10432;Jelbi Kalckreuthstraße / Kleiststraße;ACTIVE;Schöneberg;CallABike;Berlin;52.5005;13.34797;;1;0;0;0;0
+10434;U Bülowstraße / U Kurfürstenstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.499;13.36261;;0;0;1;0;0
+10437;Lehrter Straße /  Kruppstraße;ACTIVE;Moabit;CallABike;Berlin;52.53347;13.35933;;0;0;0;0;0
+10439;Burggrafenstraße / Wichmannstraße;ACTIVE;Tiergarten;CallABike;Berlin;52.5058109;13.345913;;0;0;0;0;0
+10503;Fehrbellinerstraße / Anklamer Straße;ACTIVE;Mitte;CallABike;Berlin;52.5347231;13.4002679;;0;0;0;0;0
+10504;Caroline-Michaelis-Straße /  Julie-Wolfthorn-Straß;ACTIVE;Mitte;CallABike;Berlin;52.53286;13.38456;;0;0;0;0;0
+10505;S Nordbahnhof / Invalidenstraße;ACTIVE;Mitte;CallABike;Berlin;52.5319086;13.3882087;;0;1;0;0;0
+10506;Pappelplatz / Invalidenstraße;ACTIVE;Mitte;CallABike;Berlin;52.5323149;13.3943939;;0;0;0;0;0
+10507;Weinbergspark / Brunnenstraße;ACTIVE;Mitte;CallABike;Berlin;52.53245;13.39918;;0;0;0;0;0
+10509;U Rosenthaler Platz / Weinbergsweg;ACTIVE;Mitte;CallABike;Berlin;52.53063;13.40206;;0;0;1;0;0
+10513;U Oranienburger Tor / Linienstraße;ACTIVE;Mitte;CallABike;Berlin;52.526346;13.3881658;;0;0;1;0;0
+10542;Markgrafenstraße / Anton-Wilhelm-Amo-Straße;ACTIVE;Mitte;CallABike;Berlin;52.512395;13.393245;;0;0;1;0;0
+10600;Am Friedrichshain / Friedenstraße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.5282;13.4247;;0;0;0;0;0
+10599;Jelbi Burgstraße / Friedrichsbrücke;ACTIVE;Mitte;CallABike;Berlin;52.52119;13.40063;;1;1;0;0;0
+10597;Jelbi Hinter dem Gießhaus / Am Kupfergraben;ACTIVE;Mitte;CallABike;Berlin;52.51924;13.39696;;1;0;0;0;0
+10598;Jelbi Spandauer Straße / Heiligegeistkirchplatz;ACTIVE;Mitte;CallABike;Berlin;52.521;13.40373;;1;1;0;0;0
+10523;Jelbi Neue Schönhauser Straße / Rosenthaler Straße;ACTIVE;Mitte;CallABike;Berlin;52.5247;13.40383;;1;1;1;0;0
+10518;Jelbi U Weinmeisterstraße;ACTIVE;Mitte;CallABike;Berlin;52.52513;13.4059;;1;0;1;0;0
+10558;Heinrich-Heine-Straße / Annenstraße;ACTIVE;Mitte;CallABike;Berlin;52.5081292;13.4140706;;0;0;0;0;0
+10559;Bethaniendamm / Köpenicker Straße;ACTIVE;Mitte;CallABike;Berlin;52.50759;13.42808;;0;0;0;0;0
+10562;Oberwallstraße / Jägerstraße;ACTIVE;Mitte;CallABike;Berlin;52.5143577;13.39711926;;0;0;0;0;0
+10549;Jelbi U Potsdamer Platz / Leipziger Platz;ACTIVE;Mitte;CallABike;Berlin;52.50992;13.37947;;1;0;1;0;0
+10565;Jelbi S Hackescher Markt;ACTIVE;Mitte;CallABike;Berlin;52.52259;13.40317;;1;1;0;0;0
+10546;Jelbi U Anton-Wilhelm-Amo-Straße;ACTIVE;Mitte;CallABike;Berlin;52.5116601;13.3838622;;1;0;1;0;0
+10569;Jelbi Taubenstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.51296;13.38924;;1;0;1;0;0
+10573;Jelbi Charité Campus Mitte / Charitéplatz;ACTIVE;Mitte;CallABike;Berlin;52.5243408;13.3768549;;1;0;0;0;0
+10580;Jelbi Voßstraße / Gertrud-Kolmar-Straße;ACTIVE;Mitte;CallABike;Berlin;52.51101;13.38132;;1;0;0;0;0
+10586;Jelbi Mauerstraße / Behrenstraße;ACTIVE;Mitte;CallABike;Berlin;52.51517;13.38447;;1;0;1;0;0
+10581;Jelbi Karlplatz;ACTIVE;Mitte;CallABike;Berlin;52.52282;13.37931;;1;0;0;0;0
+10588;Jelbi Jägerstraße;ACTIVE;Mitte;CallABike;Berlin;52.51373;13.38761;;1;0;0;0;0
+10578;Jelbi Gertrud-Kolmar-Straße / Hannah-Arendt-Straße;ACTIVE;Mitte;CallABike;Berlin;52.51337;13.38024;;1;0;0;0;0
+10576;Jelbi Ebertstraße / Behrenstraße;ACTIVE;Mitte;CallABike;Berlin;52.51423;13.37726;;1;0;0;0;0
+10589;Jelbi Mauerstraße / Taubenstraße;ACTIVE;Mitte;CallABike;Berlin;52.51307;13.38535;;1;0;1;0;0
+10593;Jelbi Krausenstraße / Mauerstraße;ACTIVE;Mitte;CallABike;Berlin;52.5094;13.38857;;1;0;1;0;0
+10601;Jelbi Landsberger Allee / Petersburger Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5272657;13.4493373;;1;0;0;0;0
+10603;Mollstraße / Büschingstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5229745;13.4271705;;0;0;0;0;0
+10604;Platz der Vereinten Nationen / Friedenstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.52359;13.43287;;0;0;0;0;0
+10605;Straßmannstraße / Richard-Sorge-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5215547;13.4472039;;0;0;0;0;0
+10606;Petersburger Platz / Mühsamstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5201217;13.450833;;0;0;0;0;0
+10590;Jelbi Glinkastraße / Anton-Wilhelm-Amo-Straße;ACTIVE;Mitte;CallABike;Berlin;52.51191;13.38699;;1;0;1;0;0
+10609;U Strausberger Platz / Karl-Marx-Allee;ACTIVE;Friedrichshain;CallABike;Berlin;52.5184112;13.4301424;;0;0;1;0;0
+10618;Straße der Pariser Kommune / Rüdersdorfer Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51336;13.43972;;0;0;0;0;0
+10622;Boxhagener Straße / Colbestraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51156;13.46307;;0;0;0;0;0
+10623;Gürtelstraße / Oderstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.5092719;13.4732536;;0;0;0;0;0
+10615;Schleidenplatz / Waldeyerstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51484;13.4737;;0;1;0;0;0
+10624;S Ostbahnhof / Bahnhofsvorplatz;ACTIVE;Friedrichshain;CallABike;Berlin;52.50999;13.43302;;0;1;0;1;1
+10616;S+U Frankfurter Allee / Ring Center;ACTIVE;Lichtenberg;CallABike;Berlin;52.51339;13.47601;;0;1;1;0;0
+10614;U Samariter Straße / Frankfurter Allee;ACTIVE;Friedrichshain;CallABike;Berlin;52.51463376;13.46501157;;0;0;1;0;0
+10613;Frankfurter Allee / Proskauer Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.515434;13.459949;;0;0;0;0;0
+10627;Gyphiusstraße / Sonntagstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.508035;13.463355;;0;0;0;0;0
+10646;Scharnweberstraße / Jungstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.51276;13.46687;;0;0;0;0;0
+10648;Simplonstraße / Holteistraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50602;13.4636;;0;0;0;0;0
+10649;DB Systel / Kynaststraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.49717;13.46686;;0;0;0;0;0
+10647;Krossener Straße / Boxhagener Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50976;13.46459;;0;0;0;0;0
+10650;Jelbi S Treptower Park/Martin-Hoffmann-Straße;ACTIVE;Alt-Treptow;CallABike;Berlin;52.4943;13.46049;;1;1;0;0;0
+10640;Corinthstraße / Bödikerstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.49956;13.46302;;0;0;0;0;0
+10628;Jelbi Wühlischstraße / Böcklinstraße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50722;13.46717;;;;;;
+10806;U Viktoria-Luise-Platz / Motzstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49603;13.34303;;0;0;1;0;0
+10811;Barbarossaplatz / Eisenacher Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.4916882;13.3493918;;0;0;1;0;0
+10812;U Kleistpark / Hauptstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.490553;13.36066;;0;0;1;0;0
+10817;Belziger Straße / Akazienstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.4877906;13.3553476;;0;0;0;0;0
+10818;Gothaer Straße / Wartburgstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.4869551;13.3475732;;0;0;0;0;0
+10825;Leuthener Platz / Gustav-Müller-Straße;ACTIVE;Schöneberg;CallABike;Berlin;52.4813085;13.3625856;;0;0;0;0;0
+10829;Bülowstraße / Schöneberger Wiese;ACTIVE;Schöneberg;CallABike;Berlin;52.49683;13.36699;;0;0;0;0;0
+10815;Bautzener Platz / Hochkirchstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.489026;13.369336;;0;0;0;0;0
+10833;U Wittenbergplatz / Tauentzienstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.50286;13.34276;;0;0;1;0;0
+10841;Jelbi Winterfeldplatz;ACTIVE;Schöneberg;CallABike;Berlin;52.49711;13.35415;;1;0;1;0;0
+10900;Niederkirchnerstraße / Stresemannstraße;ACTIVE;Mitte;CallABike;Berlin;52.50711;13.37945;;0;0;0;0;0
+10840;Jelbi U Bülowstraße;ACTIVE;Schöneberg;CallABike;Berlin;52.49746;13.3627;;1;0;1;0;0
+10901;Axel-Springer-Straße / Rudi-Dutschke-Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50728;13.39795;;0;0;0;0;0
+10902;Oranienstraße / Waldeckpark;ACTIVE;Kreuzberg;CallABike;Berlin;52.506179;13.401809;;0;0;0;0;0
+10908;Köpenicker Straße / Eisenbahnstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.5045783;13.4344447;;0;0;0;0;0
+10953;Jelbi U Schönleinstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.49307;13.42143;;1;0;1;0;0
+10935;U Mehringdamm / Gneisenaustraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4928412;13.3881336;;0;0;1;0;0
+10936;U Gneisenaustraße / Zossenerstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4915609;13.3942223;;0;0;1;0;0
+10938;Mehringdamm / Bergmannstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4899408;13.3867201;;0;0;0;0;0
+10942;Kopischstraße / Fidicinstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4870662;13.3894962;;0;0;0;0;0
+10955;Jelbi Klinikum Am Urban / Planufer;ACTIVE;Kreuzberg;CallABike;Berlin;52.494574;13.410965;;0;0;0;0;0
+10907;Mariannenplatz / Wrangelstraße;ACTIVE;Kreuzberg;CallABike;Berlin;52.50487;13.42689;;0;0;0;0;0
+10923;Reichenberger Straße / Lausitzer Straße;ACTIVE;Kreuzberg;CallABike;Berlin;52.4964305;13.4275433;;0;0;0;0;0
+11116;Jelbi Herrfurthplatz Ost;ACTIVE;Neukölln;CallABike;Berlin;52.47739;13.42272;;1;0;0;0;0
+11003;Dudenstraße / Boelckestraße;ACTIVE;Tempelhof;CallABike;Berlin;52.4849;13.37683;;0;0;0;0;0
+11301;Rathausstraße / Normannenstraße;ACTIVE;Lichtenberg;CallABike;Berlin;52.51596;13.47943;;0;0;0;0;0
+11403;Kaskelstraße / Pfarrstraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.50479;13.47671;;0;0;0;0;0
+11404;Kaskelstraße /  S Nöldnerplatz;ACTIVE;Rummelsburg;CallABike;Berlin;52.5034;13.48346;;0;1;0;0;0
+11121;Hirschberger Straße / Krummhübler Straße;ACTIVE;Rummelsburg;CallABike;Berlin;52.50487;13.473;;0;0;0;0;0
+11417;Archibaldweg / S Nöldnerplatz;ACTIVE;Rummelsburg;CallABike;Berlin;52.5028;13.48493;;0;1;0;0;0
+11401;Jelbi S+U Lichtenberg;ACTIVE;Rummelsburg;CallABike;Berlin;52.510737;13.500945;;1;0;1;0;1
+11415;Franz-Mett-Straße / Am Tierpark;INACTIVE;Friedrichsfelde;CallABike;Berlin;52.501228;13.520805;;0;0;0;0;0
+11416;Urban Living / Volkradstraße;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.499349;13.507971;;0;0;0;0;0
+12013;S Bbf Rummelsburg / Hönower Weg;ACTIVE;Friedrichsfelde;CallABike;Berlin;52.49351;13.49901;;0;1;0;0;0
+12016;Hönower Wiesenweg / Blockdammweg;INACTIVE;Rummelsburg;CallABike;Berlin;52.48447;13.50583;;0;0;0;0;0
+11413;Marie-Curier-Allee / Bietzkestraße;ACTIVE;Rummelsburg;CallABike;Berlin;52.50511;13.50058;;0;0;0;0;0
+12024;Jelbi Kienitzer Straße;ACTIVE;Neukölln;CallABike;Berlin;52.47527;13.41922;;1;0;0;0;0
+12026;Jelbi Leinestraße;ACTIVE;Neukölln;CallABike;Berlin;52.47249;13.41999;;1;0;0;0;0
+12017;Jelbi S+U Hauptbahnhof / Washingtonplatz;ACTIVE;Moabit;CallABike;Berlin;52.52369;13.37076;;1;1;0;1;1
+12027;Jelbi Eingang Crashgate;ACTIVE;Neukölln;CallABike;Berlin;52.47066;13.42035;;1;0;0;0;0
+50604;Weißenburgstr. / Neusser Platz;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95416;6.95747;;0;0;0;0;0
+50606;Konrad-Adenauer-Ufer / Oppenheimstr.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95337;6.9693;;0;0;0;0;0
+50607;Kasparstr. / Balthasarstr.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95255;6.95382;;0;0;0;0;0
+50206;Niehler Straße / Florastraße;ACTIVE;Nippes;CallABike;Köln;50.96359;6.95865;;0;0;0;0;0
+50212;Hartwigstr. / Nohlstr.;ACTIVE;Nippes;CallABike;Köln;50.95842;6.94581;;0;0;0;0;0
+50213;Merheimer Str. / Sechzigstr.;ACTIVE;Nippes;CallABike;Köln;50.95991;6.94898;;0;0;0;0;0
+50216;Kuenstraße / Niehlerstraße;ACTIVE;Nippes;CallABike;Köln;50.96124;6.95867;;0;0;0;0;0
+50512;Pettenkoferstr. / Liebigstr.;ACTIVE;Neuehrenfeld;CallABike;Köln;50.9561;6.9332;;0;0;0;0;0
+50601;Lentstr. / Lentpark;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95849;6.96361;;0;0;0;0;0
+50603;Wevelinghovener Str. / Wickrather Str.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95425;6.95214;;0;0;0;0;0
+50608;Sedanstr. / Belfortstr.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.95175;6.9639;;0;0;0;0;0
+50611;Maybachstr. / Im Mediapark;ACTIVE;Neustadt-Nord;CallABike;Köln;50.94699;6.94482;;0;0;0;0;0
+50702;Dagobertstr. / Hochschule für Musik und Tanz;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94821;6.96075;;0;0;0;0;0
+50704;Eigelstein / Weidengasse;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94749;6.95661;;0;0;0;0;0
+50706;Ritterstr. / Eintrachtstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.9463528184;6.9530672645;;0;0;0;0;0
+50707;Victoriastr. / Klingelpütz;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94529;6.95071;;0;0;0;0;0
+50616;Brüsseler Str. / Neue Maastrichter Str.;ACTIVE;Neustadt-Nord;CallABike;Köln;50.93906232447211;6.934753293578076;;0;0;0;0;0
+10250;Schützenstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.50840567;13.39017742;;0;0;1;0;0
+10254;Linienstraße / Kleine Hamburger Straße;ACTIVE;Mitte;CallABike;Berlin;52.52805726;13.39490056;;0;0;0;0;0
+10252;Unter den Linden / Otto-Weiß-Haus;ACTIVE;Mitte;CallABike;Berlin;52.51693281;13.38418608;;0;1;1;0;0
+50714;Magnusstr. / Friesenstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94097;6.94567;;0;0;0;0;0
+50716;Ehrenstr. / Benesisstr.;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93827;6.94246;;0;0;0;0;0
+10255;Linienstraße / Volkshochschule Berlin Mitte;ACTIVE;Mitte;CallABike;Berlin;52.52835417;13.39624514;;0;0;0;0;0
+10256;Kastanienallee / Oderberger Straße;ACTIVE;Prenzlauer Berg;CallABike;Berlin;52.53845108;13.40985964;;0;0;0;0;0
+50728;Gereonshof / Am Hildeboldplatz;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94288;6.94164;;0;0;0;0;0
+50733;Komödienstraße / An der Römischen Stadtmauer;ACTIVE;Altstadt-Nord;CallABike;Köln;50.94163;6.95301;;0;0;0;0;0
+50731;Auf dem Berlich / Am DuMont Brunnen;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93897;6.94785;;0;0;0;0;0
+50812;Betzdorfer Straße / Gießener Straße;ACTIVE;Deutz;CallABike;Köln;50.93614;6.98939;;0;0;0;0;0
+51106;Stammstr. / Gutenbergstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94856;6.92476;;0;0;0;0;0
+50730;Apostelnkloster / Am Pastor-Könn-Platz;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93652;6.9441;;0;0;0;0;0
+50732;Glockengasse / Am Opernbrunnen;ACTIVE;Altstadt-Nord;CallABike;Köln;50.93824;6.9527;;0;0;0;0;0
+50810;LANXESS arena / Deutz-Kalker Straße;ACTIVE;Deutz;CallABike;Köln;50.93722;6.98246;;0;0;0;0;0
+51115;Vogelsanger Str. / Innere Kanalstr.;ACTIVE;Ehrenfeld;CallABike;Köln;50.94304;6.92641;;0;0;0;0;0
+51320;Sülzgürtel / Zülpicher Straße;ACTIVE;Lindenthal;CallABike;Köln;50.92019;6.91524;;0;0;1;0;0
+51122;Venloerstraße / Gutenbergstraße;ACTIVE;Ehrenfeld;CallABike;Köln;50.94702;6.92329;;0;0;0;0;0
+51123;Vogelsangerstraße / Mechternstraße;ACTIVE;Ehrenfeld;CallABike;Köln;50.94528;6.92119;;0;0;0;0;0
+51308;Gleueler Str. / Gleibelstr.;ACTIVE;Lindenthal;CallABike;Köln;50.92794;6.91833;;0;0;0;0;0
+51317;Münstereifeler Str. / Münstereifeler Platz;ACTIVE;Lindenthal;CallABike;Köln;50.9192;6.92274;;0;0;0;0;0
+51319;An St. Laurentius / Weyertal;ACTIVE;Lindenthal;CallABike;Köln;50.92881;6.92436;;0;0;0;0;0
+51316;Lindenburg (Stadtbahn) / Speestr.;ACTIVE;Lindenthal;CallABike;Köln;50.92184;6.92087;;0;0;1;0;0
+20104;Tangstedter Landstraße / Asklepios Klinik Nord;ACTIVE;Langenhorn;SRHH;Hamburg;53.67546;10.02849;;0;0;0;0;0
+51322;Klosterstraße / Dürenerstraße;ACTIVE;Lindenthal;CallABike;Köln;50.93035;6.91485;;0;0;0;0;0
+51323;Euskirchenerstraße / Auerbachplatz;ACTIVE;Lindenthal;CallABike;Köln;50.91876;6.91811;;0;0;0;0;0
+51321;Friedrich-Schmidt-Str. / Lortzingstr.;ACTIVE;Lindenthal;CallABike;Köln;50.93435;6.91136;;0;0;0;0;0
+51324;Nikolausstraße / Redwitzstraße;ACTIVE;Lindenthal;CallABike;Köln;50.921086;6.924896;;0;0;0;0;0
+51403;Lindenstr. / Jean-Claude-Letist-Platz;ACTIVE;Neustadt-Süd;CallABike;Köln;50.93397;6.93615;;0;0;0;0;0
+10445;Jelbi Katharina-Paulus-Straße / Alt Moabit;ACTIVE;Moabit;CallABike;Berlin;52.52268;13.36729;;1;1;1;1;1
+10632;Jelbi Mühlenstraße / Hedwig-Wachenheim-Straße;ACTIVE;Friedrichshain;CallABike;Berlin;52.50405656;13.44237971;;1;0;0;0;0
+10563;Wallstraße / Neue Roßstraße;ACTIVE;Mitte;CallABike;Berlin;52.511889914;13.408570867;;0;0;1;0;0
+51103;Clarenbachstift (Stadtbahn) / Aachener Str.;ACTIVE;Ehrenfeld;CallABike;Köln;50.937457;6.894993;;0;0;1;0;0
+10557;Jelbi Zimmerstraße / Friedrichstraße;ACTIVE;Mitte;CallABike;Berlin;52.50768;13.39079;;1;0;1;0;0
+10653;Jelbi Breite Straße / Schlossplatz;ACTIVE;Mitte;CallABike;Berlin;52.516;13.40321;;1;0;0;0;0
+10420;Jelbi Platz des 18. März / Ahornsteig;ACTIVE;Tiergarten;CallABike;Berlin;52.51602;13.37589;;1;0;0;0;0
+10534;Jelbi S+U  Brandenburger Tor / Pariser Platz;ACTIVE;Mitte;CallABike;Berlin;52.51661;13.38009;;1;1;1;0;0
+55701;Alter Militärring (Stadtbahn) / Auf dem Hügel;ACTIVE;Müngersdorf;CallABike;Köln;50.938027;6.880733;;0;0;1;0;0
