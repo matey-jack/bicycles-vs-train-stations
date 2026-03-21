@@ -67,50 +67,55 @@ fun bearingToCompass(deg: Double): String {
     return points[((deg + 11.25) / 22.5).toInt() % 16]
 }
 
-fun readStations(): Station {
-    // Read Berlin Hbf coordinates from CSV
-    val csvLines =
-        object {}.javaClass
-            .getResourceAsStream("/station-coordinates.csv")!!
-            .bufferedReader()
-            .readLines()
-    val values = csvLines[1].split(",")
-    val berlinMainStation = Station(
-        "Berlin Hbf",
-        GeoPoint(lat = parseDms(values[1]), lon = parseDms(values[2]))
-    )
-    return berlinMainStation
+fun readStations(): List<Station> {
+    return File("station-data/stop-place-locations-berlin.csv")
+        .readLines()
+        .drop(1) // skip header
+        .map { line ->
+            // Format: "name",longitude,latitude  (name may be quoted)
+            val parts = line.split(",")
+            val name = parts[0].trim('"')
+            val lon = parts[1].toDouble()
+            val lat = parts[2].toDouble()
+            Station(name, GeoPoint(lat = lat, lon = lon))
+        }
 }
 
 fun main() {
     val n = 3
-    val berlinMainStation = readStations()
+    val stations = readStations()
     val locations = readTrafficCellLocations()
 
-    val closest = locations.map {
-        TrafficCellNearStation(berlinMainStation, it)
-    }
-        .sortedBy { it.distanceKm }.take(n)
-    val closestH3s = closest.map { it.trafficCell.h3 }.toSet()
-    val countsByH3 = readTrafficCellCounts(closestH3s)
+    // Pre-compute counts for all H3 cells referenced by any station's top-3
+    val allClosestH3s = stations.flatMap { station ->
+        locations.map { TrafficCellNearStation(station, it) }
+            .sortedBy { it.distanceKm }.take(n)
+            .map { it.trafficCell.h3 }
+    }.toSet()
+    val countsByH3 = readTrafficCellCounts(allClosestH3s)
 
-
-    // Print results
-    println("Berlin Hbf: lat=%.6f, lon=%.6f".format(berlinMainStation.location.lat, berlinMainStation.location.lon))
-    println("\nThe $n closest locations:")
-    println("%-5s %-20s %-14s %-10s %-5s %s".format("Rank", "H3", "Distance (km)", "Bearing (°)", "Dir", "Count"))
-    closest.forEachIndexed { index, loc ->
-        val count = countsByH3[loc.trafficCell.h3] ?: 0L
-        val compass = bearingToCompass(loc.bearingDeg)
-        println(
-            "%-5d %-20s %-14.3f %-10.1f %-5s %d".format(
-                index + 1,
-                loc.trafficCell.h3,
-                loc.distanceKm,
-                loc.bearingDeg,
-                compass,
-                count
-            )
-        )
+    val outputFile = File("berlin-stations-bike-traffic.csv")
+    val header = "station_name,lat,lon," +
+            "cell1_distance_km,cell1_count," +
+            "cell2_distance_km,cell2_count," +
+            "cell3_distance_km,cell3_count"
+    outputFile.printWriter().use { writer ->
+        writer.println(header)
+        for (station in stations) {
+            val closest = locations.map { TrafficCellNearStation(station, it) }
+                .sortedBy { it.distanceKm }.take(n)
+            val row = buildString {
+                append('"'); append(station.name); append('"')
+                append(','); append("%.7f".format(station.location.lat))
+                append(','); append("%.7f".format(station.location.lon))
+                for (cell in closest) {
+                    val count = countsByH3[cell.trafficCell.h3] ?: 0L
+                    append(','); append("%.4f".format(cell.distanceKm))
+                    append(','); append(count)
+                }
+            }
+            writer.println(row)
+        }
     }
+    println("Written ${stations.size} stations to ${outputFile.path}")
 }
