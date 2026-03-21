@@ -1,13 +1,31 @@
-package ebuparser
-
 import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import java.io.File
 import kotlin.math.*
+
+val mapper = jacksonObjectMapper()
 
 data class GeoPoint(
     val lat: Double,
     val lon: Double,
 )
+
+data class Station(
+    val name: String,
+    val location: GeoPoint,
+)
+
+data class TrafficCell(
+    val h3: String,
+    val location: GeoPoint,
+)
+
+data class TrafficCellNearStation(
+    val station: Station,
+    val trafficCell: TrafficCell,
+) {
+    val distanceKm: Double = haversineKm(station.location, trafficCell.location)
+    val bearingDeg: Double =     bearingDeg(station.location, trafficCell.location)
+}
 
 fun parseDms(dms: String): Double {
     val regex = Regex("""(\d+)°(\d+)'(\d+)"([NSEW])""")
@@ -26,7 +44,7 @@ fun haversineKm(
     val dLon = Math.toRadians(b.lon - a.lon)
     val h =
         sin(dLat / 2).pow(2) +
-            cos(Math.toRadians(a.lat)) * cos(Math.toRadians(b.lat)) * sin(dLon / 2).pow(2)
+                cos(Math.toRadians(a.lat)) * cos(Math.toRadians(b.lat)) * sin(dLon / 2).pow(2)
     return 2 * r * asin(sqrt(h))
 }
 
@@ -44,13 +62,12 @@ fun bearingDeg(
 }
 
 fun bearingToCompass(deg: Double): String {
-    val points = arrayOf("N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW")
+    val points =
+        arrayOf("N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW")
     return points[((deg + 11.25) / 22.5).toInt() % 16]
 }
 
-fun main() {
-    val n = 10
-
+fun readStations(): Station {
     // Read Berlin Hbf coordinates from CSV
     val csvLines =
         object {}.javaClass
@@ -58,44 +75,42 @@ fun main() {
             .bufferedReader()
             .readLines()
     val values = csvLines[1].split(",")
-    val berlinMainStationLoc = GeoPoint(lat = parseDms(values[1]), lon = parseDms(values[2]))
+    val berlinMainStation = Station(
+        "Berlin Hbf",
+        GeoPoint(lat = parseDms(values[1]), lon = parseDms(values[2]))
+    )
+    return berlinMainStation
+}
 
-    // Read all locations from quelle-ziel-zellen.json
-    val mapper = jacksonObjectMapper()
-    val zellenNode = mapper.readTree(File("bewegunsdaten-berlin/quelle-ziel-zellen.json"))
-    val features = zellenNode["features"]
+fun main() {
+    val n = 3
+    val berlinMainStation = readStations()
+    val locations = readTrafficCellLocations()
 
-    data class Location(val h3: String, val point: GeoPoint, val distanceKm: Double, val bearingDeg: Double)
-
-    val locations =
-        features.map { feature ->
-            val h3 = feature["properties"]["h3"].asText()
-            val coords = feature["geometry"]["coordinates"]
-            val point = GeoPoint(lat = coords[1].asDouble(), lon = coords[0].asDouble())
-            Location(h3, point, haversineKm(berlinMainStationLoc, point), bearingDeg(berlinMainStationLoc, point))
-        }
-
-    val closest = locations.sortedBy { it.distanceKm }.take(n)
-    val closestH3s = closest.map { it.h3 }.toSet()
-
-    // Sum counts from quelle-ziel-statistiken.json for closest locations (as org or dst)
-    val countsByH3 = mutableMapOf<String, Long>()
-    val statsNode = mapper.readTree(File("bewegunsdaten-berlin/quelle-ziel-statistiken.json"))
-    for (stat in statsNode) {
-        val orgH3 = stat["org_h3"].asText()
-        val dstH3 = stat["dst_h3"].asText()
-        val count = stat["count"].asLong()
-        if (orgH3 in closestH3s) countsByH3[orgH3] = (countsByH3[orgH3] ?: 0L) + count
-        if (dstH3 in closestH3s) countsByH3[dstH3] = (countsByH3[dstH3] ?: 0L) + count
+    val closest = locations.map {
+        TrafficCellNearStation(berlinMainStation, it)
     }
+        .sortedBy { it.distanceKm }.take(n)
+    val closestH3s = closest.map { it.trafficCell.h3 }.toSet()
+    val countsByH3 = readTrafficCellCounts(closestH3s)
+
 
     // Print results
-    println("Berlin Hbf: lat=%.6f, lon=%.6f".format(berlinMainStationLoc.lat, berlinMainStationLoc.lon))
+    println("Berlin Hbf: lat=%.6f, lon=%.6f".format(berlinMainStation.location.lat, berlinMainStation.location.lon))
     println("\nThe $n closest locations:")
     println("%-5s %-20s %-14s %-10s %-5s %s".format("Rank", "H3", "Distance (km)", "Bearing (°)", "Dir", "Count"))
     closest.forEachIndexed { index, loc ->
-        val count = countsByH3[loc.h3] ?: 0L
+        val count = countsByH3[loc.trafficCell.h3] ?: 0L
         val compass = bearingToCompass(loc.bearingDeg)
-        println("%-5d %-20s %-14.3f %-10.1f %-5s %d".format(index + 1, loc.h3, loc.distanceKm, loc.bearingDeg, compass, count))
+        println(
+            "%-5d %-20s %-14.3f %-10.1f %-5s %d".format(
+                index + 1,
+                loc.trafficCell.h3,
+                loc.distanceKm,
+                loc.bearingDeg,
+                compass,
+                count
+            )
+        )
     }
 }

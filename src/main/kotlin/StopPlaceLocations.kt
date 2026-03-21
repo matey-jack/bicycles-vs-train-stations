@@ -1,5 +1,3 @@
-package ebuparser
-
 import org.jdom2.Element
 import org.jdom2.Namespace
 import org.jdom2.input.SAXBuilder
@@ -9,7 +7,7 @@ private val NS = Namespace.getNamespace("netex", "http://www.netex.org.uk/netex"
 
 data class StopPlace(val name: String)
 
-data class Location(val stopPlaceName: String, val longitude: Double, val latitude: Double)
+data class StopLocation(val stopPlaceName: String, val longitude: Double, val latitude: Double)
 
 fun Element.child(localName: String): Element? = getChild(localName, NS)
 
@@ -36,7 +34,7 @@ fun main() {
         .child("SiteFrame")!!
         .child("stopPlaces")!!
 
-    val locations = mutableListOf<Location>()
+    val locations = mutableListOf<StopLocation>()
 
     for (stopPlaceEl in stopPlacesEl.children("StopPlace")) {
         val name = stopPlaceEl.child("Name")?.textTrim ?: continue
@@ -44,11 +42,11 @@ fun main() {
         for (locationEl in stopPlaceEl.allDescendants("Location")) {
             val lon = locationEl.child("Longitude")?.textTrim?.toDoubleOrNull() ?: continue
             val lat = locationEl.child("Latitude")?.textTrim?.toDoubleOrNull() ?: continue
-            locations.add(Location(name, lon, lat))
+            locations.add(StopLocation(name, lon, lat))
         }
     }
 
-    fun writeCsv(file: File, rows: List<Location>) {
+    fun writeCsv(file: File, rows: List<StopLocation>) {
         file.bufferedWriter(Charsets.UTF_8).use { writer ->
             writer.write("stop_place_name,longitude,latitude")
             writer.newLine()

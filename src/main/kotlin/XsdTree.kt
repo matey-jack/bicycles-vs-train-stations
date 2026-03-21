@@ -1,5 +1,3 @@
-package ebuparser
-
 import org.jdom2.Element
 import org.jdom2.Namespace
 import org.jdom2.input.SAXBuilder
