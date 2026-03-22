@@ -52,6 +52,7 @@ kotlin {
 
 tasks.register<JavaExec>("runClass") {
     classpath = sourceSets["main"].runtimeClasspath
+    jvmArgs = listOf("-Dstdout.encoding=UTF-8", "-Dfile.encoding=UTF-8")
     mainClass = (project.findProperty("mainClass") as String?) ?: "MainKt"
 }
 
